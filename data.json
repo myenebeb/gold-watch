@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T01:26Z",
- "refreshed": "2026-11-30T01:26Z",
+ "generated": "2026-11-30T07:44Z",
+ "refreshed": "2026-11-30T07:44Z",
  "today": "2026-11-30",
  "health": [
   {
@@ -37,8 +37,8 @@
   "recordDate": "Jan 29, 2026",
   "low": 3469.3,
   "lowDate": "Nov 25, 2026",
-  "price": 3668.5,
-  "priceDate": "2026-11-27",
+  "price": 3689.3,
+  "priceDate": "2026-11-30",
   "priceSource": "xaus.com spot gold"
  },
  "cycle": {
@@ -126,8 +126,8 @@
    "watch": "A move back above the broken $4,000 area would be the first sign the downtrend is ending.",
    "series": "gold",
    "status": "bearish",
-   "reading": "Gold last closed at $3,668 on 2026-11-27. The 20-day average is $3,853 and the 50-day average is $4,050. That is 34% below the record near $5,600. Source: xaus.com spot gold.",
-   "updated": "2026-11-27",
+   "reading": "Gold last closed at $3,689 on 2026-11-30. The 20-day average is $3,841 and the 50-day average is $4,034. That is 34% below the record near $5,600. Source: xaus.com spot gold.",
+   "updated": "2026-11-30",
    "source": "auto"
   }
  ],
@@ -159,13 +159,13 @@
  "blowoff": {
   "status": "none",
   "label": "Not present",
-  "reading": "Gold closed at $3,668 on 2026-11-27, 16.9% below its 200-day average of $4,416. 0 of 3 blow-off conditions are met.",
+  "reading": "Gold closed at $3,689 on 2026-11-30, 16.3% below its 200-day average of $4,409. 0 of 3 blow-off conditions are met.",
   "count": 0,
   "checks": [
    {
     "id": "stretch",
     "label": "Distance above the 200-day average",
-    "value": -16.9,
+    "value": -16.3,
     "limit": 25.0,
     "unit": "%",
     "hit": false,
@@ -174,7 +174,7 @@
    {
     "id": "speed",
     "label": "Gain over the last 20 trading days",
-    "value": -9.0,
+    "value": -5.4,
     "limit": 15.0,
     "unit": "%",
     "hit": false,
@@ -183,7 +183,7 @@
    {
     "id": "hot",
     "label": "Days up 3% or more, of the last 10",
-    "value": 2,
+    "value": 1,
     "limit": 3,
     "unit": "days",
     "hit": false,
@@ -192,14 +192,14 @@
    {
     "id": "reversal",
     "label": "Drop from the 20-day high",
-    "value": 10.8,
+    "value": 10.3,
     "limit": 8.0,
     "unit": "%",
     "hit": true,
     "counts": false
    }
   ],
-  "updated": "2026-11-27"
+  "updated": "2026-11-30"
  },
  "events": [
   {
@@ -394,219 +394,218 @@
  ],
  "headlines": [
   {
-   "title": "Gold advances as risk appetite recovers ahead of US jobs data - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFltcjlsNjhGT1JCLXY5ZjV4bmEwcWljdXBJbjl2bmxweFF2Y295ZWNqVC1yX3I5Z29UTVBDSm5nSjZaYUxVODJEQnRqUTN2YWl6ZDcwa29Rd255RGFBX1huOUx1dnEtTWNPM05OOTNYRm13MWVxR2hJX2FQRnFyT2ZfVzZwXzg0NkhHeXBLNDg3d0FKNmRKcFk5em8zVmVrbVFRd2dZcWQ5YUR1N1hDR3d6UGVmUDVpeTVVZnRISXF1NUE?oc=5",
+   "title": "Gold heads for third straight monthly decline as strong dollar, Fed rate hike bets weigh on prices - Profit by Pakistan Today",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzItR01odnFNQ3NJdnhacEp5LUYweDgwNlJDcXlYWEExN0xLbHl4Mk5GUjE3N08yenNOd19GaXkyWHhkMnpUaktZUlhGdlpINkNlak16Vk14QTZIWFQzOVlXWURFSFdxdzRnV19VeHhndG54anIxMHhWQmFZTUExZzRJSmlpS2JnSmJoOUxlM1JYcjN6bXNrdzJoM2U4eHN4cEMxb0lWMkNKMDl6cmt0MEtYdUN5N3hyODI5VkR6QnFiTml1RmdrekZ3enh1c0wxUlZCclZQTmJ5VmRC?oc=5",
    "cat": "Fed",
-   "source": "The Business Times",
-   "when": "2026-11-30T00:58Z"
+   "source": "Profit by Pakistan Today",
+   "when": "2026-11-30T07:40Z"
   },
   {
-   "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
-   "cat": "Macro",
-   "source": "FXEmpire",
-   "when": "2026-11-30T00:40Z"
-  },
-  {
-   "title": "Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3BSRVdVeDdXNFR4LUdXaDdDaVJ0REtnZUg1LTNsVkxIS0JfQzFoc0toN2stUWh5dE1MQzBPaEE3cDM1R2JUa0YyaXFTVERkYm9EcDZtWWV1WDFwN2N0ZzJ3UFE4d3NVS3p6VjBuUWhtWTNzblVsTllhdjF6Z1RjZFBYazFyU1FmTGw1MjZ3?oc=5",
-   "cat": "Fed",
-   "source": "조선일보",
-   "when": "2026-11-30T00:26Z"
-  },
-  {
-   "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemdjdmt6SzdzY3UtSXpfb29YQWExV2t4Z0Q1YXJuR1dNaFd1YVdpSXc2b2V3WkFNYjJjMTJFVjFneTAyZVBQWEVDLVJzTWN4YU9tV1g3Z2xZTl9NcXFoQkpGNnpXUWE5MGtjSVdSajhmbklPbzlDM2FrdjdQekxnZGpzNjNPa0U3ZEstbklGZmRMR2lEUklXUTd2UnhEU1UxNm1tcjVWbkN1cXFyWG1ia080QUVhemN6ZUJN?oc=5",
-   "cat": "Macro",
-   "source": "FXEmpire",
-   "when": "2026-11-30T00:10Z"
-  },
-  {
-   "title": "3 Cryptos That Could Double in 2027 Before Bitcoin Does - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VoZkFxT2d3cmhPYzE0Y3BON0hXclN2ci1PNWtXOHBSY0FnUUJOZUZ5VFY2cXdXRXVPR3VWekg1TkNyd2c1eHpJQnBJRVZvSmJHbFpMNmJROE1BdzVQbHkwS3FFbkFVLXhZdmVRcVlybjRaeWFNN3IyUUJyWWI4ZHFOU0UxVFZ0Z29rSFdpaFJscm1RUlhhWmxTMTVRZ1kwb000UFU4Q096dGl3Qk1VcXc3Q0c?oc=5",
-   "cat": "ETF flows",
-   "source": "24/7 Wall St.",
-   "when": "2026-11-29T23:43Z"
-  },
-  {
-   "title": "Iran's rial hits all-time low, breaking 3 million per dollar - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcnJ1dHBiS2FBSGdHRGdrUXE2WUZVTGs4UW9ZRS1kSmhzdmlHTzN0M1FQdjdERV9PelZlYms5T3ZLSkpVV1ZMOF9RXzJKZEVhWXpiSXlEZw?oc=5",
-   "cat": "Geopolitics",
-   "source": "헤럴드경제",
-   "when": "2026-11-29T22:14Z"
-  },
-  {
-   "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5",
-   "cat": "Geopolitics",
-   "source": "The Times of India",
-   "when": "2026-11-29T17:35Z"
-  },
-  {
-   "title": "Iranian Rial Hits Record 3 Million per Dollar Nine Months Into War - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wekItNkhzYklrbU5JOTNpVzM4VkdYN0ZldV85M05qVVduQmFteWVqajBJbDZkRmNXSnRoLW9EM0JPdVBSMlNvTE1IVGJjQTZReUloZV9rVEo?oc=5",
-   "cat": "Geopolitics",
-   "source": "파이낸셜뉴스",
-   "when": "2026-11-29T16:54Z"
-  },
-  {
-   "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDdKTnF6YTZtSFp3TXN3SkphZE9oZ1kzWmFqQjd6WXRpQmtJUGg5RTdwNk5IcjB1TWVvdHMzaDZYRDZEWWdGRHdOVGg2SjJzR0h6NTBOS0hERTNMbG42Njg3WE5XUWRaSzhlMERXUklHbVFHeE9WZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn0gHzAUFVX3lxTFAxWlA0eTRsdTY2dFRDN013N3h0cXBJYkxRcXBGUHAxbWwxQmhRVklBUUwzb1BOdDF0NEpPUkU0Qk1tNWJBMU4zRFJIRy1RaXVMN1lnY0k1UUNHQXNYd0lOcXB6Q1o0NDkyRlowR0c3TTBHYl81MjFCdGl5Z3dmQlpJWHhhMzM0d2ZPaEo3VnBOaHZCX0FLSC04ZThOT3BrNjI1MTl6Z0MwcjljZTV5RHdJZkRlYkxRZ2FCdUYzX2lxdWVuLVdlaWlsbkNBOWlWUHNWSFJQQWUyaEdSaDZycVNCRW1IbEQ2TkpBc3pXMDlKR2Q3aw?oc=5",
-   "cat": "Macro",
-   "source": "Livemint",
-   "when": "2026-11-29T15:04Z"
-  },
-  {
-   "title": "Gold, silver prices outlook: US jobs data, Fed signals to test recovery next week - Mathrubhumi English",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS3cyd0tncHdlcmwza3VWNkJoVFU0LXozMDJGX0NRWnRhMXR6SjE3QkFCc0JuVDVHUDl0WnVKTWZ1eFp6WFFtQnEzdWh1T3lRWUx0UUg4WHd1ck5BeDdTUWFxVWpwaVJkVV9TQ1FlYW9rZnFnNmZvVXcydDE4VmQ0UkwySFBtVFlWQUd5UmtRTnhFSG5RQlVSTjhnTmhwOHZDdXBlUWVFSE9na2R0dFVv0gG0AUFVX3lxTE5FMWsxZDNzaThNaEw2MlQxdWlUZ090MFVRTW43d2VrYlFGa3puZktMQmNpMl8tMjdENG04b3lIT3NoZmllc1llSmIxQmdJVzRFbXo1QjR4ZTJTUW1Rd3NOTTVKQXhxX3lPWWpsZkZJd0xuMkZxaHhiR2V5bktKOXA5RHNScmFXbGJmRzZ3OVhKczhuWl9hVXB4a2NtNGVnWEV4WGNFY0FfVV9aVkxTa3FGcC1QaQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "Mathrubhumi English",
-   "when": "2026-11-29T14:31Z"
-  },
-  {
-   "title": "Gold rebounded from a 15-month low! How will the Central Bank's decision affect prices, and what is expected in 2027? - Haberler.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGN4TXJIZ0FPUWdwNkRYOU1XclNRYmdtZjBwWHpMdDJHQWNYLS0zcXR3Q2lMLUpxRi0yNmNIZ3FCWFIyMElrRkhWazdhbmc2Qk0yaWxqZG1CMWd0ZTZmbElkS2ZoLXJ0NzFDUW8zbjVKRl9uV3hsT0VqTWVRUTk1RFYxZEhtQQ?oc=5",
+   "title": "Gold is on the rise again! There are three different scenarios on the table - Haberler.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zVHNxZS1GWjAtX3VRaE10dGluSWt0cjJwaFZWV1REN3RxTEVzOTZCVW00WE5PZkxJdk9QUW4wNDNvUGkyNGdDWkNoOWVKZ1dDd25ROEJ4Ni0yazgteVB3dll6YnJDeWFsZEtodloydlEtZ3loUXNjZVBodGc3ZFE?oc=5",
    "cat": "Fed",
    "source": "Haberler.com",
-   "when": "2026-11-29T14:05Z"
+   "when": "2026-11-30T07:14Z"
   },
   {
-   "title": "Gold rallies towards $3,650 despite firmer dollar and yields, ending two-week losing streak - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHlWdWJkQXZmY1BOZ1dzSVBFZ3l2dmxpREg0bXNsemllalpLemhqd0g5RnBPMU5CdElsbmMxUXl3a1J4UWcwYU1pMFdreHRZMWV0dEpVQ1dBWWV3T1lQemotei1RNERoTzlJMXZhWU82WEgwSnRhRmJMQnNHUy1NT2ZsU2E0SG05TjRrTkRjbC1Gc002SHo2Y3BuTVFNR1pUMVQxX2RMTXUwcXN6S192UlBzcmRkYjdVRmJCUUNlMmhoVnQ5WFpXZ090TWs1UG8?oc=5",
+   "title": "News by CNBC TV18 on TradingView, 2026-11-30 — cnbctv:ffe1d207a094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBWTl1dWwtRGd3VHNnVmFOcWFfU2duY0d4ZzVoU0FocXJTUjZQVHZmODBSLUZ5V3lhQkJGUG92ZFRQUEdCb3pqM2szblphNlJnT2EwVkJ4MWMxbzJTVElQZlpsSnZFaTA?oc=5",
    "cat": "Macro",
-   "source": "VT Markets",
-   "when": "2026-11-29T13:31Z"
+   "source": "TradingView",
+   "when": "2026-11-30T07:12Z"
   },
   {
-   "title": "Gold's 2.4% Friday Bounce Isn't a Bottom Yet, Analysts Warn, as Standard Chartered Trims Its Allocat - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQzdURUxlM1RfRGxGRGplbHlJTlBWeF94dks4WmFjNjZwUnFHbVNNRFZ1T2xsVzM4RnhEUnpNZXVaT2tmU25ib01qQldYeXVqUXlURXNwNXR0YUpyZnZFQkRtVUdyOFlCVjFBNXlHd0NuYW1SUm1BZGRnNTFuUWJiTE9QLWI1bzR1Yk42YmJxUkFWb0JoQ1R0Wmk5NFdFWl9IcnBaaHdrVTN6SzdKLWZPSW1qLVFSQWk3UnZyNVZXNVd4UldIdU9JTnR3TjhDakVjdmgxM3Vxc2J4WGVlQVEyNVJiZzFoakZpbWF4RGhLZGdKQUU0a2Npc2MzRmlCVHU3X0E?oc=5",
-   "cat": "Macro",
-   "source": "ad-hoc-news.de",
-   "when": "2026-11-29T10:53Z"
-  },
-  {
-   "title": "Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWtMTnVJTkNTczRrcS1UbEJXamtuaUZfTTR4c1hxUnMyNHBITXgxZkJQd0p3MURWUDNQMEU1TVNuM3BKS0VIamNtejRFMmhXMTlvZzhIYU9vLUVtTnNVNUZaeERKVlREN1FKX1dtSGJRWGRQYXhrLXJhR2g5MGt0Q2JPTFkyb0ZPQmtaeGhVTEE1MVg0eDJIQVE5UTQtcTZlcTNJ0gGoAUFVX3lxTE82UTlMeHVybWpIMy0tM2dHNFJXNklZTTR0cjlaSTUyZmNMTTgzNDVRTG5nVTQwbXhxZEI4TUhwRFBaOHk5LUM4cF9IZ05hUFV2TTFWeWphbEcxUzRsRGhJRllxSFg2VUg3TE9HU1Bja2dmUDBmY0pvZTRwY3dtZUg5b0V4M3NwaGlMbV9jbm9EZllBN2w2VlhsTGZ6UGIzRkF1RUczd0VVag?oc=5",
-   "cat": "Geopolitics",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "when": "2026-11-29T10:36Z"
-  },
-  {
-   "title": "Gold rebounds as markets price near-certain December Fed rise and tighter 2027 rate outlook - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0piOE85VHdORU9PMFY4SmotNkRiMlAyeV9GMHU4TlNzdUllX2pCLUs0N3U2THpxTXJ6dGM1eEItalVpVnBqMl9XalM4Nm11U0RqZnZaSFoyN2NWQVVTQ0VGd1Z6VFFIUEhJaHRVVTVmWHdKUUtSOHA5UlJqUEFUOFI1ZG03XzZRWnV3cjE0SjJoRnZOWGdPLW44SGRDeldLV0VmcDg2ajU0TWphLWlzVWRWdm0tQm94ZXBLNW0ySjRYSHEwQUh0bk9rOWJvRTIwNkQ0?oc=5",
+   "title": "Gold Plunges More Than 34% From January Peak; Analysts Say Return to $5,000 May Have to Wait Until 2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XTGxMazh3S2R1OGJ1U2M2cGY1a3RLeS0wR3VHaXdzcjBTV3BoT0RrQjMyMWpjQ2ZiNXVmVzU3NVQ4Y2JpTC1yMjVCS1BsSzdtcnI0SW9GN3k0cGl4M3VVdVFvZ2t3SlhUdWVLNVZfLTY1dEZROHc?oc=5",
    "cat": "Fed",
-   "source": "VT Markets",
-   "when": "2026-11-29T10:31Z"
+   "source": "BigGo Finance",
+   "when": "2026-11-30T06:55Z"
   },
   {
-   "title": "China’s Gold Buying Spree Crosses $209 Billion: Is Beijing Preparing for a World Beyond the US Dollar? - theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT192YWI4a3R0bWtoOUlqVjItc0wxSDVKS2Y2RUVxNXZjd2J0SXh0dWRFWmxkNlgtYzBGb2ZBT2lKNU02RHhDU3lIcDNCSFdheTBXU1lsMHZTX3NYazZlMktMVUE0NGUwbXVmUEo1MXV6clJ3Rjk4US0zTXo2QkRjemNBTklsaHYtanc?oc=5",
-   "cat": "Central banks",
-   "source": "theopenpress.in",
-   "when": "2026-11-29T10:02Z"
-  },
-  {
-   "title": "Gold, silver rates crash: Silver prices dip more than gold | What should investors do amid rebound from 15-month low? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMXJaUWh0cExhT1hVMEl3ajZPUnRnOTZlZW9YRVRobzY4WDA4ZXBDLWc1YjFEa0NxemM5bXZBT2VwREVNYmRlU0VNemozdmp3Q2gzSnpNZVh1ZlVsMjdyUGkxVEdhSjZGc2JqMzlEODVsMmh4ekFFTjhsUWZBMXJMYzAyellwMFQ5V0dYRllrMDRFZUxmTlpxeFlWX2tvTVFmWXJCV3ItR3RGZEVkc1hpZUdJMHYwbTlia3huVlJpWURwNzNuY1V5Xzlqbzk2ZUxFNnZxd0RRRjN6WDl4Rll5TDF2aFZBajF4cFAzY0YxdU1hS2ZLUUlCU0d4VzFweW16Q0FWRkpVQdIBjAJBVV95cUxOTTlxdnVuY2g2OTlmcVhRZW15QTRITzBmU2NMYzFWdklqQzN0em8zQTh3YzhKU1JQYkN4cEpDMUpDQk05RFU4dndsX2RKQ3hyMkRKV0doemdhbTMydHYwNkJqczNYTE5LbVI5b0UyaFBjaElJelI5dER5Vmh4QUxXLVl0SW9SeHBfSWZoM29iQXJIel9EN3k2LXd4ancwbFhEUWhrV3dZNXQ1LXJlM0JVZ2l2bzhLQU1yVnZXdHdzT3Z3NHA2UnJhR3M3NjlJWkxHb25sQ3RuOTJUYXFoTV9DTHFMb01odEs3MDdDNk5zNUNBWTRtWS1YUy1fVHRVY0RzVFYwSFMwSy1qOVky?oc=5",
-   "cat": "Macro",
-   "source": "Livemint",
-   "when": "2026-11-29T09:16Z"
-  },
-  {
-   "title": "Gold and silver prices surge in New York commodity trading - AzerNews",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyUTFfaW5YYTc4V1VnYmhzRDgzX3lCR3c0OEdxQXNVTVpldFR0VDAwWXphNG01Q1JKZWl4UzNqcHd6NDZYekY1bWswbVV3OFdCTDZmUEdvWQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "AzerNews",
-   "when": "2026-11-29T08:58Z"
-  },
-  {
-   "title": "Gold prices today, 29 November: Compare 24K, 22K, 18K rates across jewellers—Check Tanishq, Malabar, Kalyan, Joyalukkas - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa3dBYlpobzlBUDBVVnE2RW9uVjFUTmJNUC1PU0huYi1lbDA3Z0c3ajBNUlhpN1JBdlpzT0J1VXlDWUpsTGkyWkRFeFVJcDhLZ1NBT0lIcm54Q2hVLXpMUENXVnhVc3lESjk5Uk9ISERfcW9Pd1cxZjA4cHozclI0ei10NHdEU3IyajVtYTRDandDaGNBQ3lXR3VaZFI4aVJydG1sUjlycjVrQ19EQWR1SWV1V3FpYjVXLW55OGNNNXlHNkZkNkFoYkN6RWMxaWRmVzZvZVR6bWRQY2Rmd0Q5N2Y5SDdvUFlTZ2kyb01VaVlIbUdpakHSAfsBQVVfeXFMTklHVUtGTEtEc00tZ3l2N1NNaG1TcHMzd0t0TFkyemVHdktZUlUwOVFzRS1QTmo0NTRiRkR3cGl6cmlFbzRTbV9zQkUxbV9QWjlKOFZpOFN5VlM4S2tZbGFGc0MxZHc0ODg0bjVlWjFiR3ZNazlYV180anNnblYtYlBSb19MQ2o0Qi1hQWx6NlFuNVhEV25JVldlbUJOdnB2Yy1HYnNEMXBUemo5YnVlQUVoWTU0Y0F3dWZzbnBCbWxBd1c2UWp3NXNvM0ZQaDRxdkIweW5NVkpuRW5aaGRaVFZVdG1OMGVQWk1JV3VxZUotcVRKUWxFR1pjQWs?oc=5",
+   "title": "Gold prices to recover 30% YoY to around ₹4,25,891 per 28 grams by Q4 of 2027 feels JP Morgan strategist — Here's why - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONWxjVEFPcHZ1LUJ0TGJHUGtNSDdqTUx6eWJ4d2RlMldvTTlVSmQ4OFRNanRWNC1RN0gxM2MyOGl2ZHZ0Sy1VYVdrMzNPV2lub201RHY2TE1HSXFsN3JxOUF4bVU1RVRZbmtqa3RGWUZ3V3R2bFpXUTJCZ2Rjd1owcHhKck5XTFQ4cVk5a0xlWVcwdXZSWnBKQVY3ZGNYWmFUVlJEdkphZUdDN3ZiRWx5WkNTcmhJM0pGdUJTWHE0Vkl1V1VBaS1aQzF5UnF6dDdPTHhTUGZnYi0wSy1Xa1hKSExrMHhsZVNqdTR1TzdSNl9yaGxvZE9TbHhoQ083MG_SAYQCQVVfeXFMUHhuY2RXVHQ1cXZ0SUZVbGF6d1RDakJBUERLNEVBYnN2b3YweDdkOXVHQ244clFtRmVkUE9GVGhTVnU1Z3FRX2FIbExybTRQN0FqSWUtM0kxaE1xZmxvbTFVNmZDamJQTzFlaEJGcDRia09HcFJkaDVuYVJvdXUwcnZ2T3BNa0VDdWtyekNMNTR6MFZxUVpWTU9uWG0yN05tLXdCNjlQbG9BTDZSejM5UXpMRUZqNUd5NHBKNm5abTFZSXRneGtjcEFDeXhxUXpUeW9TcFZnWWt1cmZqSzdqTXd2RjNRN2F6WWlIM2tabmtCOG9meVhHbTc0WFZJUmNmckFwLTM?oc=5",
    "cat": "Fed",
    "source": "Livemint",
-   "when": "2026-11-29T08:55Z"
+   "when": "2026-11-30T06:54Z"
   },
   {
-   "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+   "title": "Gold Price Today $3,674: On Track for Third Monthly Loss - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbjNDVml3S3I4VjhqSDg2SE92RUJLUTZiQklReWo2dnBUQU5FdE1QS042M2JVNGZ1R1BUbDlEV3hDLUdjZmpQZVJaNkFCaWVMNFJnM0NMTWJXVkgySDdKaDZTejBjVFJEV3B0WW1kNXcxM1FaTlNNSHlRdWpRV3lfeEdvbTlJd0I4QmJ1NXJ1ZlVZdzlRV1BEaWR6V19xWUpXMkl4RDdFM2w3N0FJWndqU3laSQ?oc=5",
    "cat": "Fed",
-   "source": "Livemint",
-   "when": "2026-11-29T07:47Z"
+   "source": "FinanceFeeds",
+   "when": "2026-11-30T06:53Z"
   },
   {
-   "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUGF3WDh1dXZ5ck0xX2lXYnR1ZVNRR1dMOXhGTnR1eHZHRXJxejJSOC1sVmJOdm1VeDQzUHhGTXp3T1drUmlqbXlYNzEyOERIWXFSMkdLR0JBSmVTLW9mYmxoU2lOYzEzVWNKMlI5NUpjeTliZEZyc2pUemY0TXhhdWxpcnFNRHNoUkYtRG5vS2FyZ1BNdnFkMFJObWRXR0I1ZUtmbmNvQl9WQXpjaE55NHBOc0NFbm5WRjk5c0EyTzVfRWpfeHZKUDJ5SkJxdWFINXFZTHNES2NsR213VElRMzVlUHhZNVdONllJb1BTSGVyWVh1WEhDZkM5aVZOYjdES2fSAYcCQVVfeXFMTnpDZFpFcER1cklwcF96QXQ1Tm1LYzRBZ3hlOG5KV2cwaDEyWG15R1FCSzNqMG1QMjA4LW5TanRKM1JURnNORkY5V3cyNVR4NDlOenJDb2JxcmZ2UUxYQnRVV2g3YUFiYXlmOGZyZ1lGTmFxY2t1cXB3UW8yUkI4UktyUDgtajFiYUxJYzhLYURvb1RaWU1GZFNTeE9MZ3ZPYzZ6VDBSMXpkR0daV3N6bWR2RXNtaVpUOWRpa1pJb250Q0luZlA4MVFuVnJpMEx3SVd5T3c2enlxczZHME9oSnJjNWttbF9uSGx4cjNHN015Q1ZHRHNBejYwWEFvU0NPSkNtSDFUVTg?oc=5",
+   "title": "Gold (XAUUSD) & Silver Price Forecast: China Keeps Buying, Can Gold Clear $3,697? - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcldUZWxqaGhHYXd4UlNkcXVjak5tTTBYRXpyUC1xNUtZUWxhMVgxMmtiaG92cUVnenV5VXhPVkRIQk96QWx5SFlKVEw0cHhldjhqOVJPdEtoSHZwYkZEZHdBMW5iVmpseExOTlZPSXZJLWRfRzgtT1lDUFp2SENQdjJ3bkdUdFY1WExkSU1kSWhpU1VUbUxZWUpqa1dnTVFrMG5IRkVaV3ZpRmNaRUx3WTNnZHZ6TTJqcUgtbnRTQlg?oc=5",
+   "cat": "Fed",
+   "source": "FXEmpire",
+   "when": "2026-11-30T06:40Z"
+  },
+  {
+   "title": "MCX Gold Gained 0.38% to Rs. 1,25,672 Amid Buzz Around US Fed Meeting, Brent at USD 96.19 - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLVdxdGluby0wYjM4UnZ1bmFmUC1HNE5nTFVRNXBQUFBvSksxdk9IeE96YmFDVTlZRi04ZWRZZXEzVHU0cUxnQTl4VU1iRTRaM0VJaXRYejdYSEZFZ0ZEQmdrbjVtOTJiQXA3cHBrT2Rtd3hCYjJiTG1TanhNOTBXQW9QbGVXbHZTMFNHVkstMlhLR2gtMjNNQ3U1aUdhWFFoMVE5T29UWGgxdTd6OWxBaUlWR2l1dFBKVWhzUXloZUNwVWpudzU4btIB1gFBVV95cUxNUkRjM2xNamJkVlRvRFI5NjNvYmdrRzY4X3RIRGpZVTk3bmR0UEFUQVQyS3JzVFZreFJlV083LUlBeGxzc2lsTzI0NTNBak9yOUtDVkZnbEw4Wk1LN0hGaDZZSlpwVmJYNnBaMG9YdUdsZkF2b212N19DUXB2b2pXdW14UG1KUFJ1R3JTQkZOVU8ydFAxS1ZLbGc4WE5WekhOWWZlYUJEcTRiY25VRG40SXI2cm12OExXQzNZZGdNa2NLRXRhazVxZEo0MlRkeTlaSGxNSER3?oc=5",
+   "cat": "Fed",
+   "source": "Analytics Insight",
+   "when": "2026-11-30T06:30Z"
+  },
+  {
+   "title": "Gold Price Prediction: Is This The Right Time To Buy Gold Or Wait For Further Correction? - ETV Bharat",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQckxnZHpwaF9kYW1xX0NwMG9meC13SzIzWmJITzI2c2dZQ1RXNGxGMFpVd2RqOWFzX1hER0ZWZjBXMjZSbW0wTnlxajJmM1RkczhGRWllbDFyZEg4UFF3WG1hbDBzeVhmTlNocGdTdlNXb0ZmeldlWHh6NDdxaVVHa1lyLWFJWEF6NUxtN3dEQ2NkRVpzMTRLV08tWFBIZFVlVFJYLVQ5SkVXYWppT1BVZmkyUkltNXBlTFBjNElvNnJLVUlrYklfRDNqNzVvUTU3WTZjQ2hYd9IB3AFBVV95cUxNQ1NTTUtxVHBUMWtxbnk3OEpCdWtTVnpMVXV1UGJ5Vjg5YjFQM3VISFpLSDlCVk05OTNvaF83RVRiU2N2UXNWcFM4RURiaHd0UVRnd3BPY2ZhZm9YODNWNGJFa1dzY1hfUElvMGZDby11dW9iRFBOcnFCOE41Q0l5SUhJaFV4YVNUaXhmcFhuZV9sTnllaUlFcnE1T1ZRNXBjanNva2hLR29QWWVMRVpSaVJlZE1UdzRWcWF1QXNINXlGeERTX1k3V1JmdE5BeXpkejlaV1R2UWhXeS1O?oc=5",
+   "cat": "Fed",
+   "source": "ETV Bharat",
+   "when": "2026-11-30T06:23Z"
+  },
+  {
+   "title": "Gold price rise again after steep weekly drop - BUSINESS - GENERAL - Kerala Kaumudi",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXZpVkdVdGs3RmhfV3JFTXVmU1JyZW9nT3FfVDNwbnlINHJQUFZaVUUxakNZZUZDZXNJaEZoajdUMkhqeXdVeTg2d1hORjhha0NHN2hTQXdEcVJrVXU3YXRsQ0pJVDZxZV9CU2s4Nk5TdXJOSE5EYTQ1SVlKLXNXUmx1TUR5bWxaTnpUQzhTTkJYMjlsRzJ4a1BNcy1qbEh4UlVUbTJn?oc=5",
    "cat": "Macro",
-   "source": "Livemint",
-   "when": "2026-11-29T07:31Z"
+   "source": "Kerala Kaumudi",
+   "when": "2026-11-30T06:17Z"
   },
   {
-   "title": "Gold price warning: Could bullion fall to ₹70,000 in just 10 days? Here’s all you need to know - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcVFkMmQzZlhBMTFBajZxYmVmZTA0b0lxMG95STYzVTM5aUI3OWhmZG5KT0dMN0RUOFZ5dlFFRHVyUjdoR1NSN0RDeEZvVGhTOHhfa1FLMjNjbUxsVUd4S3BYUGcyYnZ6TlZrdEtraDZXUUR6dlRQVmNTR2JXOUF4cE01aURQRl9lZlNEMTB1QzZiOVhKSkRyUm5ueXFUUElXbFhVQUJ6MUowNHptb0F4NTdmUmNBbXRpLW12SkFZVjVWRGhKOWktQlJQak1YR3Z6UkdodG1pSHXSAd4BQVVfeXFMUEpXandwaEVlMHg5MVdHREkxTHZ6RzdDS1dwU2IwZDB6dDFnLXgxLTZxSjFDN1o3VjlDbGNFME1yVEhPNzNMT0hyUDBvYXBuVGNsTkk5UkljZEpuNEpXTkhXWHo4ZERZMlJjckhMLVcxZDNrbUoxXzNxaFVodzdQejJqRmJKRmVFZnB1TTh5djVxajg0RFZnd0RoMUc0SFdtU1gwd1RoMDBuSzlDeEVJaUpmSDRMQUxVVktRQm5wcXo5azVDeEF1ZS13QVZOQWZ0VzhVVDhpZWNCUmlzOWpn?oc=5",
-   "cat": "Geopolitics",
-   "source": "Livemint",
-   "when": "2026-11-29T06:19Z"
+   "title": "Gold falters near $3,700 as USD gains support from Fed hike bets and geopolitical risks - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0RvSnVsOFZBOFg3bGJnLTJnRDZ1RFJENVFvb0JONV9vMkl6dzh2RmcyMzBMSmhIc1BiRHZMY2lFT1pjbzBEUEJjVVY0cEZzdXNVWUFhSWJzZ2JUX093Smh6YWJzYW5kY0FUYzJ5TmNxMzZBTXFTS3ZtYUpsNlVfUDl5TXFsR29ha1VWSm1lcmJWa3JhUzJPdGZzWTRnMHpQNV81bkU3SXBTZFgteWJ6TTFrSXpvVDlrTFlkRUFLUGlPR0Uwb0M0T1hRendVY2Z2aXVlRzc3WUZBUQ?oc=5",
+   "cat": "Fed",
+   "source": "www.tmgm.com",
+   "when": "2026-11-30T06:12Z"
   },
   {
-   "title": "Gold, silver prices today, 29 November: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcXd5ZVR3NnpvN3BzdEZXa1pMeW8xQl81SU1MdndIekgtYUZsbGdYVG82UVdESkxaWjZHeWY3Z0RCOWpFSmEwY3A2aExDY3A0bXI3N0s4VVU2ZFFxcjQ4UHRmRThtRkE4R0FtczJJd3ZnY0NnUkcwaG5BdnV3LTFFbDZ4ZWk2b3RubnZGel90cTlVRlFZS1MxRGRydjRxTDRuR1B1VFhOWXBCSHctam5UM0FwYUNPYi1ybE1ZbUdLRmNQTXh3bjBiX3o5QURTZFpWWnE4TkhjU0htNzFPTWpkOUh1a2tpYjNKa0hTY3JBcVllVEhFTUR5UUdRVjJ5WE3SAYQCQVVfeXFMT0xYOEpIcWtYZUdWR3h6REdoRG4zWEFybUFDeWJHbzZLcEsxTVZjSmwwLUJXN2pjUG81ZUZJODRtSmZoYTFuLTIyaDFTeHVXRHdDRnYxYklkdjV6eXZyVjkzM01EdzlZVXJkUUxvNTdDazkyR0pKa3B4RTFBczVSMGw3VWc0ejJlQzNSRmRzYjNDU0VEbFY0dVZVVDZDaWg4bjdrX3dmVFo0cm5Xd2czdmx1MC1ZQkVYVDNtNzh1M0Z0SkdQYWJXVjRMSkx0THZtYzdVQ1ZybjBqXzNpS0xSdjRQbGpYdy1EajFRRDExLTUxSm5faEcwRTlkTkpRMmdSajhrTGg?oc=5",
-   "cat": "Geopolitics",
-   "source": "Livemint",
-   "when": "2026-11-29T04:06Z"
+   "title": "Gold, silver prices rise as global equity rally eases selling pressure - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmFuVUxaelBERzVQVFM5alFLazZIUy1McXhKLUdraDhwbWtjcUN4M2lrYkVzRHZpMzN4VmdDT3JVWFJDSzFYWkpKS014ZXMzeFd3NmV5TVVRZXlWeE1OSC16ZHRoOFBDdkh5NUZncHpyQ1d4UDd5VTFIMERIWDItQzIxckZreEx5aGlzV09Da21TTXJDSUpGMjE2QnhFNGpScmxESTlTQVozXzc5U1VJRWtUai1TLTFsSTRTd2pqV1RwNWRKcE8xanI3SG0xVzROM3NOSzVvZHBoMjjSAeABQVVfeXFMUGh1S1d6bWFLdHp1YUxRb1g1Um9xS2h4OV9zSTg5UW1wVm02UXVBZnZkLWZMSEk0QVNRLWhvRlJwUVJvMTZKSGNSb2lUN2RwZG1XUHFBaWRlaW5YM056X2xTZzZfemxDendLSkJLd3dGR1VNbHN6TG9YM2tKX2R2YktWNUxxbW11NTJvak1VUjRVZF9wTmNMSHZ2dW4zWlR1Sk1zY0xOYS1nemJuaERDSldTTFdoS19VVGtMNnpyRGlLNnNHSVNjUUpsLXc4LVY0Mm41cDlTX1FuMlQ5aTFsVnU?oc=5",
+   "cat": "Fed",
+   "source": "Business Standard",
+   "when": "2026-11-30T06:12Z"
   },
   {
-   "title": "Gold Price Forecast: Why Gold Is Rising Despite a Strong Dollar; Can Prices Reach ₹1.50 Lakh in One Year? - theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdWtQSUxLdTVpQmtxR0s5Y0R4WEd6Nkh2Wk1xakVOcDk1SGdnT0wzdjN4dUdETlVyaW9ZbTQ5NC1DZkxSN3lSaGNKMGQzTVZ0SDd2Y1pjZTNoX1RTTHgxcFNFUmg5WERZZExqSi1PYTdoN2NXTFZIcF9EYlJWWlVaT2UwTFI5RWc?oc=5",
-   "cat": "Macro",
-   "source": "theopenpress.in",
-   "when": "2026-11-29T02:52Z"
+   "title": "UAE gold edges up as global rally lifts bullion, but poised for third monthly decline - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcGw2M2hfWXh3ODZsYU5IVHQ2V2tQRC12TFpaWmRYbDZ6amFkSDZzWXJNU3Q3OXJndU90bi1lNDEydlA3N3cxdkpwNXdZV2tIUjF0M0dqYXB0VVRreUlFS3RuWWRoR0txb1N5ZEs2dVdCR1BQZWRLRlBzM0lyTzI2VGktUnJRVFR6ZzZ4aHlVQUFFcUItazI0OUVJZjJ5WmwzQW50Z3AxTnpDb3lLckFSbW9vdUVUSjRsNkxOTWMxb2hySk43NjZN0gHXAUFVX3lxTFBZQmJwNHBRLWRBTm5oZ2s5TDlkTWdUN2lvNWpzYWY2b1NVNUhlVDJkd1dTOHJEQlVwaVExdjlGSWMwZWNRSlFPTTRjREZ6Rzg2ZTQ5aXl5bU9ocTNNRmw3WXFpbmtHRlJxM2pBUUVLRjlvMXFoTTJGU1VKUzBQOF9yZUZNNGNYd3o4ZmszTG5lX2ttRDEzdEZtQ2NtcnJFWDE2VHZ3Smw0cHBkdlh6NUNGVFlzZ0tqWHIyTXJIaFNMTl82MjB5SGhrdXcwUXN6dFVGU0tscHJR?oc=5",
+   "cat": "Fed",
+   "source": "Gulf News",
+   "when": "2026-11-30T06:08Z"
   },
   {
-   "title": "Jewellery worth Rs 1.5 crore stolen from safe at bizman’s house - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakhkUWhyNHlaMU1VQk1vTXhUSEtjbXZtRHBqaUkwMUlhSmQyT1RDOF9PQmxJR3JESWRHTHlBbms2RmtpQlFXZm9hYWhtQ1pYZjh3LVpQOHloVEZHc3NfSFRZU25MR2NPa3I0UThBQnlnbi1OemJoYW9kWWtvZzhhSlRQQkNuYk1vdE4xUWJBVDRRRFhJdXNrMmpTc0F3QXQ0OXpyck5RSWhHM3VldmlwNkRUVTctcDZGVmtzYjBjS01zWUFMOENYYU95WkhTdFRlWXfSAdcBQVVfeXFMTXAteHFwTWNjR01admpaU3RteFFpYk1XSXZGZG5jbHdZaW1uWkxZa2hNN3d6dzhoWG9XdF9lVVQybm1IM2poUUgydTY3UWtMT3lkcTIzMGd1Qk5JeEZackdFYm9kU0dNbG5ZWVJJVGRKel92UWxmdXcwaEFDeHhfOVhjYXhEcENPVUJfSmp1NE9EdDRGWFFqQkJkYTYxOTVKcENnNzhHZW5FSHRsQnY0QXE1ckZMNllYanVlZk1pTUFmS0RKY0NzWW1iMmg0a2RBWVZjekllTGs?oc=5",
+   "title": "Gold retreats further from one-week high; eyes $3,650 amid Fed hike bets and firmer USD - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDF5Y3RINVhRSmY0em51dmJzb2YySnp1MHZIem5nR25WTGN6NW5VNXhXbG5zRTAzU1J1aDdIdGtnS3VvdjhYMWtPcks2ZXpadGUwT1JZcDVaMXlQdlRhVWVKYVRKdUw2MkNyc3JpOFdrU1Vqc0UtWmVrN2NKUnBkRWYxSFBBNHB6WGhrZnpXTnZSU2xEVlZVenpMVGU2QU9DOXFxejJNLUFsbnhXcmp6VlBqNFpqRkU?oc=5",
+   "cat": "Fed",
+   "source": "FXStreet",
+   "when": "2026-11-30T06:05Z"
+  },
+  {
+   "title": "Gold price prediction today: What's the gold outlook for November 30, 2026 week? - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQMUxrMXhGMjBsNWVKeklXeTJ6MGZTcWNINGs2aGdjV1FLVzBsZFVLU0pIMG9lX2xfeVNYQ3M1VVpjTXBXMDJRMFlTVXF2TTFpUnUwOUtqNWstVVdJQzE5SHlNMkJZXzBBN3dEbHU2bXpuV3hSR0NNZG1PYTM0cHRaaWZoOHF1MEI0UXJkV0NyMVJZalllZnRvNXVYbDYxT1hOdDVNeWdUeW51VFQ2SXpkek1zNm4xbnpBVjBJaWphTjhXZUtDT296dC1aeFEtZTR1WE1GWEh0TGM1RlVvRUhMbmJQX00wdjFkb1RxZFQtOXlObUtvNVBGM2lNQk9XQXdrekdNdGtvRjczcVEyQlRQSF90cWdOYldITnVMdHFJdFByTnhiWXl3T1hiaHZkS2VQQkgzNmJ2aVFHRl9wTy1jRVJ4Z3R6NHRydkhTTXJtMHJpcUtaVmM1UXNBQ0doNjg?oc=5",
    "cat": "Geopolitics",
    "source": "The Times of India",
-   "when": "2026-11-29T01:37Z"
+   "when": "2026-11-30T05:46Z"
   },
   {
-   "title": "Having just regained the $3,600 mark, will gold prices continue to rise or reverse and fall next week? - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZXUS1UbG5MeXUtdFMyaGIzckNYVzFRU21oSWczcENZM0dSbU5ubk1EVEt0b1Y0b3MydGhRZWRkejZjcXZaY1o3X3hfekFRUDlFYjUwZmJZcngwN2Z6WU5NVm50VVVpTnBvSTFBeWI3Z2FhYmZZU2tmWnFmQk9jR25yWXVWYU5wd0hCdHc0OFh5cWxxV3A2MHJhUUQ4VEZ2N1E?oc=5",
-   "cat": "Fed",
-   "source": "Vietnam.vn",
-   "when": "2026-11-29T01:22Z"
-  },
-  {
-   "title": "Gold prices next week: Will the recovery continue? - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc3BhZjFhNWl5YkZDTlZueVl5eDkxSG1MQUhXLU9LSzZOLWM2Szh3aW1nb3ZKZDY1SHRENjAwZzRXSS1iV2NKSkhCRkZzYTVzaURRaC1RSmpRRDRaRVpQNU5IU1FUUWNZeXJpbEh5Z1JpZHFkcTVidEk4Njc4dldJOUtR?oc=5",
-   "cat": "Fed",
-   "source": "Vietnam.vn",
-   "when": "2026-11-29T01:16Z"
-  },
-  {
-   "title": "Gold Price Today, November 28, 2026: 24K and 22K Gold Rates… - theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUg1SXVDWG56cE13cFQ5UGVTUnlrcHI0N1ZDZU44dVVuLTA1SElBREZZMXNRVzdBN0JnbjZDNEd2ZUZabHVmdnhZQUxJR1J3aGdpdDFGbXpHWmtFUm5ZbHdBdTEwNHlUaENJWFJEZFotbTR3eS1VR1N2c1c5ZklsT3poT0EzUQ?oc=5",
+   "title": "Gold & Silver Price Update for Today, 30-Nov-2026 - TechJuice",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tZmFEcGZrbTN0TC10dWVidjhwYV9MV01qTTExOXlwMGdBMlUwR1VXS3ZKcVMxd2Z3cG1HNmNBOFh0V0JaQnkxYmN2bER5akpMcXJKSC1CSEU5THFuWnV1NUgtTld6Z3otODJkQ3A3MEVIeVdPM0x6MzFabGE?oc=5",
    "cat": "Macro",
-   "source": "theopenpress.in",
-   "when": "2026-11-29T01:00Z"
+   "source": "TechJuice",
+   "when": "2026-11-30T05:37Z"
   },
   {
-   "title": "Gold Price Today, November 29, 2026: 24K Gold at ₹1.26 Lakh, 22K at ₹1.15 Lakh; Check Latest Rates in India - theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMTYwZ0FMLVpvX2VFNmZ0QmlwRC1ZYlVmbFg4OUFBdktLN1VGUUxWTjRNY3hBV0JNbS1rUVFHbFYzcHgwcllpSWlKRDcyUlNVMG1iNTRhMW12dXRYRXRkbDBpWU5vQVJ3eURPa2dEQXNBTHBFZE9sQ3ZoZklVbUNCbmptZklDT1ROeHlCRmxMSXIyc29RZ1FKNFpwVUhWdzF2eGxjM2FCMDhrRFljdkdQTG1vZXYwQmZzdlduRzF2T0Q1WWk4eHFodXUzeURlTjdWckd4UA?oc=5",
+   "title": "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5",
+   "cat": "Fed",
+   "source": "Startup Fortune",
+   "when": "2026-11-30T05:21Z"
+  },
+  {
+   "title": "Gold price outlook: Gold tests $3,690 resistance after recovery from 15-month low; what should investors watch next? - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeEg1WXJJOS1Xc283RzZid0V1TnV4eXZudm1OeGRhYWYycGJ2LXRHTzQzU3dkYWhOVW42SnlINDdZX3JwWHRvVTRMSkVUdjl6ZjlkX3J6cjczQ0ZSTGJOQlFnVm81MFotcUhMYWtJZ0JfbXVUOGhveHNqMzg4eGdncDFyVzAzSWs5b0g3dm9wcWFFSjdmUzlfN1pmWWZDOV9NeC0wOHBfS1lhclJ5Q19ONmFtZVM3eUZ3Sjd0RVZRLWxTVmhwVm1jeTdqcUlJc3EwSXJlOTZFZ3VyZDU3RlFxMGdqT29KUzFwaWJ1UGIzTmpSaVJsTl9nZzBIRE5yZlpIOGRPYnhVOVZqX0Rv0gGSAkFVX3lxTFBDVy1fTkFpeEpjNUozREhETW55d0xyUWVzcjlzbXd0emtwbG5CN1ZETmxnUFBaMEVxcjAzclZEejNwTU1QcFFDb0txenJnZ2NJT3ZwcW5wU0ZTeERiaDNIVUxXd3Z6a2lHNnpOX2RzN3N2MWM2QXBWN3hybmdYdnY3c3EwNlc0U2xQUDV2WUU3aWRUTm1VSDJXN2c4QXM4cTFqLTFDN2gwdThQNGZIdVYxbmNzR01hdmJ5aWlpT1o1dUdMbG9xdWpFVDhmeUpVODFjUllHeWRvVmY3ak9KY1hEMzVaWkRTaWd4NVRPXy1xQnAtc1hoN1Q0Wk40aUtkVllLVWpOWXZTTFdJNlBpdXJjMUE?oc=5",
    "cat": "Macro",
-   "source": "theopenpress.in",
-   "when": "2026-11-29T00:25Z"
+   "source": "Livemint",
+   "when": "2026-11-30T05:19Z"
   },
   {
-   "title": "Behavioral Patterns of GDXJ and Institutional Flows - Stock Traders Daily",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFlaMGZmaHlkWUl4Vk5SRHpCcU16OVYya2hlWThpZDRsM0t1eXJ0VHFVNTJUSmt5QUNtcVg5cUdpRjVzNUcxLUtFcEZxdTVabFVkUkMydUg2OW5fV0ItcnVQcThtdUo0bkZ4OXZOTVlOUHJVVkxNcGdPZlp3RkExWHdOUlE4eGo3T1dsRVJqaFFadE40VHYxU3I4UGlmal9Rd2FCUkxQM000R0o4OHdnTW1MR0tlczFFZVNzcG5rS0tMSHdpWXRMWkJydw?oc=5",
+   "title": "Dubai gold prices rise to Dh443 per gram, but third monthly drop looms - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFlBZm84RnF6b0dueXhTdmZNTmFCNFBOVjN4Z2k4cVVmUUtoazdpQmVtdGpDNG1uT2NBMmphNllFSGhQMlR1V0dkU3NDLTVoV1NiOS1sdl9CSVpxazFIaDhBaEZOdHhvYVNEQVphZl9rOEFfZ3o0UE9yeE8zOXR5cktyZ2FLc09uaXplYjNBMm95cTZwRGRkQ184UHpSNGFSUF9KZll4Rno1VXc?oc=5",
+   "cat": "Fed",
+   "source": "Khaleej Times",
+   "when": "2026-11-30T05:18Z"
+  },
+  {
+   "title": "Zcash Holds Near $760 as ETF Flows Turn Positive After Three Weeks - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MZUxFeUFxS0VuM09WeHRoYlJvQVdWei12SmVqc1RSVm5IbEJ4elBTWmlMTmxmSV9tdnlOU0pQNGtKUkZyUjhBQ0kwNElQUjlwRnREX0RXYnJEUQ?oc=5",
    "cat": "ETF flows",
-   "source": "Stock Traders Daily",
-   "when": "2026-11-28T23:54Z"
+   "source": "www.tokenpost.com",
+   "when": "2026-11-30T04:14Z"
+  },
+  {
+   "title": "Gold set for third monthly decline as U.S. jobs data guides rate outlook - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ1pUOW9POWhVT0NreThXYWRUeDg5V1ZOMGhOWHBzVVhtQmhSTFVmaTNMc3ZTZUNaYnVxYjgwbmFQMUZ0by1qR2tVNlQ1dzFlUjM5elNCSS1xTEd2VUpkSjVBc3prdW9TaV9BNzNBODhFYzl6b3ExMEY5ZGswVV9JWXAxcUpmVFFiZ3QwZXRvZkMwMHM?oc=5",
+   "cat": "Fed",
+   "source": "Traders Union",
+   "when": "2026-11-30T04:11Z"
+  },
+  {
+   "title": "Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOelExNGNHVkZZV0kwYVlpcDhBU2h0OXhKZlVuTjVOWjNZTHdyeGxfdTlNQ1JRNE5pR1FpTzJtYjZfbGgzZlNxRDZlelBFWDVNS0RTQ19GUnQ2WDVSYUV3SDRTV2xoVFl6aVNUVnNMU3RhMS1mMElYUzlCdlAtUVNSZl8tQVVlNGtIbEFya0czb0dfTG5ROUNmNU1leFFvcGYtT3YwMzBXTkhka292czFBd0dUeFJPSEpkY1gwY1c2R1h1NHpCZ21pR0JkYlZ3OHVxSnd3WFJ3djFKZDl6Y1BLd18yZ25IYzUzS0kwa1dlSTNvWTlvZ1ZlbzZRUHVlbUlEMGNTLUdteGVnZ9IBjwJBVV95cUxQVW15M1lQUmRHYnh2cmdMcXZpd3E4R3JiYUF4ZGdMaTBuX2Y2d05RMWlCRDNId25zdnpGZUdhQlNSRFRkbzJEVDdjMDAwbURpOWVjWWhXT21EWDlva1RPRUpaOFFWb3pTbzlQeHpyUm04a25IZnVXVDdrV1NMbk56VkNod3cxazZ6bzV6Q1oza3FsY2IweHRSOVUxM3FrQ1k3RGRLNkR6ZF85NDJnaGoyNFBWZlJCd1ZSN0RwRjMxVG5JY1ZFTEpVdjNMUnMtZ1U4NDgwcXpJNU9UWTRNMWd0c0gwYzFrSTJzZkpxelFiOVhfSEtRb1VIZUJUOGdUREI5dlBFMjM0cVQ0bnBvRm9Z?oc=5",
+   "cat": "Fed",
+   "source": "Livemint",
+   "when": "2026-11-30T04:10Z"
+  },
+  {
+   "title": "Zcash Price Forecast: Easing selling pressure puts a ZEC rebound from key support in focus - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV1pSZjFGZUpON0lUblRVTVliOEhDVV9oZkc0d2drdE5sTnFRbnE4LVR5MWJJbmhJbUY5YmNMRlNabkRRLWI0R082azNNN1dtUkJFdUFiVk55dGN2Wjd2ck8wZTd4bUtMNEY0b1FSOVVBT2JhckY5dHBoLVJvRWNTdy1uV19BTVBpT2lZMTlPQWFvTlY3YVJDODNFVzhWS1BDTk03VGV3REJUdXp0Z25IVVR6eTRiU1dwMV9ZTXE4LXpoal84SmRvMHhhTEtzYzd5Q2drXzIyOGhtRmRGSXBaeWJLRQ?oc=5",
+   "cat": "ETF flows",
+   "source": "www.tmgm.com",
+   "when": "2026-11-30T04:09Z"
+  },
+  {
+   "title": "Gold Rebounds Over $200 to a More Than One-Week High as US Nonfarm Payrolls Loom - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3YxeWhzaWp0Nk5HQ2dyTUpoS0hRMm45RWFhWlpmUmF6emRteFd1VmdVYWpnZ08wQTJ3VTNrLVdwbFczWElNMDBQNF9qMFpEX2ZYNkgyM2REZkdINkhHajRidnNUd1VuTmM1dHJUdk1vVVMzWGVEZDZrOHR3Y3RuWWhR?oc=5",
+   "cat": "Fed",
+   "source": "www.tmgm.com",
+   "when": "2026-11-30T04:06Z"
+  },
+  {
+   "title": "【TMGM Financial Recap】Gold Posts Its First Weekly Gain in Three Weeks, Tops $3,700! Can the Rally Continue? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Gek9fX3ZoWEM4eUhoTDczTFlYTGpxc2ZaMW96WUM2S2QwdXJ3SUdjZ2ZuVVdXNHhqLXc5Rk56dEhkQ1pUajZnXzVQUFNobEdTUDVFcHd5emZ0NVV6ZnZHVjVtZGxJRHRlZENQM0hqYWl1MkhSRWhrSVdB?oc=5",
+   "cat": "Central banks",
+   "source": "www.tmgm.com",
+   "when": "2026-11-30T04:06Z"
+  },
+  {
+   "title": "【TMGM Financial Recap】$3,700 Surpassed as Gold Secures First Weekly Gain in Three Weeks: Is Further Upside Ahead? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HdXBMcTNfYU83UHdRSkZnY3hXNXBXd2FTMlhXN0xlc2J4VjZ3ZWRQOTRNMjN5SVlrRktKbWNab3ZMa2pTaC1vN2lJQVZ2WU96VFA1VHV6eDNvOWtLRG01Y3lSTThyaGZ4b3pKcFZlM0hqXzljTWNKTzVsdw?oc=5",
+   "cat": "Geopolitics",
+   "source": "www.tmgm.com",
+   "when": "2026-11-30T03:54Z"
+  },
+  {
+   "title": "Gold Gains As Trump Opens Door To Iran Diplomacy Despite Fed Rate Hike Concerns By Kedia Advisory - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2UyTHc0SXlkUmdOYUNMc05DNldIMlNIR2xQS01MZmk3eUVHdDF5Zzl1X0lwTTEwMXh4N1VtaHBELUg0dzV1MjR0OE1LdVZ3cGYtX0M2R2l3aHJkaUhUNGRad0Z1Y3RfNGRiNzZHZHdrc2k0dDZHT3RmWXJ4el90MmphLXFtYjBiSmlNWVFqMEVzUWFmNXNJSlJseUwtTXRCNlRyU254QWJkT0ZSWTN0S1QwemlDRGw5ekxCdWtMUWJYcnZOaktPdDZzVFdCNmc?oc=5",
+   "cat": "Fed",
+   "source": "Investing.com India",
+   "when": "2026-11-30T03:47Z"
+  },
+  {
+   "title": "Gold's bullish outlook remains bright, but rebound likely to be slow - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
+   "cat": "Macro",
+   "source": "Reuters",
+   "when": "2026-11-30T03:39Z"
+  },
+  {
+   "title": "On the Chain: Bitcoin reclaims US$60,000 as November ETF withdrawals hit record US$5.78 billion - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdTc1SldKaEE2aVdJNEY5d3hQUEcxN2xZeDhMNC1sbGdXN013aXNqZ0g3V2VnblRyYXcyOXBNLUlkVnRaUlFja2ZsMlNTWDZHczlOOWNyS2wwb1ZkUDI4NnBXVzZ6aEk2Vjl0NnhqQ2pSSE9GTXViQkVnM3FyclpDMWlnWWtxWThaTHlNUG91OGNQNDU0b0ZOeVZzRC1tT0N1YW8zYW5taXZEaExNUjNUQnJvRThuMTZJdXpmNmlLRjJXZExuTzlPbnQ4QjJodmpqYjV2akd6TXRlcHZTNUtxRWlmc3h0UU5DU3hOblJVQWZoNTM1N1c3Wg?oc=5",
+   "cat": "ETF flows",
+   "source": "Proactive financial news",
+   "when": "2026-11-30T03:37Z"
+  },
+  {
+   "title": "Gold’s Bull Case Is Intact, But The Bounce Looks Slow - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdldqT0N1Y1YwSW16QWhMX1A0Rlg0NlNweVZSMDZ0SkRvZUloSkFKV1hScXNuendYR0NOaUw2UG9ZbFBaeDl3MWpRVnJWTF9lalBSQ1AwSVRhd3JYcjdpaHhFLVhHTklnY2dUU3lTdE1tbi1EUzBScjBpQWY4ZmRyb21nVmtnYWM?oc=5",
+   "cat": "ETF flows",
+   "source": "Finimize",
+   "when": "2026-11-30T03:02Z"
   }
  ],
  "series": {
   "gold": [
-   4539.9,
    4476.6,
    4439.0,
    4460.7,
@@ -665,7 +664,8 @@
    3651.4,
    3561.9,
    3535.8,
-   3668.5
+   3639.6,
+   3689.3
   ],
   "real_yield": [
    2.44,
