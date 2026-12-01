@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T14:14Z",
- "refreshed": "2026-12-01T14:14Z",
+ "generated": "2026-12-01T20:08Z",
+ "refreshed": "2026-12-01T20:08Z",
  "today": "2026-12-01",
  "health": [
   {
@@ -37,7 +37,7 @@
   "recordDate": "Jan 29, 2026",
   "low": 3469.3,
   "lowDate": "Nov 25, 2026",
-  "price": 3670.0,
+  "price": 3667.0,
   "priceDate": "2026-12-01",
   "priceSource": "xaus.com spot gold"
  },
@@ -126,7 +126,7 @@
    "watch": "A move back above the broken $4,000 area would be the first sign the downtrend is ending.",
    "series": "gold",
    "status": "bearish",
-   "reading": "Gold last closed at $3,670 on 2026-12-01. The 20-day average is $3,825 and the 50-day average is $4,020. That is 34% below the record near $5,600. Source: xaus.com spot gold.",
+   "reading": "Gold last closed at $3,667 on 2026-12-01. The 20-day average is $3,825 and the 50-day average is $4,020. That is 35% below the record near $5,600. Source: xaus.com spot gold.",
    "updated": "2026-12-01",
    "source": "auto"
   }
@@ -159,13 +159,13 @@
  "blowoff": {
   "status": "none",
   "label": "Not present",
-  "reading": "Gold closed at $3,670 on 2026-12-01, 16.6% below its 200-day average of $4,402. 0 of 3 blow-off conditions are met.",
+  "reading": "Gold closed at $3,667 on 2026-12-01, 16.7% below its 200-day average of $4,402. 0 of 3 blow-off conditions are met.",
   "count": 0,
   "checks": [
    {
     "id": "stretch",
     "label": "Distance above the 200-day average",
-    "value": -16.6,
+    "value": -16.7,
     "limit": 25.0,
     "unit": "%",
     "hit": false,
@@ -174,7 +174,7 @@
    {
     "id": "speed",
     "label": "Gain over the last 20 trading days",
-    "value": -7.5,
+    "value": -7.6,
     "limit": 15.0,
     "unit": "%",
     "hit": false,
@@ -192,7 +192,7 @@
    {
     "id": "reversal",
     "label": "Drop from the 20-day high",
-    "value": 10.8,
+    "value": 10.9,
     "limit": 8.0,
     "unit": "%",
     "hit": true,
@@ -394,6 +394,188 @@
  ],
  "headlines": [
   {
+   "title": "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWV9BRHRXQm14OFFBNlAxVmdGM3ZJRU15SGtiU1RkWm9KNTE2M05DU1pHSTRYc0d2T0ZzaEZhaHdkazczdFBNYWZ4LU5XTWtjQlpQeW9wdmcxa3ZnYW5jY2wxZFppWkk1NmJ2d0dScl9FdTZLV1RHNDBqQnBWMnZhSUxwTDRIY1RZWDdDbkYtYzUtS0hpQWNRaHgyRGFpRXdvdTFrUFVzb0YyNVlYN0t2ckVCbDU?oc=5",
+   "cat": "Fed",
+   "source": "FOREX.com",
+   "when": "2026-12-01T19:41Z"
+  },
+  {
+   "title": "Gold declines as firm dollar weighs; US jobs data in focus - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMllONmtqc1BLQTZ5WXNwTWNWMkRkOFJ0TjEteG9Ed0FPNG5OVkFjWlMxY1g0Yl9oRUxwelBXUWN3b0hFUldYQ3B6LU9DSEMwMWlGQkpnMnd1dzlfcnpRVWxqYUdOQlhwZm5iSzNNekE4eFZHbzl0UnVWZmFKSEYybHNGNWRuVXM3RnpxS1Y2UU9CSGFHMWdsNzlOc3BCa0huMVRwcnR2OTZ1THBjOFHSAbMBQVVfeXFMUDU0UTRFMTM4ZEhmb0YyOTJ0YUVfOGxCTkFfRUc3bHMxV213WTd1Q3Q0c0NvOThmeFR0WVg2TXVIbkMxaEp0d0xBdWU5N29jREZsRTZKdFhocnpwWGZwRWtqamRQdEVQWWlJaWI2STdMRFVma0NFMW9NN0RzVEt1Z2YxMzdmNUtLZHZJX3p2OXNqQndIQUNEUzdMNEk5YVcwX1hXTDFac3FLVmYySVRYY1dYU2M?oc=5",
+   "cat": "Fed",
+   "source": "Livemint",
+   "when": "2026-12-01T19:37Z"
+  },
+  {
+   "title": "Gold and silver futures fell for a third straig... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTmU3d1E2OWFyUVhnQU9ZeHUzb0E4NV9BQ0R2T2MzVmpKZF9ZTEFDdVVtc283ZlVGYTJnbXJvOVV2dUJ4WkhKbEdhZlQ3azZ3TkRvZ0toTmVkVW0zaGZlZG9Md0tGTDRXdWxmdDZsVElQQTRNakViN1FyVzdKZy1LMHRYSnlpT00?oc=5",
+   "cat": "Fed",
+   "source": "Pluang",
+   "when": "2026-12-01T19:32Z"
+  },
+  {
+   "title": "Firm US data supports gold risk as higher yields shift demand preference - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0N4UldVU3dMZHR5ZEdZamZVX1gxRV9wcExBS09HYWZnaFVqdEVEb0pCamNfT1ZoQXBmVzFqN2RwcW9WVFVKeTB6TW5lclEycDN3eGwwcjVjR1RZRExlQU5CcXdYZlZabGVKRmFBTXVRZ3pqenJKVlN5TVQwbngxN25qSFU2UQ?oc=5",
+   "cat": "Fed",
+   "source": "Traders Union",
+   "when": "2026-12-01T19:32Z"
+  },
+  {
+   "title": "Gold and Silver Prices Just Fell for a Third Straight Month - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2pNZ2xYRUJTV004X1FNX0hSSVp4cFNaSGRqRHFYU21QLS1jeDRNS2Faamd6T0JwcS1ISmVYSDhwLWsxbmItSE1VR1pyN1lLX2tpVVNteDVDZ1FoSEM0Q1BVekN3SlhIeVRQeTRjNEMyS2JNc3h5dEJmcUdvZ1dfZVRySkxBWnV6d1JTb0xMSmVDTlhlYmVmd2dzM0Jqd2pSdGZWQk53?oc=5",
+   "cat": "Fed",
+   "source": "24/7 Wall St.",
+   "when": "2026-12-01T19:22Z"
+  },
+  {
+   "title": "Gold price buckles as 10-year Treasury yields top 5%, NFP looms - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0ZBQUxCZDJFMjBQMS1Xa0E5aVUxZmNJQTBBZWtqZ3QxQ1dEbTFqemZXNE9Ka0RNaVBUaDlMQjhySEExUU5WU2ZneUUwZUctQktEX3IySExnU3J4YmwzZ2YzWFJ1MVVDUDRmVnd6VVVwcERjNFRJTktHd2hDVVJJZzAwTVViekpuVkpXQ2s0M3ZLTmEyWXZNc2lCdXRHSUxmNTA5SE4xcw?oc=5",
+   "cat": "Macro",
+   "source": "FXStreet",
+   "when": "2026-12-01T18:39Z"
+  },
+  {
+   "title": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch? - theopenpress.in",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMklmM1BOcVVRazFMaFdIM21DQnRfaVc2SnBNZm44LXRHcE96N0NZcGdYV2hVT2R6Zm84YlFrbUt6YUlSQXVkcTNubkVaaDVuenJBRzg5d2J3YTVmSUVHVk05M0tlcUVIaUJfemtnb2w2ZmpvOHRGajhoVFdid0hzVWFuelhvOXAwUEU0Rg?oc=5",
+   "cat": "Macro",
+   "source": "theopenpress.in",
+   "when": "2026-12-01T18:39Z"
+  },
+  {
+   "title": "Gold price slump fails to shake Indian ETF investors: Why Tata Asset Management remains bullish despite Nov correction - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcHVnVktLc202U19uOEJNdXFPX3pMcnNnbzRaY3BNamdCT3diNGVfSkhYdDlfaEIyaG5oUWpvWDBBYUt5bHp6UVgzWDk5SzRELTNxSGtfTG96b2t0dmtJYnh6b2dDaG9WZktzQURMUkhheXdfb2RxaU1QQ0R5ZnYyQTBQMnlSUFY2QWVER2dnYnYwMkVOZmMteFZUdC1vZDhwbWd2R0JkLTNjemt4R01vTHIxZllmU2RqUmNSTTl0d1lka3U4ZUIyYVA5RHp4WUZqYlRkQjRheWFaenQyZFFTSnNJTUdDcXExVVEyTmtHRGMwUmhuaGdUWW9SbG_SAYICQVVfeXFMUHpGX3lhc0xVYzgzZkJhaVlKV2t3M0ZqcGJaMDl3WWd2b19SNTVJbHpMaXZMY1RoNFJpU2hOWGJYSWFsRm1XQUlGNEdZNXlobW5hWXFFME9mUU5pYXFTR3hjMkRTUTkxQTVDOUJUS2hSdjBBSS1jaTRyOHUzT3RpQVhnRHh2eXAyUmtTX1hCZE54ZkNyTk4wYURhNU1ENURMdDBUZm93UEpVSWtSUkM3NTRFZW95aDNKU01BSWVabUh5R25fQk5haUU4OUpCcUM3WFA4Q0UyaHlhQWx0dE9FdEtwV3RBQkM0QVVKQjh2U1dtaWM0SjlyWXIzSHFLVVFZV0xB?oc=5",
+   "cat": "ETF flows",
+   "source": "Livemint",
+   "when": "2026-12-01T18:21Z"
+  },
+  {
+   "title": "Platinum price analysis ahead of US jobs data; Fed decision in focus - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTzJsZXlPZWZWX2FIZ2xMSjZfVHBFU3pPMXVVTTMzNnQ3eWxud0xUaDRHc3h0cks2Tk9IekxlZHk0bFY5VF9KODJISmdPWjNPd1VqUHB1bmhVbVRlcHBHMHpyTDNsbWlDdVg2cGxQUGNlUlBsR3BnRm9uX0thcVhmT3Jwa1JUU09WUW5UUnBGTUdqWE1FWWdCaWtWOWtzblJ1bnJ3SXBn?oc=5",
+   "cat": "Geopolitics",
+   "source": "Invezz",
+   "when": "2026-12-01T18:17Z"
+  },
+  {
+   "title": "Spot Gold Slides to $3,604 as Strong Dollar and Fed Rate Bets Weigh on Investors - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejRROThvOXVhbTgyeW9GMXhQVjBYZjJKNHgtNmV6T0Mxblg0NFI0N2szUThiYTM4MXlrQWZYZW5vUFJnUTlVU0Nla3RCZ0licXFBR3JSdXBYY3I1V1BkRllVb3Z3anZjWUF1NGQ3eTlhTGhZWnpXM0NkekpsSTQyQ29ZOUNWWDl4SlNGWnRJcUVkS0IwZnEzSzhsU3NOOWFNeEdDNE0zNHA5NEdD?oc=5",
+   "cat": "Fed",
+   "source": "TipRanks",
+   "when": "2026-12-01T18:11Z"
+  },
+  {
+   "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2RGQ2RzRXg2ZWlZb3g1T2xSd1c3TXo4dTFzazRYbVJYM05PdGktMHJQUFB4dXpmOWZCM2JZTkViOXBxUk9yLTJKNnF1MGN4UVpyRDVPenZLSUFKMnRuOWJTVHE0OWVvYnNERkJFMmVPVUYxNXJsOUZQYnlQUGJ6Ymt6T3prSm8xeUoyLUhJR2VoSzUxU3FFUFJrZGxiX0JsWmVwSHRB?oc=5",
+   "cat": "Fed",
+   "source": "Yahoo Finance",
+   "when": "2026-12-01T18:00Z"
+  },
+  {
+   "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXRMSnlwVThxc05fVGlHVjNxakFxajE5dE1UY2l4QnRQLVJCZGRsUF9aVmZ2SWZZMV9QcmRGTFRGU2NfMU9SWWtPNzlNU05LQ0pNcHA1ejRwVmdVLXNLejZsQkp0UEtQZURjQzVqVXhteDBaVWZwZFBGT3YwWnV0Qktra1ZRdHhnZVBndHFycTUxSXktTHdrM055U04tYUpqT2hyb0J4YVhITFlsN0RqYXFacFLSAboBQVVfeXFMT2NpbGtmanJtTVd2N2ZMN21mWUxrYUlVX3NTNzJsLTlfLVY3MzFDWTBnYnp2S2xfZmtNM1BtdnFaTXhObjF2M2E4Y0dNclBZRWtEWUpzdW51cXVuZXBpOWJKWWtqd0FZc3RuUkhrOXAwZWUtTWxZYzFYRmNVZWdwZzEwLXltWllCdWtRQllFaTEtTTFKTGRUYmNVSTJCYUpqeDEwRThUckZHd2R3UWtIZkVTcmQ3cEdMdmhn?oc=5",
+   "cat": "Fed",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "when": "2026-12-01T18:00Z"
+  },
+  {
+   "title": "Metals Slide as Strong Data Lifts Rate Bets - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0o1SDhJd0pxODJLM0RPQng2aDFSNkhxNDl0T1VqaWtEQ21HUGw5dTB6Z0d1XzNTMlBCdWZsWFlpTWViR1NYZ3p1Q3pFdE1ockJXLXJtTnRLcnVQaGU1aElNVlZIbmlTMnVpM2V3WXE2UllzZUhmcWdiZWpubHhpMkFUaHFIRlZKZVBqa21kSFg?oc=5",
+   "cat": "Fed",
+   "source": "Wisevoter",
+   "when": "2026-12-01T17:35Z"
+  },
+  {
+   "title": "Gold prices outlook for December: Will fed rate hikes, US jobs data and $3,500 support level trigger the next move? - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR253VkVicjF4U3BMMzhUR29hQnlmRmRWcWZ1ZHJwaWxjV3lzb083dkFYcHh1X3Y1NmV3RUVBeHpyRU5ORDdqS3VtYnFFeXp4Y1dvMWdwa00tdndmTU9lbkQ2b1RNZEpyaEFWU250YjlFX1dyb3NFZjVOR3RhdHRaWnFpSlZIZjlHWUNPazlrN19HS1hGcXM4M0xxNG81VjYwSEJ5TEV2VlU4dFRvOW1WRTFJcnNNX1JsMHBrTnZUWVZhQlRZbnlsbGlubkpOT0dLdXZfT0I2V3QySDd5cXUyM01fTjczakNVWWluMDhSaTJXRXZiOHpj0gH8AUFVX3lxTE9aa3YzeUtMZzJNWE9XZ19lNEtwaXpEYlpDYTBKUDE0SGVLbHMyWUpQRlEtNktueENEZmQzd1k3VmtYbXFpS0ZpbUUtalpTUFpqUDc1Tm5JeUwxNFJWQldwRGtRNjFFbXh3UGY3Mll6ZDlYaHJUa3NTeGNRUWowS0FnTGdKelBPcVhveWY5SXE1NnJSSVRzdVhEM1pSdk15NUxqazEydndtbFN2WktkMUNoVGFkZXRZRkhhUnZ6UDJTY1FrcV9ZbEhWei1RbHJJZWloelNTYlAtY2xTX2tvWm1JUUNuTW1iMWFkd0E5SlpER0ZKVkY2WklvR3B5Zg?oc=5",
+   "cat": "Fed",
+   "source": "Livemint",
+   "when": "2026-12-01T17:33Z"
+  },
+  {
+   "title": "Gold Price Forecast: XAU/USD Stalls at $3,630 Under $3,700 as Yields Hit 5%, $3,785 Target Still in Play - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVp4eEJ4OWMxX25JSndpdFBlQldpajZ3ZzRLbDlyT2tkZks3VUpTMDhWTGVDc2RNbUZaMEZYU0lHQk1mcDhnSVJZZFdaSjR1c0EyaDRVMzBWRm1tRWQtVHViVEczTkppVzdjSWtxWnp5ZVptbTdDNG1uNVMtX0p1MFRkNk9TcXpmdjdxVXB2T3VIanBMN1FYRk9yZkdOTGg0NDloRGQwVzlUTmVHa2s3SjJyWjRpOWFw?oc=5",
+   "cat": "Central banks",
+   "source": "TradingNEWS",
+   "when": "2026-12-01T17:22Z"
+  },
+  {
+   "title": "Gold Crash Loading Again? MCX Rates Crack Below Rs 1.23 Lakh As US Yields Spike 10 Bps - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejBKajR4YzdtMlY0bTc4N1JGVkhWc044SlQ0WVZhQjhmMU82WmhPdU03ZWVzREt0RlBEM3gxRWRRSk9FV3VMZy1VMFBQZC1zUFBaenJKZFQ2N2Z2S0xNaVR2ZGpEUEFqZXFiR1E3d3N3enc4QkFZRXktNElONUhKQ2pRRnp5THZGUGFtYWdnc29HN2poM3R3ZUhyVVIzbTlLaHNzSHpUOUdOVzFtcXpuVGpMeFB6emFpdURBQWYzS1NhMzYzZF9PdmdmMk8tZ9IB1gFBVV95cUxQZTVfdE14bkRxU2ZZRzA2STJwZUdBWDFnaldWOW5HdmtUSHgtanUzdFRBcEUxZEItMGg2bG9oWXVLNVJWckV3cS16NWZWWE1yTUVHRmg2MzA3dlhyUE5yMWJKb1pqVmdQeUJCWElYWndhQ2NqbDFqbURaT21nYzQ0b0ZCN0JfNnBzbS1lcFpJVWxiVW1Rb09NX3dlQU40V0Uzd3dHMDdSZkFRVmV4MmpIbGpCTkRUVFFmOWVKM3pDdDdLS2t2M2Rpbnk1RnctYmpTa09UV1pB?oc=5",
+   "cat": "Macro",
+   "source": "NDTV Profit",
+   "when": "2026-12-01T16:41Z"
+  },
+  {
+   "title": "Making sense of gold’s counterintuitive behaviour - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFFGWXVDMjNJbU1SVjR6d09aMmJDUDBrLVR1QU5xMTQ1Z3hQWXVBNl9YdHpOaWJocXdUUmRwdmpoUVJBTk5WRFZqNDcxLVhmUi1PV0dlLXU0R3JoYm1fam83U0dBS09hUVdKRHRVeHl5YlRkWS1xSnl1SUZmbU53QTZ2WHhnTmtTa1ZMYzFuWUFtYWJjVWRkWk5LNXVMOUNtVkRubGkyMXFnVFozRmhLZW9yaUs2Q1JzQkdOREotYkFxSlVTVDljYndvMHlBaGs?oc=5",
+   "cat": "ETF flows",
+   "source": "The Globe and Mail",
+   "when": "2026-12-01T15:59Z"
+  },
+  {
+   "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTVaWlF5b2JQLUpGbXlpRnJ2dWF1aXlSQXBhRUdIaHplaEI2ancxRnBoUEdyZWZ5YkE3NnBaYy1GNzlwWXcwZm1MX1BNNF9JWFBmZ0lnTmJPUEFOdFM5SmNwQXk3VVMzSnpfMFlXcHVySXZfSXcwX1VTSGhIbjJHSU0yMU9mZUpwYUlXbTJHLVRBWGVSemtoVk5OTDd0bnhGaUtOQzAzVUpTVllEX1NHUFpkb0Y?oc=5",
+   "cat": "Fed",
+   "source": "Bloomberg",
+   "when": "2026-12-01T15:58Z"
+  },
+  {
+   "title": "SCHD ETF is hovering near its record high as inflows surge: how high can it get? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUNOT2JKbE40VFJoYmFIWXNIUVNqU0FlSEk4TWxyX3d6ZWswRl9fb3JkX3pzUngzcV9CTWxScWhfZU9XMW5OQ0JYZlVFTHNkVGJSWnExa0FrYllmaC00VGR6UkJBa1Z1a3FvcV9VbkhmOHJRQTB4UFFYSExFSFAwdDBVYjV0eEZBYkpxWTdldkMyV2tVMkF2QzVUdV96RmdOQlVZUDBBdU5Za25jUF9Sa05ySWptTzJu?oc=5",
+   "cat": "ETF flows",
+   "source": "Invezz",
+   "when": "2026-12-01T15:52Z"
+  },
+  {
+   "title": "Gold price fall puts India's gold loan market at risk; Borrowers face margin calls, lenders brace for losses - bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTnFYd3JNRVJuSzh1bG1OeWJqNVhjSzhHVW5KVzBsejVmMXdQaUFWN0Rqci1UUGc0S29ndUFTandlcks2MUFuWlNwb0JUOGxLRVhHd1ktMkI0NG5mTkNySWpqNFh1WkhRdGt6YmpiUkJ6Z2xocC0zaWQxbl9hUE55cVVQMDlQZy1uZ3gwNG9jM0FrS1ZocWFLRUwxUGdiQUFkUkhheENaSW9fa1c0MTVITVVSSjBWNjgtNXpfOVpDTHNMdmVSMVFZdUh4ZkFLcjRyRHVCNTBMVklxb1Y3NkZhUGhudDI3QWtHQTB5YjFJNGV1bkVRdFRvVUdB0gH_AUFVX3lxTE5xeW9hZ1Rid3ZOS1JfRjY0Wk9OaElYNHFDWDZ3ZGtZVmR1WW83UW9GdEVLc1NDdWNUY1dTZHIxRU1QSUVqaDZidUNuTklVcnJQak1TeGhYRUNSZkpITXFGMG1sNDB3dkZVam9OSVltOVk2RDBDU1hZTVRob2o4ekc3Rm9yQXVvcGZqTDFmOVR5aEZGbUhNTDhfdFktRk1QWG91d3NRZDBCQ2Q1UG5LTDBWZGVJSllNSVlQekNBNmVVZ2k5ejFmdEQyV2NMWTZlVWx0TFFwRVZEaFFFQnVBbDFNdU5aRDdkVVF0WERRMTBqU0ZJd2RleWg5VzVCTEViMA?oc=5",
+   "cat": "Fed",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "when": "2026-12-01T15:44Z"
+  },
+  {
+   "title": "Gold slides toward $3,600 as upbeat US economic data lift US Dollar and Treasury yields - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFNaZDN1eEhQQktDeUtOVlB4ZXNZMUZJejNOWURGbkZoUnVJbFBJVHk2OVFtZHBMZTZaNXdYVVUzM05XcVVPOUFIYjRPTXAwa2tDVFZqSFRSZVYxU3RyVTZwbHZic2U2ZFhLUHRYNk8weWt1YWplY3FYaTR0TFUwM25NM0VfaHhGY2pZNjZ3Z1I0TjR5dGxLbEx0NEVFRTZhY3Bj?oc=5",
+   "cat": "Macro",
+   "source": "FXStreet",
+   "when": "2026-12-01T15:30Z"
+  },
+  {
+   "title": "Gold Rises as Traders Weigh Fed Rate Hike Bets, Equities Rally - Advisor Perspectives",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXdqMlVld1I3U3FPME9ZOHVwbHExc09YbTZpRW9aNTI5X081TjFickwxbHlMQnJvM2w2djUtdHNDblR3YlpXZTcyX0UzeGdtdE1pSDUxdWJReWt5bGVCeUgzNkNuQnNQNXR4bnA0eU9FMmI0ZUZHTUsyVVRQMlhpZ3ZkWEctakJJaUx0UDlIaGdtc05TM2ZOQWNMeDBtUUwx?oc=5",
+   "cat": "Fed",
+   "source": "Advisor Perspectives",
+   "when": "2026-12-01T15:28Z"
+  },
+  {
+   "title": "Gold and silver prices today, December 1: Check 24K, 22K gold and 999 silver rates in Mumbai, Delhi, Bengaluru - IBTimes India",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSUtjMFRUM3hmVVMwbUJCSC03YzZtMTZZWGtXMkhWTFZibzYxR1FwWDd6MUoyWkRsd0pRVGh4ZllqMlNvanZqM3ppQU9lUndrVHJUWTVYMHpEV3dfVDc2N2Y4VDlXWlZhY0dmQXR2SVdLMUJiNmZ4MFBUUmgwamhIOWpxUW1fUVZPVjM5YWRiakR4WnlHbE9NS0REU0diTXJ3eGI5dGVEZE5OWmVRRkE2eTFvcDdqRm1n?oc=5",
+   "cat": "Macro",
+   "source": "IBTimes India",
+   "when": "2026-12-01T15:19Z"
+  },
+  {
+   "title": "Live Updates: Gold rates in Pakistan - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fWHJ6RkhtWTJCNHpNSGNHQWFLVnpDRERDbDlBS05nd2tKenRjMWRuMzd1QTh0WXZUQk5MclBDckxXS2ZHQzY3LTUwcWFJeDJxSTdF?oc=5",
+   "cat": "Macro",
+   "source": "Business Recorder",
+   "when": "2026-12-01T15:14Z"
+  },
+  {
+   "title": "UBS Trims Gold Price Forecast for 2026 and 2027 as Bullion Underperforms - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSjFaZllaUmFSY3Q4cGRLRVJMby13U2YtNWI1YUpJbHZaQ0lHS29HUTBhSWgyelZTOTgtMXJQTHV1eTY4N0pZaF80My1UZXdIZUxoQzZqUXRxMGxNRzZQeE5rc2FzdjlLdVJPN19vRnB5c3RzbHFVZkllci1TMGJVZ2M5XzZiWWJET2RoZjBjTTBpUTNaOGhidGdRXzN2ZjJGbkRmbGNWMXJLODJWT1E?oc=5",
+   "cat": "Fed",
+   "source": "CoinCodex",
+   "when": "2026-12-01T15:02Z"
+  },
+  {
+   "title": "World Gold Council: Central Bank Buying Hits 321t in Q3 2026 - The Fintech Times",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaTFBNjNhNWJfdUctNWRJTUZsMjFTY3RQcnRLZWFDb2c2MmlvZzBqVVJEN0FlWjRTZ3RPZEJNcnYxUDhHVTJ1dEhXTU5uSF85UUcxZ2ZicTI3Vk5DWkJCLUh5QjlnMC1nbktreHc1R1AzdkE1dGt3NGF2Ml8tbkdnSXd1dHpIa0pwcTlNLWRjNWdDUQ?oc=5",
+   "cat": "Central banks",
+   "source": "The Fintech Times",
+   "when": "2026-12-01T14:23Z"
+  },
+  {
    "title": "Gold ETF outflows test long-term investors' resolve - AMWatch",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wajR5RjA5aTZMQlRfVVktd0IzanB0cklQVUFPZkpvd1hKRnR3REt1c1JMRWpXZEJFenFrd210czQwWjVCUWxVcEdSVEdHMjlDZDVtVnJCX2M1dXBrb2Y4VkwyR01fenQwN2MxSFB3VQ?oc=5",
    "cat": "Fed",
@@ -408,200 +590,18 @@
    "when": "2026-12-01T13:33Z"
   },
   {
-   "title": "What three Fed hikes by March 2027 would mean for Gold - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHJVb1ZsZHFYTk1NMXVQNkxaWDB4bkxQUmMxa3FqZmlQQzF3NW1PM0tITnhrNFVLWlBoVjRKQktBMFpaVFlaYVFtbzFRWWFYVHdBTTNiUUU1dHhWRGpxYXVXazZKU29UcGtBcUI5d09oQ2xaWXdJVWk4MXQ2dEdGY0x5UlNTWkdtbGFfTENEczl4ai1DQzdYeWxkZjliWWljT05F?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-01T12:54Z"
+   "title": "Bitcoin ETFs Bleed $5 Billion. BlackRock Says There’s Still a Queue for IBIT - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0dYblM0OUtic18wdXcxajRfSl9Za3hveFB1VFc3RjljcE1sd3B1NnpzeWlubndqRThzZi1BX1pkYnNPUnZtREZEU3FQTHhzNG1pcXdXZzhNa0JobjZBQUF3a09leHZzallZZnJmY3ZQSGdTZHZnVW5JVUtuTG82M1dOaFRCa1RpY0tNamNLTmNoaVdLTXZxU0Q3UlZ6WnVGTE80ZU0wVDVxWFR2enhZSUJkaTZ3bFZxZVpmUW5rSnk4MVVsTkU5aFZ4bFQ5UQ?oc=5",
+   "cat": "ETF flows",
+   "source": "TradingView",
+   "when": "2026-12-01T13:30Z"
   },
   {
-   "title": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch? - theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMklmM1BOcVVRazFMaFdIM21DQnRfaVc2SnBNZm44LXRHcE96N0NZcGdYV2hVT2R6Zm84YlFrbUt6YUlSQXVkcTNubkVaaDVuenJBRzg5d2J3YTVmSUVHVk05M0tlcUVIaUJfemtnb2w2ZmpvOHRGajhoVFdid0hzVWFuelhvOXAwUEU0Rg?oc=5",
-   "cat": "Macro",
-   "source": "theopenpress.in",
-   "when": "2026-12-01T12:53Z"
-  },
-  {
-   "title": "Gold in 2027: The Royal Mint's Stuart O'Reilly reveals the forces shaping the price - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ3A4MTNadm9HcFNjUENGOXU1U05yR1ZES3RFYVdBQXdKN0Y4UlktYWcwWi1IV01icGIzWGJwRjl6WEpLWHJlb244NTIyY0xEelhJM1dkT2VmNXNQenFrekxKdUFHRkdJZ3NVXzFCb0psYmZHaEVhSER6WHY5enNZZUNaM0c3dXIxMTNBUTg3V0x6eWRQSFZiNzZxN09NTTNEUjBpTTVnc0l1M1JVTWtVNm1Tc3JJbHkxYlRFSy14OExrTFRsN2ZJbldjRHVkcnUwSlRWYkRYOGhGVzg?oc=5",
-   "cat": "Geopolitics",
-   "source": "Proactive financial news",
-   "when": "2026-12-01T12:50Z"
-  },
-  {
-   "title": "Gold Futures Close Marginally Higher Despite US Interest Rate Hike Concerns - BernamaBiz",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMODhObm85ZXRIRUkxWWpCZXdRUmoxLTJWaGFONWVnREVtX3laY3ZpZGh1cFRNcTBhd3FsVXdjN2c5R2ZObFRzUE9ZTEJuVXpYQnpGZkZZZDQyZw?oc=5",
-   "cat": "Fed",
-   "source": "BernamaBiz",
-   "when": "2026-12-01T12:08Z"
-  },
-  {
-   "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVlOVnQ1bWlyakxSRGtpaFl5TWg1ei1YVU5MRE1BNUtsc3hCTHVSNUl4RHduS3VYVU04NnhoSi1BVm4tNnJzMmdRdU5vampSN05jemZ4eFVOX0dubEV6Rm1uY2R5U3lZTUtGcjRKREpKTzF4SU5ibk9wSWRHVV94TU9VWHpmbmtWTk50ZGhfenBGQkctMmxVOQ?oc=5",
-   "cat": "Fed",
-   "source": "Yahoo Finance",
-   "when": "2026-12-01T12:00Z"
-  },
-  {
-   "title": "Gold price fall puts India's gold loan market at risk; Borrowers face margin calls, lenders brace for losses - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSHdQQ291XzZiaFZXekFkSnNlY1R6dkJnYTNYZ3hTNVd5TDVFYnhCZ3UxU3FtTkxQM1JCWVhzaG43aUZFT0ExQnJsMGZNTzB2c1dRY0w1RWhlTFVTRnZTSmtQS1F6ZlJBc2tWSmhSZC1lZXZyckZmb2lRNkNhY0xGT01KcndyQmFKSFA2dnBocl82VDlSTDJvcFE3ZktKTXVhU1U1dGlNc2czUXctRUtiQWtVUlhMaVV3aUhmZl9ENVp4LVYxT29OeEE0UDdhaTZVQ3dBSUZDek11WmJQNkpJdmIxamlUU3dYblp3Mw?oc=5",
-   "cat": "Fed",
-   "source": "ANI News",
-   "when": "2026-12-01T11:57Z"
-  },
-  {
-   "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTVaWlF5b2JQLUpGbXlpRnJ2dWF1aXlSQXBhRUdIaHplaEI2ancxRnBoUEdyZWZ5YkE3NnBaYy1GNzlwWXcwZm1MX1BNNF9JWFBmZ0lnTmJPUEFOdFM5SmNwQXk3VVMzSnpfMFlXcHVySXZfSXcwX1VTSGhIbjJHSU0yMU9mZUpwYUlXbTJHLVRBWGVSemtoVk5OTDd0bnhGaUtOQzAzVUpTVllEX1NHUFpkb0Y?oc=5",
-   "cat": "Fed",
-   "source": "Bloomberg.com",
-   "when": "2026-12-01T11:13Z"
-  },
-  {
-   "title": "Gold edges higher as US Dollar retreats from 20-month high - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFNaZDN1eEhQQktDeUtOVlB4ZXNZMUZJejNOWURGbkZoUnVJbFBJVHk2OVFtZHBMZTZaNXdYVVUzM05XcVVPOUFIYjRPTXAwa2tDVFZqSFRSZVYxU3RyVTZwbHZic2U2ZFhLUHRYNk8weWt1YWplY3FYaTR0TFUwM25NM0VfaHhGY2pZNjZ3Z1I0TjR5dGxLbEx0NEVFRTZhY3Bj?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-01T11:00Z"
-  },
-  {
-   "title": "Gold and silver prices decline in Pakistan - ARYnews.tv",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10TE5YSHRpU0FaLXNVYm8tb1F5d3FFUUdlQjZTMzM5alNpc3JlRjhtaTJPMnJDd3A4Y0N2RFZQQnVqbXMxVlJSbFBhMnYxSHFBRGk0bG9WVWlJcnVpcXR0c3RmRi1xU3ZyY2VOODhB?oc=5",
-   "cat": "Macro",
-   "source": "ARYnews.tv",
-   "when": "2026-12-01T10:33Z"
-  },
-  {
-   "title": "Spot Gold Rises to $3,635 as US Gold Futures Slip Ahead of Employment Data and Federal Reserve Decision - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGNNNk9jdW5wMjVCM3k4ZHQxeWdRZkR1dmlEOThQcFRNd1VFNHdDY0swRWFjVDhUZlFjWnRMV3pWSC1WUUl1RUxiMVJNQVZtMUZRdlIzRUpsQkFfMElTa1IzX1BBTE5Lal9rd0V1U1RGVVBRdGQ3NF9ZcXVOYzZYTDc2dzJUTVZYRFR4TDYzX1B3dGxxZlE?oc=5",
-   "cat": "Fed",
-   "source": "Yahoo Finance",
-   "when": "2026-12-01T10:25Z"
-  },
-  {
-   "title": "Agra youth missing for 6 weeks after joining Russian army, family fears he was sent to Russia-Ukraine war - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOakd5cG9SdzNrVy1BMmVXUU43Q3F4bF8tQXA5S1pzRjJET3lOaC1ncWprS1dGWTFsQks0bnlwSWVOUHFrazR2dkE3cHJYWUtYenBHYzlIdDJWV0xjbTFCVG0zMmxJekdLazdwa181dEtoS29aT2lXTEdaT09JelRfRlRjaC1USXZWS1cyU0RsWHhYVnBLTWhWNkZlY2ZLYUlUZlEzZHdtUmxITDJOTjZ4VGpPMEVYQVBwS0NGajgwOGV2YXNZTXlPQkw5bnU4X0xLOGxIVDd0YVZENmVsYjJkenlmaFBteHpOQUY5RjRYSFNPcU1qWlRucjVQcG9XUnZPcDJtR1BTOEZxbnhRc1NPdjBHRUZSWjV3N1VpZnlvd05pX1dHYUZNSnI0bUVxLWpyQ09LR1dVbGYydjZFTy04dW1n0gHHAkFVX3lxTE5QMFdVYXRSZU9PakwyQkZ0RmRydzR4MWdsSzVJR2pmNXd3U0c5ME1DajZnUDc2UlVGcEFjNWlQVEE0S1RZaWtyT0tBSjFDSGVwNTE0aFVpT3RIa1F4VHEyZ0JnMVdiR3BCeXdqaVlyMjdJbkp4QVlTc3M2QWJFbTFsTXlrZzgxeHp4WnRQOVdDNzluc0Fya0RPMkRvRllVYURHa2hXTjJsNjZ0OHExQ0dzOGlwcVZsLXFjQTMzZzVxd2Fid21lTkxWWFYzWDJMLUNaVzc2a3lUN1MzdG52X2hIVDdoUUZsZEVZQklzLWhaaG9RZjhyOExVODRLZnRBYUdXbDdFTmlsLWFFcm1Jd3E2bVhQMXRETktBZHdCWFFwZVQ5QkV2d3hFeDlISlNKQ2RFT0F4ajBKVnVtczB3MzFMQVRnalNSUQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "The Times of India",
-   "when": "2026-12-01T10:11Z"
-  },
-  {
-   "title": "Vesuvius accepts RHI Magnesita’s £1.4bn offer - Investors' Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGx1TnBsc2xxWUxDWXpGczZaMW5jX1FETkNac2dfam9qcXVCTWlhZ0FvbnMyZzBSLXdKclNqeDhaSVpvWEg0TEp1TXdjM1lVWDQ1YkROd3ZyUkM2ZTZpOXpYY0dKWXdzcFRkc1JCNExFYnRNZkxQQWlFa291Q3NEQ2hTQXAtc0xP?oc=5",
-   "cat": "Geopolitics",
-   "source": "Investors' Chronicle",
-   "when": "2026-12-01T10:05Z"
-  },
-  {
-   "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
-   "cat": "Fed",
-   "source": "Beinsure",
-   "when": "2026-12-01T09:55Z"
-  },
-  {
-   "title": "Gold in Egypt Loses EGP 370 in November as Ounce Falls $247 - Sada Elbalad English",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGQ5bFo4a21YOU5JakpyVVpYYUtiNDd2TFg2aG1pVVNXS3ZqdjllYlVidnpzY2NWTzYtS2hDeXp6XzlSZVh6YXlEQVV5cGtYMEV2bEE4RG00QnV2QVdlc1NGWExXYkh0SzR2dzlwaXNmNTk1TFYtaE5QZXA0MVZURA?oc=5",
-   "cat": "Macro",
-   "source": "Sada Elbalad English",
-   "when": "2026-12-01T09:21Z"
-  },
-  {
-   "title": "Gold slides for 3rd straight month amid strong dollar, Fed rate-hike expectations - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZ0bllMTWUxb2cxV1JrNWVCaEowcmh5dnVuZXQ5b2RKam51U2hJTmMyZzIyTzhSczRGbDVndU94Z2wyQ1V4OHA0QVZ5aDE3MjZTOWhiMFFnTmlZenhJNzBuTnhObGJpMUh0eVpqTTNGUllHZTExbWNVbGpyUUZWbzVOeGlLeEhDclROV1BkWi1meXdRajE0Si1FTE5SeEN0a3NIdE1zWUkyWWs5bkJaaHJHV1hwRGUyenIzdFpB?oc=5",
-   "cat": "Fed",
-   "source": "Anadolu Ajansı",
-   "when": "2026-12-01T09:07Z"
-  },
-  {
-   "title": "Gold looks to extend rebound above $3,650 as USD retreats further from 20-month peak - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1dxRjVjME5tQ3NBT3RHN0xtaWRzZy1JQ2RpYkYzRkYyTUpoNnpzUXVaQkpEZWNOMDA3OUl5QTJxWlBScXN4UGVqZ3AtU2N6SjgteXRsY1lXNERSZHR3Ti1SU1ZxeURFOGhZeEpGQXBWLWx2c0M0ZVdPcTNWa2FESWhiUGo5blhmN1I2TS1iazc4ZDl0VHJHblozMVJJa001aGVxbFF1X3dXTklydEN4T0RZVzNIYmVYUks1bWFhRQ?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-01T08:51Z"
-  },
-  {
-   "title": "Opinion: The $500B mining rout is the AI unwind in physical form - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nZjEzbmZaODFBSVFQQ3BkR2xnQjJZNXF0WHpSQ1BmQUlZSHNDOHlEd25ycnNhT0lMcUhGYnB1MlZGUEVBTWhDUGpNeE9SSTNtZkt2NExYMHlMTG9NRDNVYWpoZ0tYVnJPTHNxMUZZYUQwa2RvNnNGa1E5MA?oc=5",
-   "cat": "Geopolitics",
-   "source": "Invezz",
-   "when": "2026-12-01T08:24Z"
-  },
-  {
-   "title": "Explosions have been heard in Northern Isfahan, though cause is unconfirmed, reports suggest - Newsquawk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzc4cHZZWUxiYXJNLTlHaU5Jd04wR21WdXl2NV85bWdKTlFBZnExV2l0X3U5UlhKTklTN3FqaUUzSGF6ZnI2RmJPTnM2ZDRvMWxDLTRmTXo1ZTZPQXc5Wlk0Y3k0elJYUUpneEJaeUV6RmRXblE1WFdlSXB6NWVpeXJQeTlaRzNlNXJoUGxkcUFNb0NjSUJJblpCSllCTjlqaGlxOWpmZFp5Vkk3VmlMN1FVd0wxRUJDdFUyQ0Y4UTM0b0gz?oc=5",
-   "cat": "Geopolitics",
-   "source": "Newsquawk",
-   "when": "2026-12-01T08:24Z"
-  },
-  {
-   "title": "Gold price forecast: Jefferies, Goldman Sachs, UBS: What global experts predicting for yellow metal? Targets, rationale - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVXBOVllrQUVWXy01RG9aRTRaeHA3ZEFBbnNnd0tpVWJrTFVRWnVFb1FpMzdQWXdrMGZVN2hmdGNRa2FRWWl2SlZ3SF9PQ3Vpel9xNGFWZUQ5WE1TNlE1TEdkTUhxdUdNWWx4cFAxczlieFctN0JZajZjek9UMmJBRU5KU0JUc3RIbEhEd2RDdlV5V1pxYlJwYUxoSWloY0ZJcWdCczdFNEJaRW5ZYjM5Vm8wWnh2TmhWQmdhOTFycU9EVENuSnlNR3VPd1VRcVRJX1R1eWppSldSR0JONVh3Z210UVBHdzVCVXhETTZWS1V4cFhOb2E4cG4zSUE3Tkh5cWpUN012d1rSAY4CQVVfeXFMTU1qUngwaFdib3pYZ3RmbjQxVW5rX1dLc3V5Y0tYUHYwMFVwSnNsUmRuS0prdE1CeFgwSnpoSExwMjNHVTJKaV9JSU1pUlZpYWVwc25RR3JRc2NET3BrRW1ZYWhHaTl3Z3VGWnpOY1lyUFdHanNjWkdGcEhYZjR6aVU4NWFQZHJ5VWpNSFNZaGdCdkZTUDYtdU8wNmlWLUl2ZDFBWGZtdVV6WHgtaUxuclAzUHNtd0xOOGhXZG8xU3UtcVRYdUF5R0dlVHVrdjJWV2lqUVNoVkJ3RFkzWE10TTJ6SEprUjdLYzFTdnlwb0N4MDhDOUNseXhhTi1lNWx2QnRDd0h1a0U1S3dnOXdn?oc=5",
-   "cat": "Macro",
-   "source": "Livemint",
-   "when": "2026-12-01T08:18Z"
-  },
-  {
-   "title": "Gold weakens ahead of the Fed meeting - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzZuRHZNSmJQTHRiVVJUdl9ZMnRmYVZ3WlBiV2o2bWREQlFUQnFyWHd2U2xmQXIxMEdtTWtFdXNDYklndE52LXBHSHRXT2tCZUJmZ2xxVHMyYmotTXpnWDlkVy1abzlVX2JvWHROSFpvTFUyNVF1R1NKTWFzTU1RSnFRYmp0d3VpUlVsYg?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-01T08:05Z"
-  },
-  {
-   "title": "Gold, Copper Prices Plunge as AI Investment Cools and U.S. Rate-Hike Fears Grow - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FcTBocmRmVU1RV2pVSDdVbTdZdlYyVWZBcHdWbV9PdjhSWDJqVWVFNGMybU5QclpQS3h2MkhGdEJjNkhYTUluWVhVODZidUFPS1kxSlBwWTk?oc=5",
-   "cat": "Fed",
-   "source": "파이낸셜뉴스",
-   "when": "2026-12-01T07:55Z"
-  },
-  {
-   "title": "Gold price prediction: Can MCX gold rate climb to a new peak in December 2026 after rebounding from 15-month low? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPc0FNSXVJVTlra3JqV0ZSNHZGSjZuSjVLc0M0ZHllMFNRdlV4aG9FR3B4eTNHTkdMcldfWGNxU2hjZXR6Y2ZzWGFiMlVfTUprRjNIM05kdEszLVRCdER1MlFJV1JfMEE4WUxmRko5VG8xVlBCWEY2LWlxTnFWNGM1WVB6MTJESHZXa2RXejIxeWh4bmpvMHlRMnNBclhfTVJDWGVwUkg1M2M4N01DdlNHY1RMRzhxeVBYTUp5ZV9jUHZsRGNXWUkxejhYNC1ITE9zNE1UeWZPVXpBcHBtQzFWR3VyM3UzZS1QcWNXY3BldGg0OFRMUkpmUmY1al9fWTFQMkliaUpR?oc=5",
-   "cat": "Macro",
-   "source": "Livemint",
-   "when": "2026-12-01T07:39Z"
-  },
-  {
-   "title": "MCX Gold drops Rs 1,100, silver slips as Fed rate hike fears resurface - FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnFGN2Nwa0ZJTEZ1V1FMNFdDb1RMNXNxQ1FLZ2lPZGRRblhfMjZhWGNyWklpNDh3aGFxOHUyem15aGFDUGh0VXl4aF80U192dTAzOEwwcTFKT3hTaWdFMWtaa0JubE5fYjZ6LVVyQTBUeUMtVW9mMWlJazJrTklFZHpEWDZCVkM4U3paY3RoTTFHdm9nY01sdFJsYw?oc=5",
-   "cat": "Fed",
-   "source": "FlipItMoney",
-   "when": "2026-12-01T07:38Z"
-  },
-  {
-   "title": "Gold Price Today 1 December: MCX Gold Eases on Fed Hike Fears - Univest",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXN2WjMxMnYzMDYzU0lnLTZKNmdUdFRIbnlpeVRZSU5LVUJUOXRFRzRSeXJ3c2syWElPMzI2VkxlUThLZ1NEdWo2aFM5Q2k0NnFLaXY5Ni1iMjBaRHdSYUsybTZLWnRHOFFYd2gxcmlsenIwb2UxcFB3MnFFUjJoWTRYN3RBX2pQczgwc0NGNGlWZVQtWEs0dkhCLUZMRjFpemlXQkFsU212XzlCZFgzRERxaC1kTWNXOFZ4UnJwVHF3TjFqRF9kcg?oc=5",
-   "cat": "Fed",
-   "source": "Univest",
-   "when": "2026-12-01T07:26Z"
-  },
-  {
-   "title": "Gold weekly forecast: Expert sees $3,550–$3,700 range amid December Fed hike concerns; check INR price calculations - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdU9YR2t4d1RiSWVwRVIyczQ4X3pmTF9iWXVYUER0QVd2ZC1VZjNYSEkxeGxBa3Itb05OQnYySWZiQzJqRm1DVmZkM2FpWTVrdklweWdDZFQ1NHdqTE84MUpHWVQ2WlVXcjR6OGdNUF9fNDhZekVqX201R0pNdWVIbzdKZVRZVi15V0dZLUIyUENHLXRuRlRhU0xJczEwQl9RR05tdEJVOEJqYk9tSldmeEw0OEwxbDRabW5HZFVWSmFza2ZCMzBsbnpzUzdKMW1VcmcyaWRBR2VXRmFQcEVSVmFSeUMtX1NFSzhDbFB1Tm9pS21PeDdtUV9UNkdJc0lBeGxZNzB3eWZWR0nSAZACQVVfeXFMUGVDOURBczhOem5TaVlaNTFVcUNYNHd0Tm9nWGhnNzluZTV4d0VvLUdnQTY5SDlxU0NxQzdpSUtkZTJ3aFZaSDE0akhpVFRndDlGWEVZXy0tY256OVRoY0tPaXdZYmR2cjVlN0JSTzdYWExPejI0TWs2cFdXLXZ6Nmw1OVFqdWpkbnQybmQ5bFlrWTh2UTRta2pNaUY3MDNweDBDNlpKMnlfanlPeU1CODFxNnRwYmVfZXRETnpXSGxBcVZ1angtSU5WaXVQc25DX0JVRTNOUFZDZktZYVBZek8tbi05Y3I1NzRkdFhRUGtuam9YY0Yta1VsQ2g1MmtzdGZ4cU5SZzlQRUVKMkpDN0E?oc=5",
-   "cat": "Fed",
-   "source": "Livemint",
-   "when": "2026-12-01T07:17Z"
-  },
-  {
-   "title": "Gold holds at US$3,628 as markets await US data - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2hxOVdVYmE2ZE9hMjJQUFpQUHBidmhwOEUzTHhUUzRLcFRHR1AwdmpTTkNud0F4TkZ4RmZGRjN4UTFaclBlMDlaUkdhWHJQbkNXbjdvcG1fdXA2RnBCN1M5VUtrTVhkVFU2VUpYV2JfWHk2Y0hxSTl1bkZLb3lLNGloWE9IUjdodG40VldheUE?oc=5",
-   "cat": "Fed",
-   "source": "IDNFinancials",
-   "when": "2026-12-01T06:20Z"
-  },
-  {
-   "title": "Gold and Silver Prices Today : Gold Falls ₹1,110, Silver Slips; Check City-Wise Rates - India Infoline",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX291XzAtQnBiM0l5SXl0UmdJNW9UZUdzRXA4WDJLOVlFTkF2TGNtSjRvR0FYYk1TOUVkczJRZllpcWQxNUFJcnZ1SlhmVFhRRTc3OTVXMjBjN3lTWS02bnVwOGdVT0VYR1pHWGRxNVFmZHVTTm5fdW9vNDE5OHVuMDVXRkxPYmVaOG9YcHdpbVlsUDJJbWVRSU1RU1cxczJNdUFoaWZjWGgzTWZXcEsxMDkweURBS0lfSmRv?oc=5",
-   "cat": "Macro",
-   "source": "India Infoline",
-   "when": "2026-12-01T06:16Z"
-  },
-  {
-   "title": "20-Month High for Dollar on Rate Hike Bets; Dip Buyers and Safe-Haven Investors Split Over Gold’s Third Monthly Decline - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQm14RXZhVGw2ZVZhM1pRTWp2YnBuQlpMMkxXZFZOUTB6VHphZ1c0UDMxZkFUN1hsamhqZGh1Ukp4MDFWTGJLZzRROEVlb0tSQnJXczVxNXZZUm9iRzZWZDNsUmRwSEc4M2t2cUM1S184Qnc5R1JJWDdOTE9WVFFCVUwwM3c?oc=5",
-   "cat": "Geopolitics",
-   "source": "www.tmgm.com",
-   "when": "2026-12-01T06:13Z"
+   "title": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUmRIZzRrN3ZXekdUTnlQTHc1Vlp2dk1BVUJoRU1oQWRpZE1fTkEtNTBCMXNCV2FmeFRCbU5VNGpxckJzT21xWEZSZjhac19HQVdsRzF1aE5ELThQRVBWQWZhWTVrZ2RPUnVFcEVtYw?oc=5",
+   "cat": "ETF flows",
+   "source": "BeInCrypto",
+   "when": "2026-12-01T13:29Z"
   }
  ],
  "series": {
@@ -665,7 +665,7 @@
    3535.8,
    3639.6,
    3665.8,
-   3670.0
+   3667.0
   ],
   "real_yield": [
    2.44,
