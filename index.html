@@ -123,6 +123,8 @@ a { color: var(--accent); text-underline-offset: 2px; }
 .fw-bar { height: 10px; border-radius: 99px; background: var(--mute-bg); overflow: hidden; }
 .fw-fill { height: 100%; background: var(--bear); border-radius: 99px; }
 .fw-meta { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.fw-meta a { color: var(--accent); }
+.fw-bar + .fw-meta { margin-bottom: 8px; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font: inherit; font-size: 13px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink); cursor: pointer; }
@@ -198,7 +200,7 @@ a { color: var(--accent); text-underline-offset: 2px; }
   <section class="sec" id="fedSec" aria-labelledby="h-fed" hidden>
     <div class="sec-head">
       <h2 id="h-fed">Fed hike gauge</h2>
-      <p>How many rate hikes are traders expecting? The dial reads the gap between the 2-year Treasury yield and today's Fed rate. The box under it holds the chance of a hike at the next meeting.</p>
+      <p>How many rate hikes are traders expecting? The dial reads the gap between the 2-year Treasury yield and today's Fed rate. The box under it holds the chance of a hike at the next two Fed meetings.</p>
     </div>
     <div class="bo" id="fed"></div>
   </section>
@@ -508,7 +510,7 @@ a { color: var(--accent); text-underline-offset: 2px; }
   var FG_PILL = { strong: "bear", hikes: "warn", easing: "turn", hold: "mute", cuts: "bull" };
   function renderFed() {
     var g = D.fedgauge, w = D.fedwatch, sec = $("fedSec"), box = $("fed");
-    var hasG = g && typeof g.gap === "number", hasW = w && typeof w.hike25 === "number";
+    var hasG = g && typeof g.gap === "number", hasW = !!w && Array.isArray(w.meetings) && w.meetings.length > 0;
     if (!hasG && !hasW) { sec.hidden = true; return; }
     sec.hidden = false; clear(box);
 
@@ -549,16 +551,32 @@ a { color: var(--accent); text-underline-offset: 2px; }
 
     if (hasW) {
       var age = w.updated ? daysAgo(w.updated) : 99, stale = age > 5;
-      var meet = w.meeting ? fmtDate(w.meeting) + " meeting" : "the next meeting";
-      box.append(h("div", { class: "fw" },
-        h("div", { class: "fw-top" },
-          h("span", { class: "fv", text: w.hike25.toFixed(0) + "%" }),
-          h("span", { class: "fl", text: "Chance of a quarter-point hike at the " + meet })),
-        h("div", { class: "fw-bar", role: "img", "aria-label": w.hike25.toFixed(0) + " percent chance of a hike" },
-          h("div", { class: "fw-fill", style: "width:" + Math.max(0, Math.min(100, w.hike25)) + "%" })),
-        h("div", { class: "fw-meta" },
-          h("span", { text: w.source + ". Typed by hand" + (w.updated ? ", " + fmtDate(w.updated) : "") + "." }),
-          h("span", { class: "pill " + (stale ? "warn" : "mute"), text: stale ? "Out of date, update in manual.json" : "Current" }))));
+      var fw = h("div", { class: "fw" });
+      w.meetings.forEach(function (m) {
+        var meet = m.meeting ? fmtDate(m.meeting) + " meeting" : "next meeting";
+        var t = Date.parse(m.decision || ""), when = "";
+        if (!isNaN(t)) {
+          var ms = t - Date.now();
+          if (ms <= 0) when = "Decision time has passed. Update this row.";
+          else {
+            var d = Math.floor(ms / 864e5), hr = Math.floor((ms % 864e5) / 36e5);
+            when = "Decision in " + (d ? d + (d > 1 ? " days " : " day ") : "") + hr + " h, at " +
+              new Date(t).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " your time";
+          }
+        }
+        fw.append(
+          h("div", { class: "fw-top" },
+            h("span", { class: "fv", text: m.hike25.toFixed(0) + "%" }),
+            h("span", { class: "fl", text: "Chance of a quarter-point hike at the " + meet })),
+          h("div", { class: "fw-bar", role: "img", "aria-label": m.hike25.toFixed(0) + " percent chance of a hike at the " + meet },
+            h("div", { class: "fw-fill", style: "width:" + Math.max(0, Math.min(100, m.hike25)) + "%" })),
+          when ? h("div", { class: "fw-meta" }, h("span", { text: when })) : null);
+      });
+      fw.append(h("div", { class: "fw-meta" },
+        h("span", { text: (w.source || "CME FedWatch") + ". Typed by hand" + (w.updated ? ", " + fmtDate(w.updated) : "") + "." }),
+        h("span", { class: "pill " + (stale ? "warn" : "mute"), text: stale ? "Out of date, " + age + " days old" : "Current" }),
+        stale ? h("a", { href: "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html", target: "_blank", rel: "noopener", text: "Open CME FedWatch" }) : null));
+      box.append(fw);
     }
 
     box.append(h("p", { class: "bo-note", text: "The gap is a rough guide. The 2-year yield also includes extra pay for holding a bond for two years, so the hike count is approximate. Higher hike expectations are usually a headwind for gold." }));
