@@ -292,14 +292,27 @@ def judge_fed_gauge(two_year, funds):
 
 
 def clean_fedwatch(raw):
-    """Passes the hand-typed FedWatch box through only if it is usable."""
+    """Passes the hand-typed FedWatch box through only if it is usable.
+    Accepts a list of meetings, or the older single-meeting form."""
     try:
-        pct = float(raw["hike25"])
-        if not 0 <= pct <= 100:
+        items = raw.get("meetings")
+        if items is None:
+            items = [raw]
+        meetings = []
+        for m in items:
+            try:
+                pct = float(m["hike25"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if not 0 <= pct <= 100:
+                continue
+            meetings.append({"meeting": str(m.get("meeting", ""))[:10], "decision": str(m.get("decision", ""))[:25],
+                             "hike25": round(pct, 1)})
+        if not meetings:
             return None
-        return {"meeting": str(raw.get("meeting", "")), "hike25": round(pct, 1),
-                "source": str(raw.get("source", "CME FedWatch"))[:80], "updated": str(raw.get("updated", ""))[:10]}
-    except (KeyError, TypeError, ValueError, AttributeError):
+        return {"source": str(raw.get("source", "CME FedWatch"))[:80], "updated": str(raw.get("updated", ""))[:10],
+                "meetings": meetings[:4]}
+    except (TypeError, ValueError, AttributeError):
         return None
 
 
