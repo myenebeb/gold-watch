@@ -12,11 +12,13 @@
     "updated": "2026-11-21"
   },
   "fedwatch": {
-    "_help": "Type the chance of a quarter-point hike from CME FedWatch (cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html), then the date. The page asks you to refresh it after 5 days.",
-    "meeting": "2026-12-09",
-    "hike25": 98,
-    "source": "Fed funds futures (RateWatch), after the Nov 25 PCE release",
-    "updated": "2026-11-25"
+    "_help": "For each meeting type the chance of a quarter-point hike (hike25) from CME FedWatch (cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html). decision is the Fed announcement time in UTC (2:00 p.m. New York = 19:00Z). After you change a number, also change updated. The page flags it as out of date after 5 days.",
+    "source": "CME FedWatch odds as reported by news outlets after the Nov 25 PCE release",
+    "updated": "2026-11-25",
+    "meetings": [
+      { "meeting": "2026-12-09", "decision": "2026-12-09T19:00:00Z", "hike25": 98 },
+      { "meeting": "2027-01-27", "decision": "2027-01-27T19:00:00Z", "hike25": 57 }
+    ]
   },
   "signals": [
     {
