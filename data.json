@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T11:23Z",
- "refreshed": "2026-12-10T11:23Z",
+ "generated": "2026-12-10T11:25Z",
+ "refreshed": "2026-12-10T11:25Z",
  "today": "2026-12-10",
  "health": [
   {
@@ -17,6 +17,10 @@
   },
   {
    "source": "2-year Treasury yield (FRED DGS2)",
+   "ok": true
+  },
+  {
+   "source": "Inflation data (FRED CPI and PCE)",
    "ok": true
   },
   {
@@ -210,6 +214,253 @@
    }
   ],
   "updated": "2026-12-10"
+ },
+ "inflation": {
+  "items": [
+   {
+    "month": "2026-10",
+    "mm": 0.35,
+    "yy": null,
+    "a3": 5.72,
+    "a6": 3.07,
+    "hist": [
+     {
+      "d": "2025-09",
+      "mm": 0.3
+     },
+     {
+      "d": "2025-12",
+      "mm": 0.3
+     },
+     {
+      "d": "2026-01",
+      "mm": 0.17
+     },
+     {
+      "d": "2026-02",
+      "mm": 0.27
+     },
+     {
+      "d": "2026-03",
+      "mm": 0.87
+     },
+     {
+      "d": "2026-04",
+      "mm": 0.64
+     },
+     {
+      "d": "2026-05",
+      "mm": 0.47
+     },
+     {
+      "d": "2026-06",
+      "mm": -0.42
+     },
+     {
+      "d": "2026-07",
+      "mm": 0.07
+     },
+     {
+      "d": "2026-08",
+      "mm": 0.4
+     },
+     {
+      "d": "2026-09",
+      "mm": 0.65
+     },
+     {
+      "d": "2026-10",
+      "mm": 0.35
+     }
+    ],
+    "id": "cpi",
+    "name": "CPI (all items)"
+   },
+   {
+    "month": "2026-10",
+    "mm": 0.3,
+    "yy": null,
+    "a3": 3.75,
+    "a6": 2.69,
+    "hist": [
+     {
+      "d": "2025-09",
+      "mm": 0.22
+     },
+     {
+      "d": "2025-12",
+      "mm": 0.23
+     },
+     {
+      "d": "2026-01",
+      "mm": 0.3
+     },
+     {
+      "d": "2026-02",
+      "mm": 0.22
+     },
+     {
+      "d": "2026-03",
+      "mm": 0.2
+     },
+     {
+      "d": "2026-04",
+      "mm": 0.38
+     },
+     {
+      "d": "2026-05",
+      "mm": 0.21
+     },
+     {
+      "d": "2026-06",
+      "mm": -0.02
+     },
+     {
+      "d": "2026-07",
+      "mm": 0.22
+     },
+     {
+      "d": "2026-08",
+      "mm": 0.29
+     },
+     {
+      "d": "2026-09",
+      "mm": 0.33
+     },
+     {
+      "d": "2026-10",
+      "mm": 0.3
+     }
+    ],
+    "id": "corecpi",
+    "name": "Core CPI"
+   },
+   {
+    "month": "2026-10",
+    "mm": 0.32,
+    "yy": 3.84,
+    "a3": 4.71,
+    "a6": 3.13,
+    "hist": [
+     {
+      "d": "2025-11",
+      "mm": 0.2
+     },
+     {
+      "d": "2025-12",
+      "mm": 0.32
+     },
+     {
+      "d": "2026-01",
+      "mm": 0.3
+     },
+     {
+      "d": "2026-02",
+      "mm": 0.35
+     },
+     {
+      "d": "2026-03",
+      "mm": 0.63
+     },
+     {
+      "d": "2026-04",
+      "mm": 0.44
+     },
+     {
+      "d": "2026-05",
+      "mm": 0.44
+     },
+     {
+      "d": "2026-06",
+      "mm": -0.1
+     },
+     {
+      "d": "2026-07",
+      "mm": 0.06
+     },
+     {
+      "d": "2026-08",
+      "mm": 0.34
+     },
+     {
+      "d": "2026-09",
+      "mm": 0.5
+     },
+     {
+      "d": "2026-10",
+      "mm": 0.32
+     }
+    ],
+    "id": "pce",
+    "name": "PCE (all items)"
+   },
+   {
+    "month": "2026-10",
+    "mm": 0.29,
+    "yy": 3.26,
+    "a3": 3.63,
+    "a6": 2.98,
+    "hist": [
+     {
+      "d": "2025-11",
+      "mm": 0.16
+     },
+     {
+      "d": "2025-12",
+      "mm": 0.32
+     },
+     {
+      "d": "2026-01",
+      "mm": 0.4
+     },
+     {
+      "d": "2026-02",
+      "mm": 0.34
+     },
+     {
+      "d": "2026-03",
+      "mm": 0.26
+     },
+     {
+      "d": "2026-04",
+      "mm": 0.28
+     },
+     {
+      "d": "2026-05",
+      "mm": 0.31
+     },
+     {
+      "d": "2026-06",
+      "mm": 0.13
+     },
+     {
+      "d": "2026-07",
+      "mm": 0.14
+     },
+     {
+      "d": "2026-08",
+      "mm": 0.27
+     },
+     {
+      "d": "2026-09",
+      "mm": 0.32
+     },
+     {
+      "d": "2026-10",
+      "mm": 0.29
+     }
+    ],
+    "id": "corepce",
+    "name": "Core PCE"
+   }
+  ],
+  "coreTrend": "heating",
+  "target": 2.0,
+  "monthlyGoal": 0.17,
+  "missing": [],
+  "calendar": [],
+  "projections": [],
+  "projectionNote": ""
  },
  "events": [
   {
@@ -467,6 +718,13 @@
    "when": "2026-12-10T09:54Z"
   },
   {
+   "title": "Fed Raises Rates: More Hikes Expected in 2027 - Holland Gold",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0lSbmV5ZjdVeDQ5Sl9YM091dEwyRE5ab09iWURiTlhSZzFCWm5wQzJyQmpVYURiSi1ldjBhcENXUmVWWWJSbTJoSnQ3TnozY2pmbzFlTVlNME9naHdjdE81QTlMMkNENGx1ZEkta0JwM1c1WXF4QV9Tb0xHdUItUjhCTl8tdE43c3lmdVhtcjMtYUtsTG1VOFd2Y0g?oc=5",
+   "cat": "Fed",
+   "source": "Holland Gold",
+   "when": "2026-12-10T09:53Z"
+  },
+  {
    "title": "India equity fund flows slump to 42-month low as November rally spurs profit taking - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHQxMnRaeXJybGpJeUxIc3lRMzM1WWVUSDBDUXY5Rk16a1VqYVJmVFlFTUJSM1NjTDhkNjUtTWM1WlpvQjlXZ1dGOEIxODlLdXpsS0NzbE5ISDhlOGxwTDdXSzdKQ3k2N01vbjYyWFVsV1JzQ1NRR0JYbHJHN1dlc3JtN3lSbi1kdE9aN2RWSXFDUDJBOUItcGZDb19ENEdxM2cwNThLbThoT0hRQmpKVHZrWk4zNzktOUQ3bWNn?oc=5",
    "cat": "ETF flows",
@@ -538,7 +796,7 @@
   },
   {
    "title": "The Fed raised interest rates, gold plummeted! Investors' eyes are on the data to be announced at 16:30. - Haberler.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZUJwSElIai1FWFRianhTY3JFNmlvMUdicDVNY3B6TWJjamxPbnF3dFFjRGQwUVNPRHlWYkFGWEtOOUNObmxoTVdYbmZvcWJYMHgyR0NCS3B6cHZnZjdNekR1VW5VZmV3MnBhTnVUOW5QS3lYbVI0Z2std0l5NnJYS2pB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2N2STJia0dQRmdGSzFHc05lRXY4blNwSy1LVjdJMnRYcE8zOXhEbzdmb2hfNWR6QnBsbDdsOHkyZC02VVJmbGVya1ZIOGNoVnhqOE9od1dEcGRHVF8xU29ONnBXYXVtWWI1bGtkXzRGZFlEeFEtOUVEZFp4S2ZvdTBiYw?oc=5",
    "cat": "Fed",
    "source": "Haberler.com",
    "when": "2026-12-10T08:57Z"
@@ -604,13 +862,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLWt5QjN6RXQtM3M2ZDlDRVRPaDNHelFkbDRpeEkwM3JWcUxHU01xSlhDMDJHU1ZJQW02eDN5WWxIOGVFMXhRYzhSQkxHNHhCcnREeHVucW1XVHZEQlBmSmlzMmNleVJHWUIzMUJ0NnZwYjR5Znc?oc=5",
    "cat": "Fed",
    "source": "Groww",
-   "when": "2026-12-10T08:01Z"
-  },
-  {
-   "title": "EURUSD, Gold Forecast: FOMC Was Priced In, US CPI Is Next - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0djTWRUenVFOEhyZDNfTjYyZVNWanllLTN6eGdIdll4TmRnTkZKamVSVk5scEhIa0prSTZnTDdtUk9HSlpiQlZ3MGEzeG4tWGZPc01FaExORFpVX2lHY3IxalY0RWR3bVBucXJJMEpyM0Jta2VqWGFqdWtkVVlaN1daakVrWng0VjgzbkJQU1RoeUQ5RWZXY3BONVZjOUZLeHRKUQ?oc=5",
-   "cat": "Fed",
-   "source": "StoneX",
    "when": "2026-12-10T08:01Z"
   }
  ],
