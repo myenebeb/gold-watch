@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T11:25Z",
- "refreshed": "2026-12-10T11:25Z",
+ "generated": "2026-12-10T11:26Z",
+ "refreshed": "2026-12-10T11:26Z",
  "today": "2026-12-10",
  "health": [
   {
@@ -77,10 +77,10 @@
    "id": "fed-path",
    "order": 3,
    "name": "Fed rate path",
-   "watch": "The tone after the Dec 9 decision. Any hint that hikes are ending or pausing would ease the pressure.",
+   "watch": "Any hint that hikes are ending or pausing. The January 27 meeting is the next test, and Warsh left the door open to a hike there.",
    "status": "bearish",
-   "reading": "A hike on Dec 9 is priced at about 98%. Core PCE rose 0.3% for a third month and 3.3% over the year on Nov 25, and Q3 GDP was revised up to 4.3%. Futures put roughly 57 to 60% on another hike at the Jan 27 meeting. The effective fed funds rate was 3.89% on 2026-12-08.",
-   "updated": "2026-11-25",
+   "reading": "The Fed raised rates a quarter point to 4.00% to 4.25% on Dec 9 on a 12 to 0 vote, its second hike this year. The projections show two more hikes in 2027. Warsh sounded calmer than the market feared and gold rose 2% on the day, but the path is still up. The effective fed funds rate was 3.89% on 2026-12-08.",
+   "updated": "2026-12-10",
    "source": "manual"
   },
   {
@@ -158,11 +158,6 @@
   "source": "CME FedWatch odds as reported by news outlets after the Nov 25 PCE release",
   "updated": "2026-11-25",
   "meetings": [
-   {
-    "meeting": "2026-12-09",
-    "decision": "2026-12-09T19:00:00Z",
-    "hike25": 98.0
-   },
    {
     "meeting": "2027-01-27",
     "decision": "2027-01-27T19:00:00Z",
@@ -458,11 +453,97 @@
   "target": 2.0,
   "monthlyGoal": 0.17,
   "missing": [],
-  "calendar": [],
-  "projections": [],
-  "projectionNote": ""
+  "calendar": [
+   {
+    "name": "November CPI",
+    "date": "2026-12-10",
+    "time": "8:30 a.m. New York (4:30 p.m. Nairobi)",
+    "note": "Consumer prices, from the BLS."
+   },
+   {
+    "name": "November PCE and core PCE",
+    "date": "",
+    "time": "",
+    "note": "Date to confirm on the BEA release schedule (bea.gov/news/schedule). Usually late in the month."
+   },
+   {
+    "name": "December CPI",
+    "date": "",
+    "time": "",
+    "note": "Date to confirm on the BLS schedule (bls.gov/schedule/news_release/cpi.htm)."
+   }
+  ],
+  "projections": [
+   {
+    "year": "2026",
+    "pce": 3.7,
+    "corePce": 3.3
+   },
+   {
+    "year": "2027",
+    "pce": 2.4,
+    "corePce": 2.7
+   }
+  ],
+  "projectionNote": "Fed officials' median forecasts for the fourth quarter of each year, from the Dec 9 projections."
  },
  "events": [
+  {
+   "date": "2027-01-27",
+   "cat": "Fed",
+   "impact": "mixed",
+   "headline": "Next Fed decision",
+   "note": "Warsh kept the door open to another hike. Watch the November and December inflation numbers before it."
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "Macro",
+   "impact": "mixed",
+   "headline": "US government funding deadline at midnight",
+   "note": "Stopgap bills run to Mar 19, 2027. Betting markets put the chance of a shutdown at roughly 25 to 30%. A shutdown can delay data releases."
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Macro",
+   "impact": "mixed",
+   "headline": "November consumer prices (CPI) due at 8:30 a.m. New York time",
+   "note": "The first inflation read since the Fed's hike. October CPI was 0.4% for the month."
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "Fed",
+   "impact": "mixed",
+   "headline": "Fed raises rates a quarter point to 4.00% to 4.25%, 12 to 0 vote",
+   "note": "The dots show two more hikes in 2027. Warsh called inflation too high but said it is not worsening and the Fed is not behind the curve. Gold closed up 2% at about $3,833 and the dollar finished lower after an early spike."
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "Macro",
+   "impact": "bullish",
+   "headline": "November jobs fall by 6,000, unemployment 4.0%",
+   "note": "Expected was about +80,000. Wages rose 0.2% for the month and 3.0% over the year. Weak jobs cool hike bets, but the Fed hiked anyway five days later."
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Price",
+   "impact": "bullish",
+   "headline": "Gold jumps 2.9% to about $3,766",
+   "note": "Short covering, weak ADP jobs (+76,000 against 80,000 expected) and Hormuz tensions. The dollar index hit a 21-month high above 105 the same day."
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Macro",
+   "impact": "mixed",
+   "headline": "Bitcoin falls more than 15% to about $50,900",
+   "note": "It came ten days after the World Gold Council announced a pilot for digital gold settlement with HSBC, J.P. Morgan and StoneX."
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "Macro",
+   "impact": "bearish",
+   "headline": "United Fidelity Bank fails",
+   "note": "A $5.9 billion bank in Evansville, taken over by First Citizens. The seventh US bank failure of 2026, costing the FDIC about $1.83 billion."
+  },
   {
    "date": "2026-11-25",
    "cat": "Macro",
@@ -483,13 +564,6 @@
    "impact": "bullish",
    "headline": "Nvidia reinstates Jensen Huang as CEO and gold rebounds to about $3,650",
    "note": "Tech stocks rallied and forced selling eased for a day. The Fed hike path did not change, and gold gave the bounce back within two days."
-  },
-  {
-   "date": "2026-12-09",
-   "cat": "Fed",
-   "impact": "mixed",
-   "headline": "Fed decision, a hike is widely expected",
-   "note": "A December hike is close to fully priced in. The tone of the statement and press conference matters more than the move itself."
   },
   {
    "date": "2026-11-20",
