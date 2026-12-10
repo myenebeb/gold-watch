@@ -316,6 +316,92 @@ def clean_fedwatch(raw):
         return None
 
 
+# Inflation follow-up. Each entry: id, name, seasonally adjusted index (for month-on-month and the
+# annualized pace), and the index used for the year-on-year change (CPI's official year-on-year
+# uses the not-adjusted index; PCE uses the same series for both).
+INFLATION_SERIES = (
+    ("cpi", "CPI (all items)", "CPIAUCSL", "CPIAUCNS"),
+    ("corecpi", "Core CPI", "CPILFESL", "CPILFENS"),
+    ("pce", "PCE (all items)", "PCEPI", "PCEPI"),
+    ("corepce", "Core PCE", "PCEPILFE", "PCEPILFE"),
+)
+INFLATION_TARGET = 2.0       # the Fed's goal, percent a year
+CORE_PCE_MONTHLY_GOAL = 0.17  # about 2% a year, as a monthly change
+
+
+def month_shift(day, n):
+    """'2026-11-01' shifted by n months, as 'YYYY-MM-01'. Index rows are matched by date, never by
+    position, because some months are missing (BLS did not publish October 2025 CPI)."""
+    y, m = int(day[:4]), int(day[5:7])
+    k = y * 12 + (m - 1) + n
+    return "%04d-%02d-01" % (k // 12, k % 12 + 1)
+
+
+def inflation_item(sa_rows, yy_rows):
+    sa, yy = dict(sa_rows), dict(yy_rows)
+    month = max(sa)
+    now = sa[month]
+
+    def change(table, back, power=1):
+        base = table.get(month_shift(month, -back))
+        cur = table.get(month)
+        if base is None or cur is None or base <= 0:
+            return None
+        return round(((cur / base) ** power - 1) * 100, 2)
+
+    hist = []
+    for d in sorted(sa):
+        prev = sa.get(month_shift(d, -1))
+        if prev:
+            hist.append({"d": d[:7], "mm": round((sa[d] / prev - 1) * 100, 2)})
+    mm, a3, a6 = change(sa, 1), change(sa, 3, 4), change(sa, 6, 2)
+    yoy = change(yy, 12)
+    if yoy is None:
+        yoy = change(sa, 12)
+    if mm is None and yoy is None:
+        raise ValueError("not enough months of data")
+    return {"month": month[:7], "mm": mm, "yy": yoy, "a3": a3, "a6": a6, "hist": hist[-12:]}
+
+
+def inflation_data(key):
+    """Pulls the six index series from FRED. Partial results are fine; fails only if nothing came back."""
+    cache, items, problems = {}, [], []
+    for sid, name, sa_id, yy_id in INFLATION_SERIES:
+        try:
+            for s in {sa_id, yy_id}:
+                if s not in cache:
+                    cache[s] = fred_series(s, key, limit=40)
+            item = inflation_item(cache[sa_id], cache[yy_id])
+            item.update(id=sid, name=name)
+            items.append(item)
+        except Exception as exc:
+            problems.append(f"{sid}: {type(exc).__name__}: {str(exc)[:60]}")
+    if not items:
+        raise ValueError(" | ".join(problems) or "no inflation data")
+    core = next((i for i in items if i["id"] == "corepce"), None)
+    trend = None
+    if core and core["a3"] is not None and core["yy"] is not None:
+        gap = core["a3"] - core["yy"]
+        trend = "cooling" if gap <= -0.3 else "heating" if gap >= 0.3 else "steady"
+    return {"items": items, "coreTrend": trend, "target": INFLATION_TARGET,
+            "monthlyGoal": CORE_PCE_MONTHLY_GOAL, "missing": problems}
+
+
+def clean_inflation_notes(raw):
+    """Hand-typed release calendar and Fed projections from manual.json, passed through if usable."""
+    out = {"calendar": [], "projections": []}
+    try:
+        for c in raw.get("calendar", [])[:8]:
+            out["calendar"].append({"name": str(c.get("name", ""))[:60], "date": str(c.get("date", ""))[:10],
+                                    "time": str(c.get("time", ""))[:60], "note": str(c.get("note", ""))[:160]})
+        for p in raw.get("projections", [])[:6]:
+            out["projections"].append({"year": str(p.get("year", ""))[:4], "pce": p.get("pce"), "corePce": p.get("corePce")})
+        out["projectionNote"] = str(raw.get("projectionNote", ""))[:200]
+    except (AttributeError, TypeError):
+        return {"calendar": [], "projections": []}
+    return out
+
+
 # Blow-off check thresholds. Change these numbers to make the check stricter or looser.
 BLOWOFF_STRETCH = 25.0   # percent above the 200-day average
 BLOWOFF_SPEED = 15.0     # percent gained in 20 trading days
@@ -402,6 +488,12 @@ def main():
     dollar = attempt("Dollar index (FRED DTWEXBGS)", need_key("DTWEXBGS"))
     funds = attempt("Fed funds rate (FRED DFF)", need_key("DFF"))
     two_year = attempt("2-year Treasury yield (FRED DGS2)", need_key("DGS2"))
+    def run_inflation():
+        if not key:
+            raise ValueError("FRED_API_KEY is not set")
+        return inflation_data(key)
+
+    inflation = attempt("Inflation data (FRED CPI and PCE)", run_inflation)
     gold_result = attempt("Gold price (xaus.com, then Yahoo)", gold_prices)
     gold, gold_source = gold_result if gold_result else (None, "")
     headlines = attempt("News headlines (Google News)", news)
@@ -487,6 +579,7 @@ def main():
         "fedgauge": judge_fed_gauge(two_year, funds),
         "fedwatch": clean_fedwatch(manual.get("fedwatch")),
         "blowoff": judge_blowoff(gold) if gold else None,
+        "inflation": {**(inflation or {"items": []}), **clean_inflation_notes(manual.get("inflation", {}))},
         "events": manual.get("events", []),
         "headlines": all_headlines[:30],
         "series": series,
