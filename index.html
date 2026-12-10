@@ -126,6 +126,21 @@ a { color: var(--accent); text-underline-offset: 2px; }
 .fw-meta a { color: var(--accent); }
 .fw-bar + .fw-meta { margin-bottom: 8px; }
 
+.inf-cal { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.inf-row { display: flex; flex-wrap: wrap; gap: 2px 14px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.inf-row b { font-weight: 600; font-size: 14px; min-width: 190px; }
+.inf-row .when { font-family: var(--font-data); font-size: 13px; }
+.inf-row .nt { font-size: 13px; color: var(--muted); flex: 1 1 260px; min-width: 0; }
+.mb { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; }
+.mb-col { display: flex; flex-direction: column; align-items: center; min-width: 0; gap: 2px; }
+.mb-plot { position: relative; width: 100%; height: 110px; display: flex; align-items: flex-end; }
+.mb-bar { width: 100%; background: var(--bear); border-radius: 2px 2px 0 0; min-height: 2px; }
+.mb-bar.ok { background: var(--bull); }
+.mb-v { font-family: var(--font-data); font-size: 10px; font-variant-numeric: tabular-nums; }
+.mb-m { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+.mb-wrap { position: relative; }
+.mb-goal { position: absolute; left: 0; right: 0; border-top: 1px dashed var(--ink); pointer-events: none; }
+.mb-goal span { position: absolute; left: 0; bottom: 2px; font-size: 11px; background: var(--surface); padding: 0 4px; color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font: inherit; font-size: 13px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink); cursor: pointer; }
 .chip:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -203,6 +218,22 @@ a { color: var(--accent); text-underline-offset: 2px; }
       <p>How many rate hikes are traders expecting? The dial reads the gap between the 2-year Treasury yield and today's Fed rate. The box under it holds the chance of a hike at the next two Fed meetings.</p>
     </div>
     <div class="bo" id="fed"></div>
+  </section>
+
+  <section class="sec" id="infSec" aria-labelledby="h-inf" hidden>
+    <div class="sec-head">
+      <h2 id="h-inf">Inflation follow-up</h2>
+      <p>Four inflation readings against the Fed's 2% goal. The Fed targets PCE. CPI is the report that comes out first. Higher inflation keeps the Fed hiking, which is usually a headwind for gold.</p>
+    </div>
+    <div class="bo" id="inf"></div>
+  </section>
+
+  <section class="sec" id="cpceSec" aria-labelledby="h-cpce" hidden>
+    <div class="sec-head">
+      <h2 id="h-cpce">Core PCE follow-up</h2>
+      <p>Core PCE leaves out food and energy. It is the inflation number the Fed watches most. The bars show how much prices rose each month.</p>
+    </div>
+    <div class="bo" id="cpce"></div>
   </section>
 
   <section class="sec" id="boSec" aria-labelledby="h-bo" hidden>
@@ -582,7 +613,90 @@ a { color: var(--accent); text-underline-offset: 2px; }
     box.append(h("p", { class: "bo-note", text: "The gap is a rough guide. The 2-year yield also includes extra pay for holding a bond for two years, so the hike count is approximate. Higher hike expectations are usually a headwind for gold." }));
   }
 
-  function renderAll() { renderHeader(); renderCycle(); renderSignals(); renderFed(); renderBlowoff(); renderBottom(); renderEvents(); renderNews(); }
+  function pct(v, signed) { return v == null ? "n/a" : (signed && v > 0 ? "+" : "") + Number(v).toFixed(1) + "%"; }
+  function pct2(v) { return v == null ? "n/a" : Number(v).toFixed(2) + "%"; }
+  function monthShort(s) { return parseISO(s + "-01").toLocaleDateString("en-US", { month: "short" }); }
+
+  function renderInflation() {
+    var I = D.inflation, sec = $("infSec"), box = $("inf");
+    var items = (I && Array.isArray(I.items)) ? I.items : [], cal = (I && Array.isArray(I.calendar)) ? I.calendar : [];
+    if (!items.length && !cal.length) { sec.hidden = true; return; }
+    sec.hidden = false; clear(box);
+    var target = (I && I.target) || 2;
+    if (items.length) {
+      var grid = h("div", { class: "bo-checks" });
+      items.forEach(function (it) {
+        var over = it.yy != null ? it.yy - target : null;
+        grid.append(h("div", { class: "bo-check" + (over != null && over > 0.5 ? " hit" : "") },
+          h("span", { class: "bl", text: it.name + ", " + fmtMonth(it.month + "-01") }),
+          h("span", { class: "bv", text: it.yy != null ? pct(it.yy) : "n/a" }),
+          h("span", { class: "bt", text: "over the year" + (over != null ? ", " + Math.abs(over).toFixed(1) + " points " + (over >= 0 ? "above" : "below") + " the goal" : "") }),
+          h("span", { class: "bt", text: "Month: " + pct2(it.mm) + ". 3-month pace: " + pct(it.a3) + " a year." })));
+      });
+      box.append(grid);
+      var cpiYY = items.filter(function (i) { return i.id === "cpi"; })[0];
+      if (cpiYY && cpiYY.yy == null) box.append(h("p", { class: "bo-note", text: "CPI over the year can show n/a for October 2026: the government did not collect October 2025 prices during the shutdown, so there is nothing to compare with." }));
+    } else {
+      box.append(h("p", { class: "bo-note", text: "The inflation numbers did not load on the last run. The release dates below still apply." }));
+    }
+    if (cal.length) {
+      var list = h("div", { class: "inf-cal" });
+      cal.forEach(function (c) {
+        var when = "Date to confirm", nt = c.note || "";
+        if (c.date) {
+          var days = Math.round((parseISO(c.date).getTime() - parseISO(todayISO()).getTime()) / 86400000);
+          when = fmtDate(c.date) + (days === 0 ? ", today" : days > 0 ? ", in " + days + " day" + (days > 1 ? "s" : "") : ", out");
+          if (c.time) nt = c.time + ". " + nt;
+        }
+        list.append(h("div", { class: "inf-row" }, h("b", { text: c.name }), h("span", { class: "when", text: when }), h("span", { class: "nt", text: nt })));
+      });
+      box.append(h("h3", { text: "Next releases" }), list);
+    }
+    box.append(h("p", { class: "bo-note", text: "Numbers come from FRED, the St. Louis Fed's free data service, and show up a day or so after the official release. Month is the monthly change. The 3-month pace is that change stretched to a full year, so it shows where prices are heading right now. The release dates are typed by hand." }));
+  }
+
+  var TREND = { cooling: ["turn", "Cooling"], steady: ["warn", "Steady"], heating: ["bear", "Heating up"] };
+  function renderCorePce() {
+    var I = D.inflation, sec = $("cpceSec"), box = $("cpce");
+    var it = I && Array.isArray(I.items) ? I.items.filter(function (i) { return i.id === "corepce"; })[0] : null;
+    if (!it) { sec.hidden = true; return; }
+    sec.hidden = false; clear(box);
+    var goal = I.monthlyGoal || 0.17, tr = TREND[I.coreTrend];
+    var text = "Core PCE was " + pct(it.yy) + " over the year to " + fmtMonth(it.month + "-01") + " and rose " + pct2(it.mm) + " in the month. ";
+    if (tr) text += "The 3-month pace is " + pct(it.a3) + " a year, " + (I.coreTrend === "cooling" ? "below" : I.coreTrend === "heating" ? "above" : "close to") + " the 12-month figure, so recent inflation is " + (I.coreTrend === "steady" ? "moving about the same as" : I.coreTrend === "cooling" ? "slower than" : "faster than") + " the year as a whole.";
+    box.append(h("div", { class: "bo-top" }, tr ? h("span", { class: "pill " + tr[0], text: tr[1] }) : null, h("p", { text: text })));
+    var cells = h("div", { class: "bo-checks" });
+    function cell(l, v, t, hit) { cells.append(h("div", { class: "bo-check" + (hit ? " hit" : "") }, h("span", { class: "bl", text: l }), h("span", { class: "bv", text: v }), h("span", { class: "bt", text: t }))); }
+    cell("Over the year", pct(it.yy), "Fed goal: 2%", it.yy != null && it.yy > 2.5);
+    cell("Latest month", pct2(it.mm), "About " + goal.toFixed(2) + "% a month fits 2%", it.mm != null && it.mm > 0.25);
+    cell("3-month pace", pct(it.a3), "Stretched to a year", it.a3 != null && it.a3 > 2.5);
+    cell("6-month pace", pct(it.a6), "Stretched to a year", it.a6 != null && it.a6 > 2.5);
+    box.append(cells);
+
+    var hist = it.hist || [];
+    if (hist.length) {
+      var scale = Math.max(0.5, Math.max.apply(null, hist.map(function (x) { return x.mm; })) * 1.15);
+      var chart = h("div", { class: "mb", role: "img", "aria-label": "Core PCE monthly change for the last " + hist.length + " months" });
+      hist.forEach(function (x) {
+        chart.append(h("div", { class: "mb-col" },
+          h("div", { class: "mb-plot" }, h("div", { class: "mb-bar" + (x.mm <= 0.2 ? " ok" : ""), style: "height:" + Math.max(0, Math.min(100, x.mm / scale * 100)).toFixed(1) + "%" })),
+          h("span", { class: "mb-v", text: x.mm.toFixed(2) }), h("span", { class: "mb-m", text: monthShort(x.d) })));
+      });
+      var wrap = h("div", { class: "mb-wrap" }, chart,
+        h("div", { class: "mb-goal", style: "bottom:calc(" + (goal / scale * 110).toFixed(1) + "px + 35px)" }, h("span", { text: "2% goal ≈ " + goal.toFixed(2) })));
+      box.append(h("h3", { text: "Monthly change, last " + hist.length + " months (percent)" }), wrap);
+      var a = hist.length > 1 ? hist[hist.length - 2].mm : null, b = hist[hist.length - 1].mm;
+      var two = a != null && a <= 0.2 && b <= 0.2;
+      box.append(h("p", { class: "bo-note", text: "Green bars are 0.20% or less. Two months in a row at 0.20% or less would be the first real sign that inflation is cooling, and would help the Fed stop hiking. Right now: " + (two ? "met, the last two months were " + a.toFixed(2) + "% and " + b.toFixed(2) + "%." : "not yet" + (a != null ? ", the last two months were " + a.toFixed(2) + "% and " + b.toFixed(2) + "%." : ".")) }));
+    }
+    var pr = I.projections || [];
+    if (pr.length) {
+      box.append(h("p", { class: "bo-note", text: "Fed officials' own forecast for core PCE: " + pr.map(function (p) { return p.corePce + "% by the end of " + p.year; }).join(", ") + ". " + (I.projectionNote || "") }));
+    }
+    box.append(h("p", { class: "bo-note", text: "A reading above the Fed's forecast makes more hikes likely and is a headwind for gold. A cooler reading helps gold. One month does not change the trend." }));
+  }
+
+  function renderAll() { renderHeader(); renderCycle(); renderSignals(); renderFed(); renderInflation(); renderCorePce(); renderBlowoff(); renderBottom(); renderEvents(); renderNews(); }
 
   function load() {
     fetch("data.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
