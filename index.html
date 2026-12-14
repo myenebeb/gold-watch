@@ -262,6 +262,14 @@ a { color: var(--accent); text-underline-offset: 2px; }
     <div class="log" id="log"></div>
   </section>
 
+  <section class="sec" id="trumpSec" aria-labelledby="h-trump" hidden>
+    <div class="sec-head">
+      <h2 id="h-trump">Trump watch</h2>
+      <p>News about what Trump has said or posted lately on the Fed, tariffs, the dollar and oil. These are headlines about his posts, not the posts themselves. His words can move gold within minutes.</p>
+    </div>
+    <ul class="news" id="trump"></ul>
+  </section>
+
   <section class="sec" aria-labelledby="h-news">
     <div class="sec-head">
       <h2 id="h-news">Latest headlines</h2>
@@ -435,6 +443,19 @@ a { color: var(--accent); text-underline-offset: 2px; }
       var m = fmtMonth(e.date);
       if (m !== last) { log.append(h("div", { class: "month", text: m })); last = m; }
       log.append(evRow(e));
+    });
+  }
+
+  function renderTrump() {
+    var ul = $("trump"), sec = $("trumpSec"), list = D.trump || [];
+    if (!list.length) { sec.hidden = true; return; }
+    sec.hidden = false; clear(ul);
+    list.forEach(function (n) {
+      var href = safeHref(n.link);
+      ul.append(h("li", null,
+        h("div", { class: "meta", text: n.when ? ago(n.when) : "" }),
+        h("div", null, h("div", { class: "tt" }, href ? h("a", { href: href, target: "_blank", rel: "noopener noreferrer", text: n.title }) : n.title),
+          h("div", { class: "tg", text: [n.cat, n.source].filter(Boolean).join(" · ") }))));
     });
   }
 
@@ -696,7 +717,7 @@ a { color: var(--accent); text-underline-offset: 2px; }
     box.append(h("p", { class: "bo-note", text: "A reading above the Fed's forecast makes more hikes likely and is a headwind for gold. A cooler reading helps gold. One month does not change the trend." }));
   }
 
-  function renderAll() { renderHeader(); renderCycle(); renderSignals(); renderFed(); renderInflation(); renderCorePce(); renderBlowoff(); renderBottom(); renderEvents(); renderNews(); }
+  function renderAll() { renderHeader(); renderCycle(); renderSignals(); renderFed(); renderInflation(); renderCorePce(); renderBlowoff(); renderBottom(); renderEvents(); renderTrump(); renderNews(); }
 
   function load() {
     fetch("data.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
