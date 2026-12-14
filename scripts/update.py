@@ -30,6 +30,13 @@ NEWS_QUERIES = [
     ("Geopolitics", "gold price war safe haven when:3d"),
     ("Macro", "gold price dollar yields when:2d"),
 ]
+# Headlines about what Trump says and posts that can move gold. These are news stories about his posts,
+# not the posts themselves (his main account, Truth Social, cannot be read automatically).
+TRUMP_QUERIES = [
+    ("Fed and rates", "Trump Truth Social post Fed Warsh interest rates when:3d"),
+    ("Tariffs and trade", "Trump post tariffs China trade when:3d"),
+    ("Dollar and gold", "Trump says dollar OR gold OR Iran OR oil when:3d"),
+]
 FED_FEED = "https://www.federalreserve.gov/feeds/press_monetary.xml"
 
 
@@ -134,9 +141,9 @@ def parse_rss(text):
     return items
 
 
-def news(max_items=30):
+def news(max_items=30, queries=None):
     seen, out, ok_any, last_err = set(), [], False, None
-    for cat, q in NEWS_QUERIES:
+    for cat, q in (queries or NEWS_QUERIES):
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
             {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
         try:
@@ -157,6 +164,10 @@ def news(max_items=30):
         "title": i["title"], "link": i["link"], "cat": i["cat"], "source": i["source"],
         "when": i["when"].astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ") if i["when"] else "",
     } for i in out[:max_items]]
+
+
+def trump_news():
+    return news(max_items=12, queries=TRUMP_QUERIES)
 
 
 def fed_releases(max_items=5):
@@ -497,6 +508,7 @@ def main():
     gold_result = attempt("Gold price (xaus.com, then Yahoo)", gold_prices)
     gold, gold_source = gold_result if gold_result else (None, "")
     headlines = attempt("News headlines (Google News)", news)
+    trump = attempt("Trump headlines (Google News)", trump_news)
     fed_news = attempt("Fed releases (federalreserve.gov)", fed_releases)
 
     info = dict(manual.get("info", {}))
@@ -582,6 +594,7 @@ def main():
         "inflation": {**(inflation or {"items": []}), **clean_inflation_notes(manual.get("inflation", {}))},
         "events": manual.get("events", []),
         "headlines": all_headlines[:30],
+        "trump": trump or [],
         "series": series,
     }
     with open(OUT, "w", encoding="utf-8") as fh:
