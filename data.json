@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T13:50Z",
- "refreshed": "2026-12-15T13:50Z",
+ "generated": "2026-12-15T19:34Z",
+ "refreshed": "2026-12-15T19:34Z",
  "today": "2026-12-15",
  "health": [
   {
@@ -49,7 +49,7 @@
   "recordDate": "Jan 29, 2026",
   "low": 3469.3,
   "lowDate": "Nov 25, 2026",
-  "price": 3709.56,
+  "price": 3686.83,
   "priceDate": "2026-12-15",
   "priceSource": "xaus.com spot gold"
  },
@@ -138,7 +138,7 @@
    "watch": "A move back above the broken $4,000 area would be the first sign the downtrend is ending.",
    "series": "gold",
    "status": "turning",
-   "reading": "Gold last closed at $3,710 on 2026-12-15. The 20-day average is $3,677 and the 50-day average is $3,906. That is 34% below the record near $5,600. Source: xaus.com spot gold.",
+   "reading": "Gold last closed at $3,687 on 2026-12-15. The 20-day average is $3,676 and the 50-day average is $3,906. That is 34% below the record near $5,600. Source: xaus.com spot gold.",
    "updated": "2026-12-15",
    "source": "auto"
   }
@@ -176,13 +176,13 @@
  "blowoff": {
   "status": "none",
   "label": "Not present",
-  "reading": "Gold closed at $3,710 on 2026-12-15, 14.2% below its 200-day average of $4,324. 0 of 3 blow-off conditions are met.",
+  "reading": "Gold closed at $3,687 on 2026-12-15, 14.7% below its 200-day average of $4,324. 0 of 3 blow-off conditions are met.",
   "count": 0,
   "checks": [
    {
     "id": "stretch",
     "label": "Distance above the 200-day average",
-    "value": -14.2,
+    "value": -14.7,
     "limit": 25.0,
     "unit": "%",
     "hit": false,
@@ -191,7 +191,7 @@
    {
     "id": "speed",
     "label": "Gain over the last 20 trading days",
-    "value": -4.0,
+    "value": -4.6,
     "limit": 15.0,
     "unit": "%",
     "hit": false,
@@ -209,7 +209,7 @@
    {
     "id": "reversal",
     "label": "Drop from the 20-day high",
-    "value": 3.3,
+    "value": 3.9,
     "limit": 8.0,
     "unit": "%",
     "hit": false,
@@ -737,11 +737,179 @@
  ],
  "headlines": [
   {
+   "title": "Gold Bounced Back As The Dollar Slipped - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53TW5KV09mWkxtUFhpT2Z3bGMyQzd6blFabDNfVnBjZFlvUzcyTGZRd0QyMmNvaFk0SDNlY1k3SklNaU1MckJtWERCXzR5NWFIb2ZoMDd2c2VrMEQ0a0sweUpJdUZVd0ZkMXBzeUJZU3V3QWdMVmcw?oc=5",
+   "cat": "Fed",
+   "source": "Finimize",
+   "when": "2026-12-15T19:04Z"
+  },
+  {
+   "title": "Gold price outlook: Can XAU hold gains as traders monitor Federal Reserve moves and economic data? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2l3WnZ5TlNKTXUxMllzN3hqdUNfdDRhalo4ZThFbXJIRXQ5eXk4SkY2dUhaRmV2ZkxIalBOYVVHYUNEWDFhT2w0aGl4LXRmYmFmZVFBYTlHMG50VzFKUU5XTm5CNTZNN3dfRFpnSnpNX01DVk55dTNlOTZScmJOQXBmYWFWX1Rm?oc=5",
+   "cat": "Fed",
+   "source": "Traders Union",
+   "when": "2026-12-15T19:03Z"
+  },
+  {
+   "title": "Gold Price Today: Investors Are Buying the Dip as ETF Demand Returns - CaptainAltcoin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1FfNVlzdVN5YTA5cHpkS1dObTZOSnotdWx5a3RHcEJsRmt5cFpHMG5RbzRUbk56eFN2UV9WVHlzY3N3R2cwRGdkUDR4cGQ3Ylk3R2ZILWZ6WTg2WVNhZ1k2WUtvYjRIaWNRaHVZR0NyVE9fbDVFdEc3Qm1ubVNEZldlTXlsclJSVVM1WWJQc3UtcjdkV3JEVEhLWQ?oc=5",
+   "cat": "ETF flows",
+   "source": "CaptainAltcoin",
+   "when": "2026-12-15T18:39Z"
+  },
+  {
+   "title": "US PPI surprise fuels 80% Fed rate hike odds: Gold reclaims $3,700 as Bitcoin slides below $45,000 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNTlYTDJRQll2UlA1U3J4ZkZnWVRmRDdXcnR0TS02RHNJT2kyUTlVUVlpZXc2NnRwamF1NzVFNjRjelJTWkVmclRhYUJMUldIeVFqYmJEdWtucjRfSWdmeXJ0T2tKUmhMOVA0UlM0MHc2ZFdoRG9DWk9mTlltWS00cmxWX3dXMnJaaEpqMnRKb2RkQkF4UFh6cVhhaEFiemU2NUxkUmRkQS1KQ0JPOEZ5OERxSFRRRDA5QWM4TFVOTE9ObEM4OFBTSjZVeGRSNTRSd0lYVE9qeFM?oc=5",
+   "cat": "Fed",
+   "source": "FXStreet",
+   "when": "2026-12-15T17:35Z"
+  },
+  {
+   "title": "Gold Price Forecast — XAU/USD ($3,703) $3,855 Upside Target on PPI and a 106 Dollar Index - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG1NOFpQS3MyeXlTWmZYbEVKWEhPcklqSFM2SGdPYjJrZlplaFhyMkdqMkxXR1MzRGdfUFM0dWlWbWtJY2szWF9LVWl6SmZWZF9oMXRyN0FrWHBOR2pxTTNCUkZtdkdiNGVmaGdKMHp0cWplN1NXRlVPa0dxUzdhSElzRno1dzlQajlfSWF5WjBaLXk4SWxGaTc0TzQwS2ZZN3EyZ1NwVktrVHQzRnVkTnJwQQ?oc=5",
+   "cat": "ETF flows",
+   "source": "TradingNEWS",
+   "when": "2026-12-15T17:14Z"
+  },
+  {
+   "title": "A Connecticut mother created an animal sanctuary in memory of her six-year-old daughter; 14 years after l - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOY1IxTUc0ZUlreERockRBSWNOVC1QdWQ4Y2l3S2RDRk83STNSeG15czVZOXpoaHRYSEhDeS1fT1QwS19PT08zUGxrSHB1Y3ZXdlo3dDZmRjNqVDdoRjNPUkVyWmpZRXRaQ1NZOEtOWUlsdVZSOXNwRGFKeURBQ19BY044RDU2OFl0ekk1NUZSV1VLX0VVNkpOaWpsdTBVNmlXSzFseTcwQXFYRHBIeVAtdWsxRHBxemVkR2V5ZnZCUFdMSmswMml6cFkwTTRJVUhnVmNBalROSk5JSHpDbTVYZ2JHQWdodzI3aEtPU2ZGTzA5ZXJVTzdpTi0zRF9LaHZKZ3RlWGw4Z0NjLTRndTA1ZW82LVFKd0JzOEF3aU1MMzE2REwyNl9UOWM1SUh1dGlWeWtsbnhHLVRYSFB3UERpVXMwcHd1VHo3SkhoU05uZDQyTnY0aWhBRmtYbGdnUW5hWnVQd0hpUG1ySjVDZkZrTElIZTZScEc1cnpKaDRRUlhrdVJ2Vml4UG9XR0MzNE93MTlBZmVva9IBnANBVV95cUxNQ2xxMVk5eFFaSkMxMmQ2cDVDcWNIcXU1cEdDUE4wLXdGb21HNkR1Yjlzbjh4MWRXOF9seTlqSFlPOGg4a2FaMzgwLThvYnRjdGYzbmEzWThiM2pvTVdpanFBTU02VklIdUIyc0RBblJvaVRnUWtWT1BsMHVHNW5CYkpCMjM4OE9xUWdOZWEtTlo2V2R6Ym9oVjVYdEhLRGxFVXNma1NZS29obm82cERnS3B2MFpFZWRnVG5rYnd5Q0tZNkNaOW1Ob0t1cmVEYkstOEU4Qmg1b1drbF9IOFhWNXZoLThWQ3NGWXlzQWNzU1pCSmN3bFlUU3E4aXp1S09XWUN1ZTRabnFZWFc4bkNScndlRlNLOWJhcUdjeVAxM05jN05DVGZIMlRDamVzemhYVDc5NWpVTC1VMGhfZThaTGR0Rlh3c0xDVjRzb0R4RXdTSEtPZjJvbVVKZzQ1Q25qZ1JPbS02NEstNkFzU3RfNThVdnV0OWdCMFhURDVVT01GaFA1UW0zbnZYd09uWkExbmVJRHlPMTh1T1V0?oc=5",
+   "cat": "Geopolitics",
+   "source": "The Times of India",
+   "when": "2026-12-15T16:51Z"
+  },
+  {
+   "title": "Gold Forecasts Diverge for 2027: Kotak Neo Sees $4,450, UBS $5,000 as Fed Path Splits Views - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BVEtKZGd3SE9CTGNGNjBUTFZlYi1yV2hXUVduZ0VnQjlQWG5uZlhTY0JrY25jVkNjZ0tvWVNaV1N0cmxaNWNMcEtWU1o5UUVKZ1BCbk5sZ1BDSlVranZObF9kNGhaMzVsLW4tdFB6cThPanVwY3c?oc=5",
+   "cat": "Fed",
+   "source": "BigGo Finance",
+   "when": "2026-12-15T16:35Z"
+  },
+  {
+   "title": "Is gold still a safe haven? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3N3MzI2bENROU55T1pzVHd2Ujk1LUVZMmp3WlI1NVlrb2hEVUx5ajl6NkZncWJtdDJoN21hdkhtSHlkZEh2MzUtaVJ2a2M1VWlPYnFyekUyZnVtVHljX1NCVW5NN3RwaVZqVUxMaVdDMEg3Z2FfZFo4ZTZLUVB6TXVub2VxSDdOeER6UGFQVk8wOUlJU0VLcnlfZTJLXzFubDltSzlUd3hkVHIxRDNBak5R?oc=5",
+   "cat": "Geopolitics",
+   "source": "The Globe and Mail",
+   "when": "2026-12-15T16:22Z"
+  },
+  {
+   "title": "Gold rebounds after a volatile year as central banks continue to accumulate reserves - Avangard Gold analysis - Business Review",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdGtnMTE5cXlIcWNlX1V0dHdqcEFjQlNGdnhTOXp2bS1SU3Z3UXh6QnNWXzhZTnVFdF9CZy1heDdYZDhJZUxvQWl1QTRSWGVhQlMtY0YxcktlSUxsN2dqb1Q2RlBGSW04R05naTZvVFpxR3E0cXpSWWQtZWs2MlJjYmlnRWRocWFDeThtN3otbFJsNmRUUXUxTmNYS05fRkQ5RXlDWXBSS2liZ3ExV2paNmJ5RkZOYXpETjBWQ0d4ODh2c0JXUTBwUWpQeVIwcDE5XzJaUEs5OEtoZnBpaFM5RDdRQnZvdWpn?oc=5",
+   "cat": "Geopolitics",
+   "source": "Business Review",
+   "when": "2026-12-15T15:56Z"
+  },
+  {
+   "title": "Gold holds gains but hawkish Fed outlook remains a headwind - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
+   "cat": "Fed",
+   "source": "FXStreet",
+   "when": "2026-12-15T15:37Z"
+  },
+  {
+   "title": "Gold prices today, December 16, 2026, are in positive territory, suggesting the downward cycle may be nearing its end, with support emerging to establish a point of equilibrium. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUURYSDJXcVM0ckpFSlFZaV8xb3RHMklyRm1xSElEQUtEUk9uSnVUYmpMaHBaR1hhS3RmdzdsZkZkMnBnajY0ZFdqdGpPSmdCRlViYzB5WnhjVG9HVzJzdWdET2ctcTRKR3hTU2cwVlhpTDZyd09NekVaLVZ5SU0tdzVjelNRU3VSZ29PMk5TVWhMWnBfRDJ3QmZaMVZ3Zi1pdlhoYnhDSlNDZklvWjZLVXVZTFBmQmJiVmhCTGVKRXE5Q1dpWmcxTjFnSFd0TW5rd3ZJR3RhelcwWFhwdlBPeg?oc=5",
+   "cat": "Central banks",
+   "source": "Vietnam.vn",
+   "when": "2026-12-15T15:25Z"
+  },
+  {
+   "title": "Kotak Neo Names Its Gold 'Buying Zone'. And It's Just Below Today's Price - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEx0WEpGTTJUOHI2R2pIdkp6bzNHY0hVWlJWNzQxejN3d01YcHVqc0pWLXFwelVRX1NFRGpRT1RET2s4UGNlTDZKRFlEOUF5d3l5UHBBMDZUdTUtT3Z6dm4zZ0FPSml6bU1lX1NUbXZ5cDdSdVBrUDAwaXNfUHI0LUp6ZC12RUstbWhtYWhMa3BjcVJEZ1hQSndyZ25oZkxRZ25uWnFLbGdBZXM2aDJFeDVB0gG6AUFVX3lxTE0yYTdqM1JsU2JueWZ2R0RUYllkUXBkbmdqU1g3V0ZGTXIzeTRINjZ4eXI1NnF4ZEJ3ODZtcEhQbzJfMUxRY1dLUGI1N21wS0xLYzV2Z28tVTgyc29oQS10d3J3ZDZCT19PZUVCeU94WDZmSGJtaF8ybG13eDRxZVY5X2NhOEtaMnk1QU11YlQ0WEhpYVBwdlNmbjBzb01rVXREdmVWaklSbnFuRU9xUUNSU0E3Vmg4X0EzQQ?oc=5",
+   "cat": "Fed",
+   "source": "NDTV Profit",
+   "when": "2026-12-15T14:53Z"
+  },
+  {
+   "title": "Gold Holds Modest Gains As US PPI Data Do Little To Alter Fed Outlook - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55X251SkFxWHVHQ3FlMXh1Smh5TVotcHYzNjN1NWVWdm44VVNaQk50U3ZhUGlYWGpnOU9N?oc=5",
+   "cat": "Fed",
+   "source": "Howl.Link",
+   "when": "2026-12-15T14:40Z"
+  },
+  {
+   "title": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUjI1czJveEdjalJuSGpTcjhwRHhGQWVtMXhnSkw0NjNLYV8yRGJRZzlpcFRDMFBWUTIxbkU0bTFZSVJnQ0FmZjFqV1gxV3JQRjh4dTNzTFRwNENNOE90VW5BUE9YQlF4X1FvbjNDM1VwYjJXcXI3ZDJYSDAyVmVfdlNvNkdaMWI1enhCZnotSnZvTi1QRFFSTmFVMjFsTkFSekVxVGdQNlpkUVExNlZIRmk2MW5PQjBMV1BWNWJJSmpnYVlyOHpveHBYZ3VGbnMxQVViSExTVUpjNGgxc3pZdWQ1UHBVWnN5NHc?oc=5",
+   "cat": "Fed",
+   "source": "24/7 Wall St.",
+   "when": "2026-12-15T14:39Z"
+  },
+  {
+   "title": "Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "cat": "Fed",
+   "source": "Reuters",
+   "when": "2026-12-15T14:29Z"
+  },
+  {
+   "title": "Gold price today: How will Bullion end the year of 2026? Check experts views - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjJWMTAyMTlaOENyaUtfRi10dnNJNTl0VGIwMjRCU3o3M0JrNjFXTVVUVmxqcUQ5NEtMSkV6RW10bmRRaXB5MmVLSDBydUF4X0htU0poX3JHc3JmTlVUbngxR042LU9uUGRlLTJadkpkXzlVdTF0ZGlCcS1rUm9WSFNsbzNCeDNxWTlfTTVRN21XNk5jV1RURXZrOW5hbW9FTkloU0haLVpnRHhXbmpEV1dlVnprZEhfWDZKeThyLVcycXVXd1pCamJha1VuUVlQa1ZWdDNpcHRYN3fSAeABQVVfeXFMUFF0V2tGd21kZVVLRU10cDk1RDllbTNfTmxOM0U3SVpwUmxfTXN1S1VrOVBaSUQ3Sk1kdmZ1MUZPZ1JNeDhJRFQ3a3JDLThlQXBxYlZsOXE4MVU4Q2ExTTJMX1dtNnhsVGlJdzdralZtM3g5UHFBYlpCQ0ItMUh1bm9kTndIRjJ5aml2LVZGei1CTE5RT1Z0bVEtY0JDd25GWkZUNzFvNE5hdDkwME5aQ0NfZGVHdWVFc2ZScVY1QmVMTHY5VEtsOWlONkdkLWxUQlRqSjlzNndTTnlHQXBqbVo?oc=5",
+   "cat": "Fed",
+   "source": "The Economic Times",
+   "when": "2026-12-15T14:20Z"
+  },
+  {
+   "title": "Why Did Agnico Eagle Mines (TSX:AEM) Fall 3.919% on December 14, 2026? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQks3VVFrUXYwdjNrQXd3V0RlSE9sMWR5WG5MTzUzMHFGNG5RVHhxYVRxREhaWWxneW5yZDJSMzlvT3pRWDAybFVab0N2OFMzeGxHelRTRGJiQ2YyaGp0Rll3bV9YdEVDa21iSG5zcklvT2RQTWZDLXlWZjROZFRHdVIzeWpvVGN0bTVYZWZ5SC1JeGR2dE1vVUtB?oc=5",
+   "cat": "Geopolitics",
+   "source": "kalkine.ca",
+   "when": "2026-12-15T14:03Z"
+  },
+  {
+   "title": "From Gold to Steel and Cement: How Are Fed Decisions Transmitted to Prices in Egypt? - Sada Elbalad English",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVhUVkZibmZJYnFYbUYySkVUR3RNSjRPY2lTNjV6RU05aTVrZkZweDlzM05lUE91VnVHam5rQzQ1Mzl6aVE3WFlIWXpPZmZHd0FxSlB3SXZJUG9YcGdyLTF6RzVRMUJKM29zaFZBR0JQTnBGMTFIZzNyamVMYW1xRkVvYUZ5TWc0QmNZcnRhVkNIQWpjSjJVUWRNdlNYYjBJ?oc=5",
+   "cat": "Geopolitics",
+   "source": "Sada Elbalad English",
+   "when": "2026-12-15T13:59Z"
+  },
+  {
+   "title": "Gold Price Forecast: PPI Test Looms as Dollar Caps Rebound - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkFZM1hURndfbEthN3RnUWZHLW94UW1TM29aRExtOGF1eHd1X2o3UUxaY3ZLMXk5d2Z0VlBHWmtydlV6U29uUlN3TGFQUU9uemZtT1ZEejBHaUo3c1RVdHZWZFBxWlV5STZoLWp0YjRja2U1QXlRaFVUeDlmUlAyXzE5czN1ZFJDalY5alNNa0doNVVaOTFlb2RyY3AxeWd2YldVTW5nSW91cG1j?oc=5",
+   "cat": "Macro",
+   "source": "FXEmpire",
+   "when": "2026-12-15T13:56Z"
+  },
+  {
+   "title": "Crowded US dollar positioning raises reversal risk as EUR/USD tests a major support - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWxxTkh5dVdQa1JCV2ctbkRHUUdlQUdYN0tpRmszckJSeGpqSC1QcHZfQmc2XzZTZzgxVTN5dG41NU5rbUhmTmRSODJKR3BjMWxQVDFlN0VHSW11SEJTWXJlYWFzaXRobUdCMVBLQnhhYldQdEU3bjFjdExPSXFOanB2V1ptTk02a2dJY0R1cUd4dHFqZEEwWTdjcF9JelRSZVEzVUpFY2ZKVGlORTZtT0tTemhxOTg?oc=5",
+   "cat": "Geopolitics",
+   "source": "investingLive",
+   "when": "2026-12-15T13:50Z"
+  },
+  {
+   "title": "Gold and Silver Ease as Hotter Core PPI Pushes Treasury Yields Higher - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2M1WW5vcTV6YUtzd0oyZnBzV2pZUlF1UmhNNC1mWGdybE1wM240Uy1FYWtwLURlS3hZY2lFdFlRZHJ4RzdYWVlZdy1jdGwtOElkSmw4dVNjYXBTdUZBQlBHU3pQSlV6cWd4aUxRaFdia1BidXJMYzZRcnJzTTk3ZEp6SzczMWw4WWJFclJaUF8xMWVjdEZJdU1mUWIwYjZrQnBUU3N5Q1ExMWNIenBSWkpUazRQVjZsNnQyNQ?oc=5",
+   "cat": "Macro",
+   "source": "FXEmpire",
+   "when": "2026-12-15T13:48Z"
+  },
+  {
+   "title": "US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODdfaUV0dHRlc0dBTkpmeTdGczcyNWtNZHF2Ym1uR3lJQW01YkNLWWE2SF9SZnhoZnN2cDlYbmp5bmlaXy1TdXRQV0hwNWRxRGVNdC1lM2tBS0NVbTlZQzE2dmxVZWJkTGVHMGhPWlZsMS1BM0VsLWFPTXI0N3hON2hwaXcwaTlu?oc=5",
+   "cat": "Fed",
+   "source": "Yahoo Finance",
+   "when": "2026-12-15T13:43Z"
+  },
+  {
    "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027 - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ3BOa2tKczVFSjhaakktN2NRY2U4V2NhcnRhQmpCS3hwSGlVeGJFNjRqNXJibjJTZUVIQjNmbTdSSzNsbVE2ZVd5T1hRR3hrYUw3TFUxcW1jWm9FUFliVlNJRGRScUFVYno4RXktSlJISkJIX3RxcUxTYXJaOXBqYkZTRC1yeXBWbVlqaHVuWklITTBDR0I0UFpSSkdnMU5pWGM5TDZ3Sk1uVnNCNU1SQWRsNGZrcURtOXUxdWtNRTAzM1NwSHFqSU42Wm1MODlFNUw3YWtEZEVVWFFIV1pPa1phWWVodjJ3djRN0gHwAUFVX3lxTE02Qm1nYXdkUi1nSjJUT0lVWklsOXFyZmlwLW9Fa0RrWW5CX2RXblItSmpxXzdVeW1iZFVZay1fZmRCYlc4WVZrbHBiM1NCMVVOcnIyYVg1dHNQZmNyZGx2bkphczlrdlFCYW04MHlnMjBUY0xhRDBQbXZ1VVBYY2VybU1fWnpzUWg1cEZKRFhFVWIxa3B5ZndHZFp2YjlFYkhldXI5eXhMMWJTVS1YYXN2WnNuUE5HOXh6R05aWVpNX1JydTFqOHE4NmhtOTFBbnBxVGE0aE1XWTRtQXhqazNfRUJvLVpLVzIyazhWNlJjYg?oc=5",
-   "cat": "Macro",
+   "cat": "Fed",
    "source": "The Economic Times",
    "when": "2026-12-15T12:55Z"
+  },
+  {
+   "title": "The pattern of volatile consolidation is becoming prominent, and U.S. PPI data will provide new clues for gold pricing. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3hFdlhPLWFTVFNvUGNiY3VheTFrTHYyZUo3ZTIxNkctQXM5UDVLY1dfLXlHVFRHV1RUT2dWYkFoQXU5Vk80dFNQYzdiRlN1SzFmQ2VSVC1ORk9HbnVPVzltSUVNUmxxWnZYbWc1TGlHbDdkaXpPOW1MZnkxeFpMbnFoM0l0U1l3OVF0d2NZNFZRX01QM1ZpdlFXTE5WQ2RZdURBbjlWN25CdW1TZlE?oc=5",
+   "cat": "Geopolitics",
+   "source": "富途牛牛",
+   "when": "2026-12-15T12:48Z"
+  },
+  {
+   "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices - Investing.com Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFFuM1BKQWJCSDg5UlhqRzBrNUFpYWtjQ2ZKWTVieVlHbnNKbXp3eGZWMTcyWGRkX05GVHltUzM2SlNlX2tkbkRRVEJXMWlsbU5lMXJlY0Z2bWRXMEREclpUQVAxdjVjS05XZlE3dDdEeTFoUnBUSEl4bUlCbUxiYmdIYUhsQ096R1J3SVZSVFlLTzl2aW12cUxJdXFwQm5UYVJrbVJGcTVWcERFWDJKZ2RyTjFwY2Q2eDFOZmpLaFI4a1pKMXNmaGJMcFNmSHRZ?oc=5",
+   "cat": "Geopolitics",
+   "source": "Investing.com Nigeria",
+   "when": "2026-12-15T12:32Z"
   },
   {
    "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting. - MarketWatch",
@@ -756,13 +924,6 @@
    "cat": "Fed",
    "source": "TradingView",
    "when": "2026-12-15T12:19Z"
-  },
-  {
-   "title": "Gold Climbs as Investors Await US Inflation Data - وكالة الأنباء العمانية (العمانية)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55MV9yQmdLMTZULW5DTGZVVmxfYWhYOUdZRm95djgwZDFLcG1UWWtwUklkWUxweHE5ZTNseGZCQ3hiMW1ldjV0a1FwdEtvSW1LUWM5a2l3NUtCcy1oWHc?oc=5",
-   "cat": "Fed",
-   "source": "وكالة الأنباء العمانية (العمانية)",
-   "when": "2026-12-15T12:11Z"
   },
   {
    "title": "The Reserve Bank of Australia sells 36 tonnes of gold and strengthens its currencies - Demócrata",
@@ -784,253 +945,92 @@
    "cat": "Geopolitics",
    "source": "ITVX",
    "when": "2026-12-15T11:57Z"
-  },
-  {
-   "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-   "cat": "Macro",
-   "source": "Investment Week",
-   "when": "2026-12-15T11:50Z"
-  },
-  {
-   "title": "GOLD AND SILVER RATE TODAY, 15 DECEMBER 2026: Gold Prices Rise While Silver Sees a Slight Decline - oneworldnews.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFdvaHhsa1ZNbDdXSDI2N1FCS3ZWWlQwc055aFMzRkNQOG9ucjIwRzYyQ0F0dGF5MkhIeldFaUxXUVJZci00R2tDb2RveGI1bVo2SDF6dHIyUGNGc0syemZHX3RQZS1TclhuNTRqbXFmZml6WmplUzNsMXlqMUJGVDJGRTdHd19xSWVNcnV4ZHlNcFRoWmtRTDd2Z0FOcVE?oc=5",
-   "cat": "Geopolitics",
-   "source": "oneworldnews.com",
-   "when": "2026-12-15T11:31Z"
-  },
-  {
-   "title": "Gold rebounds toward $3,700 ahead of US PPI data - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-15T10:54Z"
-  },
-  {
-   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pPcnBiRE9KM3VheG1KQ3Y4Z0NBRmtiTlBSckloVmYxR08xTktuSzJ0Yno3YkNVbUpUZEptbDJNYTVUSFEzMUttcDlxN05ScTFVekZkYWxyUno2b3FnRVptSE90S25NUDdFaUVpV2FkcmtaeTd3aHRDaVNqVXdMVmdYZEhXZ19zZHlMMURBbnpYQ1d3Q29V?oc=5",
-   "cat": "Fed",
-   "source": "Nasdaq",
-   "when": "2026-12-15T10:50Z"
-  },
-  {
-   "title": "Kotak Neo Names Its Gold 'Buying Zone'. And It's Just Below Today's Price - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEx0WEpGTTJUOHI2R2pIdkp6bzNHY0hVWlJWNzQxejN3d01YcHVqc0pWLXFwelVRX1NFRGpRT1RET2s4UGNlTDZKRFlEOUF5d3l5UHBBMDZUdTUtT3Z6dm4zZ0FPSml6bU1lX1NUbXZ5cDdSdVBrUDAwaXNfUHI0LUp6ZC12RUstbWhtYWhMa3BjcVJEZ1hQSndyZ25oZkxRZ25uWnFLbGdBZXM2aDJFeDVB0gG6AUFVX3lxTE0yYTdqM1JsU2JueWZ2R0RUYllkUXBkbmdqU1g3V0ZGTXIzeTRINjZ4eXI1NnF4ZEJ3ODZtcEhQbzJfMUxRY1dLUGI1N21wS0xLYzV2Z28tVTgyc29oQS10d3J3ZDZCT19PZUVCeU94WDZmSGJtaF8ybG13eDRxZVY5X2NhOEtaMnk1QU11YlQ0WEhpYVBwdlNmbjBzb01rVXREdmVWaklSbnFuRU9xUUNSU0E3Vmg4X0EzQQ?oc=5",
-   "cat": "Fed",
-   "source": "NDTV Profit",
-   "when": "2026-12-15T10:36Z"
-  },
-  {
-   "title": "Gold Rebounds as Lower Oil Prices Ease Inflation Concerns, While Strong Dollar Limits Gains - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWExTGxLRkJYNVM4SUJOUXl2aXJ1NHNvRXN1Qk9YYTdvcUl6dGM2TXFHOG9WSnluZHFBemtvUklVQ3hfeUtFZ25wU0JLTGpVZGZuSlhuenlJWG1zc3VkTF8yWEVUd2JERHZ0UVpPN1FPY0UzbE9rdEtrZFc0YWVIcGo1RXhfSm9UVjcwb1d6S19ydWoybzhVVzRpbXNndW5adHc?oc=5",
-   "cat": "Fed",
-   "source": "Yahoo Finance",
-   "when": "2026-12-15T10:11Z"
-  },
-  {
-   "title": "Gold Price Today Australia: Can XAU/USD Reclaim US$3,700 as the US Dollar Hits 106? - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFlrcURBRU1uYUNocWYxaC1iUXE3UWdDdC1GRzZnaVdzMllSaVd4Ml9YRmUxd3dlU3JFVTdxeUo1VVZIM3gwRkNWT2RMaTRneVE1MV9WanVaOGdhOUp4bC04amlVNVNFWno3ckphSXV3aFdjY0tiMW1aV0JaWm5CaERzVzROY3VsUjlFd0xZNTlIVXBGN2ZEc2hpYnVHYkoySWNV?oc=5",
-   "cat": "Fed",
-   "source": "Mitrade",
-   "when": "2026-12-15T10:04Z"
-  },
-  {
-   "title": "Gold Rebounds As Yields Fall Across The Curve - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16ajVYZXFyYVByQzJLUXU2eVZodDVaTzRQNjNHSV9uREJvYWg4NU9JWndhY2ZpYlNhbmFWck5QWFI4WG9ONVFLTk5xSFdUY0JOWDZndWhKRHhxZllXTkdKTWtKSy1IRXFsb2lKLXlJZ3pUY2pHR0pqV05n?oc=5",
-   "cat": "Fed",
-   "source": "Nasdaq",
-   "when": "2026-12-15T09:54Z"
-  },
-  {
-   "title": "China Overtakes France and Italy to Become World's Third-Largest National Gold Holder - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qODlGZldPclI4WlJlNTVLZjUzdUVoRjVkeHJiVVlZM2Y2T3JLZUdLVW9lVTh2QzltMnFtODF3SzA5MmIzMnRhblBjUnNLNGR2ZVUwY0J6T21RTXdPejBUZFdBNk9yVG9lbXVkbGZkM21YX1N2cV81UA?oc=5",
-   "cat": "Central banks",
-   "source": "LiveChennai",
-   "when": "2026-12-15T09:36Z"
-  },
-  {
-   "title": "Irfan Pathan's Mumbai House: From a peacock marble foyer and grand chandeliers to a London-style fireplace - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQY3U1bXR4bkNQU3EtYjFSX0JzaThJQkNlUktsa1FoQVNpWFZ1V1JwQkRmdDUyN3ktMmNza2g2SzFRNlJUUmJ1cDZad2VTVkd0LWxMZVVVNWtPTXBwakludGRTb3JvZnZzYk1kbnZ0d2x3REstMWpRN1l2bi10eHVsOFpSemo0UTNfWTJ6cGxzeEVnekkxeWktVERBUjhsOFVrTUY2dHdoNFpRQlFtTVROTTRydFlFXzVHTkppbldtUGNfUlVzRnhPUGxfWm1KMU01MWl0X08zSEpCRjdhWmpJdFlTdm1wdzNJZnpuNjA3R2xXaFVPNDhYcV9XSndSMm9NSTEwVGhuUERwcmRWVDNmUmpEQ2Q0QWhwVnBBRGZJaXNqUjF4a1M0bk5zQ2ZTdnZWaEQ5M1p2TjJWZFltbUcwQlNnNkjSAcoCQVVfeXFMTlc4c24td2VIVGF0WEVsaG04bHd1Mk84YzFsY0JDeTZCS2lmRU45SEdGbDlqSEpQcDRPSWt4RmdwbER1aGlfUHdKdVB4d0Q0NEg2MWZKaGc0NWx6UnFPTS1hZXhWWGJsQk40cFJwTG9hMzNkX1dfLURiTXNNdDgtTkx2NWNxdmtqTXd5alFKYVNpeF9TM2paWlo1THF6QTRkRWFELVQ3N0R0VDB0ajdXd0hvYkxsbWkxUDFHU2NJYm01UWh3OXNTdTN1VzY1Yko2N0dWUnMxSWhFZzA4M3l0NVBRYW9wQUk2WFVVWEd1MWVOazA1dFdkTGZpTVdLQUFyLTJuVDR5TkNQRF9zUzROWFpfay1paW5aUWo2RlhJUzVHV05iMXFsemhNRVY0eU1TV3FEM3BoVEg0STI4NktZMk5GMXNIOWRnUmlR?oc=5",
-   "cat": "Geopolitics",
-   "source": "The Economic Times",
-   "when": "2026-12-15T09:14Z"
-  },
-  {
-   "title": "Gold investors are holding their breath awaiting the Fed's decision. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsWV9tWFM2azdCMGRLY2h0SVgtUHJTeE1CeEI3U0d4N0REa0h0d0hVdzctSWVBRmt0Mzd1cU9uWTlfdzhDaHRQbnVYUjZiTlhfTXdDMVFFV0ZoU0Q5azFvcUJiWmxNN1gzdlhlZW5WUWx6UlYxdU5ySG1BWmQ?oc=5",
-   "cat": "Central banks",
-   "source": "Vietnam.vn",
-   "when": "2026-12-15T09:13Z"
-  },
-  {
-   "title": "Gold prices climb with US inflation data in focus - Business Recorder",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmlCajh3Z3RTalFGNWd3ZVIxVEJSWHpJa25vaVBhWk5JME1pYlo4YW9Lb25IM1VoNGxiYkJtQXRidk16U2xPckpZaHlZLWlLOW9KNTJHZDJ6ektFbGRwMGJramVwTmJBRVY2UDVlWG04WUxjNXlMbzktLUUtQnpkczd5ZFFfaUYtS3dJVGc2eTVPODjSAVZBVV95cUxQLUVrSVJjQVp6TlZqT255VXQzZGtzZmgwRjBkdEZ6emZ6OUNQeFNILTNxMmk5aHhZSWRuM1FSUFRIUmZiMlFhc0tTMzlwYTNrY2ZYRG11dw?oc=5",
-   "cat": "Geopolitics",
-   "source": "Business Recorder",
-   "when": "2026-12-15T09:02Z"
-  },
-  {
-   "title": "Gold bounces back as UAE rates climb ahead of US PPI - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnBvWFJneEFLdlFWdl9SaTVaNFdBSUxjeEVFbTZpU3IxRmxVUm5lSEdJYmJTblBQYXNCSkJUQkFwMjlsNnpyUUZ1cjBDWnkxRjB2N3hSM1R6VmVtY3FhQmcwRU1Ja1hhR0h6NkxPaERWblpEZXRxYjZxY05xRnF4SFVSVV8yamwxYVpuVFl6akpiUHRqSkRYZ1B30gGqAUFVX3lxTE42cThzb0tVX3ZJS2lULTBjZXdaZnJWaFpJVEZSTGV0SnpkRlpKTGdqUHk4RG5jQVJsSXJUd1pQeGpMNFFIdFdwLWtNZGZLTzVzc1VKRnJKbWNWUE1nQnRvRk5YbXZOVHZ2Sl90QlA4RUZGQ2VNT3A0enpBdW9OSVFxcEdaQ00wZ3pmNWJFMGYzZkZ1Y2tKLVhVUGVUMk5DUVAwUXJad1l6Q3pR?oc=5",
-   "cat": "Fed",
-   "source": "Gulf News",
-   "when": "2026-12-15T08:59Z"
-  },
-  {
-   "title": "Gold bulls seem uncommitted near $3,700 amid Fed hike bets, stronger USD - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVAwTkk2YllnMGVlQjZhbFJabG5tYUZsZ1VtWmJOSGpCZnlpalpWeEFHdjRkckFQQnpIUTdWWFhYUFVSenVHN3hSb0dvYmtjcTBHcmxrVmJ1YzB3Nkg1eE9nQ2NiTEZrdlRadks4OUtXNktqNGF5ZG84bE8yUDJacDJnWFVNZjJwd3ItWVNzTEUwRXo4bkhaWVhwYlZISGp5VVFONHV2MmJ5WXo1OHgzRFIzcW1kbjc3Mnk5djdiZG8waU5V?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-15T08:52Z"
-  },
-  {
-   "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026 - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
-   "cat": "Fed",
-   "source": "Mitrade",
-   "when": "2026-12-15T08:20Z"
-  },
-  {
-   "title": "Asian shares hit three-week low as Nvidia and Oracle add to AI worries - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc29UQ2EzcXlMYWpjQTREYkJwVmc0SGJ5RlAtMzFMUmJvaVg5MUw5ODlRRV9wMVp4Q1o5RkhVQjluZ1ZnNFVIVklMZDNQeFJINUdtdHVwTTdYV3E4VXV3bGxmY2NxQjRRMW9fMFF4cVZBN0NoM3JUX19pa1RYMWVGWEdNNnZzX3J2Y0s0VjFqVmxBNzh5TU1vdFNwa2VFQQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "PrimeXBT",
-   "when": "2026-12-15T08:02Z"
-  },
-  {
-   "title": "World gold prices regain green color, Fed signals interest rate hikes - Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSFhDMWR1V2NzcnNpclBaMlIyVVgwakViS2I2SDRHM2dlUC1FdDE2bnFZWDJFNHc1ZlFxbmxGWld5NF9oUGZzcllQdTFOcG4xZFZfMjBoUExUQXd4N3N1SzQ3SndFOUxFQXJMZ0hhNWtubUlUMF8xakFndGhOSGExNHMtdUFLVlRTLXZPZ3ozYVNfQ0lrd2hscGVFVnNMX3l4ZmZnbWpneEVVektTRnAyT1Z4dmxoLWVu?oc=5",
-   "cat": "Fed",
-   "source": "Laodong.vn",
-   "when": "2026-12-15T08:01Z"
-  },
-  {
-   "title": "Australia's Central Bank Sells Nearly Half Its Gold - European Business Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JbF9OT3FWMjFOam5nRFcxWVNCRTRNODlkeEdGbGUxRHVTX2lvZ3NBbTM2T3h2VVNCTUpyNE56dVVlMTR6STF1NjZ3UUs4NFVlb0JpcDVMbGNzY0hGNVV1Zy1aRUlvckM1WFV4VkE4NkV6RWJrWWpOU3VyUFJVQQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "European Business Magazine",
-   "when": "2026-12-15T08:01Z"
-  },
-  {
-   "title": "Northern Star Resources (ASX:NST): How Do Rising Bond Yields and a Stronger Dollar Affect Gold Miners? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlc0aVhsanZTcFR2enRGNWY4d2FIM1hfblBJeHRGbFpXZkRSZlZvQm5Bc2pYQzZvcGZvdUM0djRYcVVHdm5Yc2FZekVkX3M2TEY4TENRZnFnMHRYaFJ3dmw4NEVoS2hrWjV4cGVSZnJ3OHdaWlRfZnFkY0tLd1p5TUtfWkdjYnJ2UV9QZ24xSzFFeVRyckIwbWtPUHEtMmFiV0gwcUdpTklZRDdCd2VqXzBXdTBDQ3lhOEowX09tamhjOFNhQmJYbllvQzI?oc=5",
-   "cat": "Macro",
-   "source": "Kalkine",
-   "when": "2026-12-15T07:55Z"
-  },
-  {
-   "title": "Why TSX:ABX dropped on the S&P/TSX Composite: gold slipped on bets of further Fed rate hikes - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUItdm0yS0tUQmdRNWY1QlVpdUFuUDUzcU9uamZSZVhSYmw2NUxGX193SDVPRExSMTl3TGtkeC1wU3dTZV9tS19hSC1Id0FfVEtaMVJ1aTFrRElmOFlUNm9WRm9nSG9vWjNIVkhrMVpXZmhzbEM3SllabFRMamhJc2JwSnRnakFtSjhCR2EwZ1NfeTRIakZQVU9mSUlxVHdBWm1ON3d4QWIyVE1Ka2ZVVFB2Z1BIR251MV84?oc=5",
-   "cat": "Fed",
-   "source": "kalkine.ca",
-   "when": "2026-12-15T07:54Z"
-  },
-  {
-   "title": "Gold Recovers 0.9% to $3,695.95 an Ounce as Markets Await U.S. Inflation Data - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMc2pEVmRBcWxqQUZhU293TURpU2VWVThDVlh3Q3VNU0hUNFhWT25TYkR3anA1M01YcE96UmoyRG1UOEVpeFh4NFhuMWdkTkNfc2MxeS1GMXItc09WSF9tQW4xbVh3ZGZBRy1KRmtwazgyT1psNWc?oc=5",
-   "cat": "Fed",
-   "source": "BigGo Finance",
-   "when": "2026-12-15T07:35Z"
-  },
-  {
-   "title": "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5",
-   "cat": "Macro",
-   "source": "Livemint",
-   "when": "2026-12-15T07:13Z"
-  },
-  {
-   "title": "Australia, NZ dollars keep sliding, bonds outperform - Business Recorder",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVlFNjdNM3ZvczJYeW9UbG1GREFxbjFyTFNiNy1RT0dZc1VmYXNLNFJDUDVueVV4T2RNMWs1aGRCdFU0YmpITWMzOG5vTXV2Qnp6RjhUY1dLR0x4MTFYd3YtaXJLenBGWTU2cDhjaVljWmZXcF9GZnpYcExVQjBwYk5WYlR1eDg4NWQ0VnJxUUlnZHho0gFWQVVfeXFMUHFWUldtcjg5TGpvUkp6cDJ0M1AyaGJ1SzFOSVFCX0lWWUc4ODVBZ2V5NjlvX0hGcVl4bFJlaUhoT2FxZlpaVVQyTEVYbXg1OHQ2dXU5VEE?oc=5",
-   "cat": "Geopolitics",
-   "source": "Business Recorder",
-   "when": "2026-12-15T07:07Z"
   }
  ],
  "trump": [
   {
-   "title": "Trump's Proposed Oil-for-Fuels Swap With China Could Benefit Both Economies, Analysts Say - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TNWdHOXljTy1DNlh3TV91RUFBYUhTTVJjYmprSS1ackEyUXFSZVdKR2ZXNnNVcnMxUk1FLVk0bmtaQk5McldTX2lZRzgwMjhZMHR1UlVTWER2Vmh1NmZVOXo1RGxBMXUzRk8zQmUya2l1Yy02MHc?oc=5",
+   "title": "Trump says China getting oil ‘from another source’ since U.S. war on Iran - Global News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTW9LWm0zaU1tSUgwdVEzNEdMME1TWnBsTEVyUlFOdEhFVTF1VUNDdFo2QlloZEhLa2xqSE9xZ3hPajhlSVQ0OVlUWU5WbjFKVDdCendrdTJseHVOUHoyMXEzZy1fS0lOWEhxQ1I4cUN6cDF6Z01LUk5fa3pTdU9KQUJEc2Y3OENmWHMzdEsway1OWllWM3BZREVhR0s5dmZKU1JBaHRGVUVEdWd6?oc=5",
    "cat": "Dollar and gold",
-   "source": "BigGo Finance",
-   "when": "2026-12-15T13:25Z"
+   "source": "Global News",
+   "when": "2026-12-15T19:26Z"
   },
   {
-   "title": "Trump And Xi To Meet After G20 Summit As Trade Truce Faces January Deadline - Outlook India",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUF9mYUN2UVFZLXhJRXFJZjdyNXVYUU5vNlNyYjNVV0VUa3haTF80dGtRNDhGdlp1WmFBQ1Y3eHhOTVJfQ3hiYU5lYk5vQXhxSFlzZ1ItaHNBX2xuWWV4Q2Z1WWttb291dEh5NWVjWnhacWFCSEtRbk0tTWpORU84ZdIBjgFBVV95cUxPNGNOczdVY190OWR6bGJMLWNYLWM0X0NwQWd0cHN3b2x3RVdOWVpVV2hhOVB0V1U2alpUZlg2Ylc3R29fVkxDRVNaMllHTHN2M2N6cExWQjVhTENfdFR6SngtVVh2VGsteXM3VUVhOThtSElWV2o3YXhRd3FSUlJEeWFQeW9Yek1hNFVjSDhn?oc=5",
-   "cat": "Tariffs and trade",
-   "source": "Outlook India",
-   "when": "2026-12-15T13:20Z"
+   "title": "U.S. taking ‘millions and millions of barrels oil a week’ from Venezuela, Trump claims - Global News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVRBVVVGQzg4M1FWOVJtOXdxbU53RnlFb2czejlTX2hfVDZZMngzcUNYN3pHWlZvR3E2OEk3RW1iRG5HQ01iOWFfOEN1WERhbTk2bGJJangyWTdnM2M4VC13cHgwZGloUk95SjJ3bTF6MV9FV2YzSl9WM3pRQTFCd1RVdGk2QkVyUTJXOUZZSUJPNHJWaXloYXVtVWxBTnh0NGRiRzNDMWwzVWhvZDdjdjd5a0ItM3BxdktQYg?oc=5",
+   "cat": "Dollar and gold",
+   "source": "Global News",
+   "when": "2026-12-15T19:21Z"
   },
   {
-   "title": "Modi strikes trade deal with Trump, but can it rebuild India-US strategic trust? - Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLTNRbkpPbmJHUDlXUElRTTQwcW9XbGZjOVFFbXZRZFZ0X3F0UHJ2elFMUjlVY3Bsb0piX0h3dWdKdjFjQkhWMVp5elowbkw3ZDRzVW84a1VXM1VZaURuQ3BZNDRrSVVmTVBiRW11ckJaQWN3MUVWS0w0cWg0Tk1sTXNPTGZWc2VLNDJRaGhxODZVZ2RCSFdzLUxqV25US0ZDTXF3a1pXb3d6NUZmaEdqTDZuNmtqM0dCbkRWaUVLV2djX1YzVm1pZw?oc=5",
+   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices - CNN",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp?oc=5",
+   "cat": "Dollar and gold",
+   "source": "CNN",
+   "when": "2026-12-15T19:18Z"
+  },
+  {
+   "title": "Turkey will 'quickly receive' F-35 warplanes, Trump says - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWJxZTFwaF8xZXc4SDc4NF9TRXVxTGIwOVFfZzVieHdWajR4eFZyYlZhb2Z2RzZab05CRGdUV3hFay1LczQyRzFvSno1Z1QyRTNWc3dkR3ZwMnJYYXh5dmRkMkNoVHNwUmVSelhXNlR1bGJRb3UyOGlFOFkteVNzU2RYTVdiRnJQS2ZJNVlQci1xQ0hNbVJoQ1BkUVh4c2tnb0Q3a0E3ZEMwNlhMdmlN?oc=5",
+   "cat": "Dollar and gold",
+   "source": "Middle East Eye",
+   "when": "2026-12-15T19:09Z"
+  },
+  {
+   "title": "Trade peace or fresh tensions? What Trump and Xi will discuss at G20 - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWUzalBrLTRwcWFxaGM1UnMtNnFFZU9VcmdROWluYVV0Q2dNR3hqZW5XQWd2eXo0NG9HRDVQakVpTHUxMXBac1otQkVtWmNEUzUwSHB6Tjd1VUROeGF6TXgwVWlTVGcyWTk0bEh4UDM2UE9VenlvaGZUVWlZeWU2RFo5MV9nVVdkeFpYWVl1b3VtRURRbVZHRGFxTEFZbGs0eEFMVDA3RHZoZGc5b1JmNVFMLWh6dTU3X0HSAb8BQVVfeXFMTXBUQ0hmM2s5N2NfMFNRdEFfYWV5VUxqbGZNcW44Q0g1MGVmbXVsTWc1VW5Cb3YtN3lvTlB4ekRwWmVCMjVjMW1UNHlRVkduQ1lBNFNrdzNHbGlJc0hXUUJCLVBRVVFqTFZJeWh6YkRjTHhZQzdoeWhxbHp3cW9OR2wyQ2JzZzBLamVFWlIwamVVejJDdGlfUTIwcnhsV0hyMTZWT252c0IyOGxoQ21rMlRBdUR5VFNGSzRWdVI1Q0E?oc=5",
    "cat": "Tariffs and trade",
    "source": "Firstpost",
-   "when": "2026-12-15T13:15Z"
+   "when": "2026-12-15T18:49Z"
   },
   {
-   "title": "Trump’s oil-for-fuels swap with China would be a win-win, analysts say - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnh5RGRVY0QwSkFyZExlRDZxYll2YV9BT0tTMWpOV2tWMkt4SjFuY2dUTzRFbjQzaXR4TGVrbjQyQjhyajduN2E5VEpmc0Voc3pOaGg0a1NHczNCVWdrdTNhVlVRTzEwMW5PTlJiRjQ5TF9Vd05BSUlOdTFuaWRaaGUta0lSTnpoN3hDNHlvMHlZMzBUdEk1X2VHeUtKYjExeEtZOU1xZDdaWm9HV0J4NnpkOVQ5RVU?oc=5",
+   "title": "Republicans will try to revive $1.14tn defense bill as Democrats urge Iran war curbs - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWnNHVElMU092ZjBZWkNacERBeWFzU2N5NzRja2E2b2prd2dyeFptVEdfRFI5eXRyVFRYZ2ZEaG9uNnFZemw1cHVpLWFEbDlfc01GanpCZWxoUnRTM0w4QUx1MlkwbUtfYXYxVllIaHZtLXBEQ3dxRWI0dw?oc=5",
    "cat": "Dollar and gold",
-   "source": "South China Morning Post",
-   "when": "2026-12-15T13:00Z"
+   "source": "The Guardian",
+   "when": "2026-12-15T18:35Z"
   },
   {
-   "title": "Iran War Sets Up Trump-Congress Clashes for New Year - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGlNWnlidXlMLU0tTkI3Nm5FUjh4dmtVVWR6QUJaWXVyUHFjU09DWjZBVVhLMkZYTF9yWURjeXlnbmRDd0QzR1AySVdWR1d1QTRKc0pFRDdlVU5vQjB2cldwTUFxdF9BOXVsdlNHeUtSQW13Y1c1MUVHSE9wR2JHOW1rSG03OGJIbDVOc3JfZ0U4aWtEc3dzU3BqMG16Q3lsTS0wYk9kZHJEZw?oc=5",
+   "title": "Trump: I’m ‘proud’ of 1 decision that led to high oil prices - MassLive.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUy0ydWROajk4ajNKbFotbHpkTWx4T21CbG1YS1VEQTAtSGY5VC1PT042SUpUWC1SM1VwSWdfUzhjYlNSQnFDRHhZM0R0VVFRZU1Rb1VYeXppWFUyaHFTcUNiN0RRSlFtQUR1RFgxSW9DNHEwd0N5WklDUmx1V082Tkxtbm0zcGh4T0x5cE9FM2pZQW50bUVWQTFFd1cxLU9GNnJfZ2pn?oc=5",
    "cat": "Dollar and gold",
-   "source": "Bloomberg",
-   "when": "2026-12-15T12:22Z"
+   "source": "MassLive.com",
+   "when": "2026-12-15T18:30Z"
   },
   {
-   "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+   "title": "Live - Trump says Iran is out of oil, Tehran insists sales continue - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qb2NPX3VidElzVlRuRXVqRE9nLTFYLXIwVjExYzZmRDBzdk5uczBBNU41N0xqb1VCckVFREo0U1EzZmIxeXFpYWFDblJuSmxFRVBienhJVTVLak8yY0E?oc=5",
+   "cat": "Dollar and gold",
+   "source": "Iran International",
+   "when": "2026-12-15T18:28Z"
+  },
+  {
+   "title": "Trump says Iran is ‘not the bully anymore’, claims China found better oil deals - CNA",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWi14dU1OcVRMYmI4UWlGd2Z2N25mOFQxdjRGWW5TOEZXc1gwZmNOQTFiSGROVjJPNGZVVGhreExxTEVuQWNGczU1LVRTUDlIRkRGNjh4aVdvQjZxREV6ODFtdzE0QnFudW8tNTNVaGdfcllsMFNsNUREN0dLZ3BWNFlPWGVBdnZRWTNxWkx1RmVKQ3pac3oyRlZiaWdqQmt5aUpoeGl1VC1VWWJUTU5wOHdIR3hEamc?oc=5",
+   "cat": "Dollar and gold",
+   "source": "CNA",
+   "when": "2026-12-15T18:24Z"
+  },
+  {
+   "title": "Fixing U.S.-China Economics After Trump - Democracy Journal",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmFrM0dDU3BTcDNZTFl3YVYxMGlvNGZVaV9LcEFQOVB4QlRmdlZmaVRnRDBIYUE2VVVDbkwzRTFKOEY4VmpnRm9CcC1waWxhU2lHNVZhSVBFbDV1M2FmSC1PdWdIR2R3WEJKbVVHSUJXczdDaUU1a0ozVnNwVDFYMkhmU0hoRjQ?oc=5",
    "cat": "Tariffs and trade",
-   "source": "Investment Week",
-   "when": "2026-12-15T11:50Z"
+   "source": "Democracy Journal",
+   "when": "2026-12-15T18:20Z"
   },
   {
-   "title": "PolitiFact’s readers chose Trump’s Iran war falsehoods as the 2026 Lie of the Year - Poynter",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUFqdmdrRjdkYWc1X1BEaDFCVFMtMHFBQkZEcDhNUUFnV25FTW5yREU0azNKUVp0cjZEQnN3djFTY3l1SlZaRDZlc0x3YXBBbGdGNTdycnkxRHBSQmZUeUJRcXFCT0k4V25rcm5fVHVvY042NlNLeUNvb3E3Tm1yR0tlLV9YWEVsV0JDNE9BdWhORDZqekZMSjExN2JDMHlZU3A5RDhBNl8?oc=5",
+   "title": "Trump Announces U.S.-China Oil Refining Deal, Calls for AI Guardrails, Highlights Fusion and Hydro Energy - Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VT1ljUmY1QXBTMEdISjBLUVV6Q1JrXzhMdWxzWkpzNlFwWkxQbmlTQ1ZwZzVqNVNzZnVWeG83eEpUYXZWczdjQzFpQTRvWXJ0d3cwS29tQVVBVGVlaFVXRkZn?oc=5",
    "cat": "Dollar and gold",
-   "source": "Poynter",
-   "when": "2026-12-15T11:41Z"
+   "source": "Forth.News",
+   "when": "2026-12-15T18:11Z"
   },
   {
-   "title": "The big unknowns in Vietnam’s US trade deal: rates and rules - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUIwRGlDZXRSdGhaTmhvR0tLc2hIRTNvcjQzSWRGUVVRMExSVFJLRTJ5NUp5X0J1N0xTUHBfM3lFdGxZbmtMalJNRXlMUTYybjFoRlNhejh2ZXRFRDBpQU1kUjZzWGMtR2FOa3h2TTFCTzU1eDdUOVV6YlNUb3dUMVNDNGo2Njlpa2NzM21ueE5tMTZiWnhxR0JfZmIxMDRXR0xIUHlwZk9QRlk2RjJqVEpremhhRHRuTzFZS9IBvAFBVV95cUxOaHdRX3dKUTljMkZFMGlQZkJzSW5pRnpSdDR1b3ZsWXlVLUlBWHZtM3VQanNkdjlnNWh4MEs3MENwSGZvTTRIR1VaM2NMU3ZhZjdQSnRYbElWZkNKendSRDFkUFFxZlVnZnNCcW9yYk1rWDBkTXJ0UnRYUmtPQWVkU2VNaWtPaUhlT29EajZTR0RSd0cwYURxbm05ZFROUDB1aHpFTUU0X0tnUzZZdFRrSUVhYUxlUXFSY3R3NQ?oc=5",
-   "cat": "Tariffs and trade",
-   "source": "South China Morning Post",
-   "when": "2026-12-15T11:08Z"
-  },
-  {
-   "title": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-   "cat": "Tariffs and trade",
-   "source": "Reuters",
-   "when": "2026-12-15T10:55Z"
-  },
-  {
-   "title": "Trump Says US, Turkey Reached F-35 Agreement After Erdogan Talks - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93T3NseGZmZnMwV24wQmJ6Q2ltMUpmeWp1SXRZUHd0TFIzZlV5MVlDeEFBaVpzMlIydm9xY2xSU1VrekpwSTRhSXhxUm1pZnRRSTZOQjZ4WHR2NE12OXlxTmhIaVpoSUpXbmY3MlV0N0FfQ3dx?oc=5",
+   "title": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMklKTjZGSzBwTGlDMjhDcmVXMjNiNnZEU2kyaDBBQ2lGdS1QaHJHd3I1ZHhybWNuZFFkUGY2MVhDcFRqZ1JRREhfazdubmhlR1UxZnV6QVBMaUJYTWFsMWxHTXh6X2Z5LWl3YzdSeHFIdWhmUzJVTHI0ZVZrUk8xVVRMNTdQVU83ODQxVTZ1SQ?oc=5",
    "cat": "Dollar and gold",
-   "source": "The Defense Post",
-   "when": "2026-12-15T10:32Z"
-  },
-  {
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "cat": "Tariffs and trade",
-   "source": "Time Magazine",
-   "when": "2026-12-15T10:30Z"
-  },
-  {
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-   "cat": "Dollar and gold",
-   "source": "BBC",
-   "when": "2026-12-15T10:24Z"
+   "source": "The Guardian",
+   "when": "2026-12-15T18:11Z"
   }
  ],
  "cot": {
@@ -1136,7 +1136,7 @@
    3682.91,
    3730.96,
    3664.63,
-   3709.56
+   3686.83
   ],
   "real_yield": [
    2.68,
