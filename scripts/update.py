@@ -170,6 +170,63 @@ def trump_news():
     return news(max_items=12, queries=TRUMP_QUERIES)
 
 
+# Hedge-fund ("managed money") positioning in COMEX gold futures, from the CFTC's weekly Commitments of
+# Traders report (published Fridays, for the Tuesday before). 088691 is the COMEX gold contract.
+COT_URL = "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?" + urllib.parse.urlencode({
+    "cftc_contract_market_code": "088691", "$order": "report_date_as_yyyy_mm_dd DESC", "$limit": "160"})
+COT_CROWDED, COT_FLUSHED = 85, 15  # percentile of the 3-year range of net positions
+
+
+def cot_pick(row, names):
+    for n in names:
+        try:
+            return float(row[n])
+        except (KeyError, TypeError, ValueError):
+            continue
+    return None
+
+
+def judge_cot(rows):
+    """rows: newest first, each with date, long, short, oi. Returns None if there is too little history."""
+    rows = [r for r in rows if r["long"] is not None and r["short"] is not None]
+    if len(rows) < 12:
+        return None
+    nets = [r["long"] - r["short"] for r in rows]
+    latest = nets[0]
+    window = nets[:156]
+    below = sum(1 for n in window if n < latest)
+    equal = sum(1 for n in window if n == latest)
+    pctile = round((below + equal / 2) / len(window) * 100)
+    oi = rows[0].get("oi")
+    if pctile >= COT_CROWDED:
+        status, label = "crowded", "Crowded long"
+        reading = "Hedge funds hold more gold than in most of the last three years. When everyone is already in, a bad surprise can trigger heavy selling."
+    elif pctile <= COT_FLUSHED:
+        status, label = "flushed", "Flushed out"
+        reading = "Hedge funds hold less gold than in most of the last three years. Forced selling is mostly done, so good news can lift the price more easily."
+    else:
+        status, label = "middle", "Middle of the range"
+        reading = "Hedge fund positions are neither crowded nor washed out. Positioning is not giving a strong signal."
+    return {"date": rows[0]["date"], "long": int(rows[0]["long"]), "short": int(rows[0]["short"]), "net": int(latest),
+            "weekChange": int(latest - nets[1]), "fourWeekChange": int(latest - nets[4]) if len(nets) > 4 else None,
+            "netPctOi": round(latest / oi * 100, 1) if oi else None, "percentile": pctile, "weeks": len(window),
+            "history": [int(n) for n in reversed(nets[:26])], "status": status, "label": label, "reading": reading}
+
+
+def cot_positioning():
+    data = json.loads(fetch_text(COT_URL))
+    if not isinstance(data, list) or not data:
+        raise ValueError("CFTC returned no rows")
+    rows = [{"date": str(r.get("report_date_as_yyyy_mm_dd", ""))[:10],
+             "long": cot_pick(r, ["m_money_positions_long_all", "m_money_positions_long"]),
+             "short": cot_pick(r, ["m_money_positions_short_all", "m_money_positions_short"]),
+             "oi": cot_pick(r, ["open_interest_all", "open_interest"])} for r in data]
+    result = judge_cot(rows)
+    if result is None:
+        raise ValueError("not enough weeks of positioning data (or field names changed)")
+    return result
+
+
 def fed_releases(max_items=5):
     items = parse_rss(fetch_text(FED_FEED))
     if not items:
@@ -509,6 +566,7 @@ def main():
     gold, gold_source = gold_result if gold_result else (None, "")
     headlines = attempt("News headlines (Google News)", news)
     trump = attempt("Trump headlines (Google News)", trump_news)
+    cot = attempt("Hedge fund positioning (CFTC)", cot_positioning)
     fed_news = attempt("Fed releases (federalreserve.gov)", fed_releases)
 
     info = dict(manual.get("info", {}))
@@ -595,6 +653,7 @@ def main():
         "events": manual.get("events", []),
         "headlines": all_headlines[:30],
         "trump": trump or [],
+        "cot": cot,
         "series": series,
     }
     with open(OUT, "w", encoding="utf-8") as fh:
