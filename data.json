@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T23:36Z",
- "refreshed": "2026-12-30T23:36Z",
- "today": "2026-12-30",
+ "generated": "2026-12-31T06:13Z",
+ "refreshed": "2026-12-31T06:13Z",
+ "today": "2026-12-31",
  "health": [
   {
    "source": "Real yield (FRED DFII10)",
@@ -49,7 +49,7 @@
   "recordDate": "Jan 29, 2026",
   "low": 3469.3,
   "lowDate": "Nov 25, 2026",
-  "price": 3526.56,
+  "price": 3567.91,
   "priceDate": "2026-12-31",
   "priceSource": "xaus.com spot gold"
  },
@@ -138,7 +138,7 @@
    "watch": "A move back above the broken $4,000 area would be the first sign the downtrend is ending.",
    "series": "gold",
    "status": "bearish",
-   "reading": "Gold last closed at $3,527 on 2026-12-31. The 20-day average is $3,668 and the 50-day average is $3,784. That is 37% below the record near $5,600. Source: xaus.com spot gold.",
+   "reading": "Gold last closed at $3,568 on 2026-12-31. The 20-day average is $3,670 and the 50-day average is $3,785. That is 36% below the record near $5,600. Source: xaus.com spot gold.",
    "updated": "2026-12-31",
    "source": "auto"
   }
@@ -176,13 +176,13 @@
  "blowoff": {
   "status": "none",
   "label": "Not present",
-  "reading": "Gold closed at $3,527 on 2026-12-31, 16.9% below its 200-day average of $4,243. 0 of 3 blow-off conditions are met.",
+  "reading": "Gold closed at $3,568 on 2026-12-31, 15.9% below its 200-day average of $4,243. 0 of 3 blow-off conditions are met.",
   "count": 0,
   "checks": [
    {
     "id": "stretch",
     "label": "Distance above the 200-day average",
-    "value": -16.9,
+    "value": -15.9,
     "limit": 25.0,
     "unit": "%",
     "hit": false,
@@ -191,7 +191,7 @@
    {
     "id": "speed",
     "label": "Gain over the last 20 trading days",
-    "value": -3.7,
+    "value": -2.6,
     "limit": 15.0,
     "unit": "%",
     "hit": false,
@@ -209,10 +209,10 @@
    {
     "id": "reversal",
     "label": "Drop from the 20-day high",
-    "value": 8.1,
+    "value": 7.0,
     "limit": 8.0,
     "unit": "%",
-    "hit": true,
+    "hit": false,
     "counts": false
    }
   ],
@@ -737,11 +737,186 @@
  ],
  "headlines": [
   {
+   "title": "Gold Slips As Strong Dollar And Fed Rate Hike Bets Weigh On Bullion Prices By Kedia Advisory - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOFZYZGFBbGoyT3JZZks4Yk5iMUFxa3Y5UW9TZ0lEUG1BaFhqVFdqSEJpbS1hRXpOd3NIVnJtUzRnaDBKNTNYNXN6NUtTNXVDTEpMbUZGVDNKOEluWVhMYzBydFFONlZ0NXBLZ1NYSkk0TTNjbUo3dU1FbHJuTGtYRXRpeTVVYUU2SUdRRUZENVBjdTViYWFlN3JwbDBId19TNTJCU3V5ZGpOYmhiUzBLdUkwU3pnTTIzYXZRNUVnLW9XQVVqd1hkeA?oc=5",
+   "cat": "Fed",
+   "source": "Investing.com India",
+   "when": "2026-12-31T05:40Z"
+  },
+  {
+   "title": "US Spot Bitcoin ETFs Draw $53.2 Million in Net Inflows - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RQk9OV3VRWEtjel9ZWkQ0djhjR2N4X1pFYUs1OG0zcFFNWDZ4UkZFNEdGRXNwUFN0OEQ3ak4xVU8wdHliNXlDT2d5ZGtpWjhFcGgxX3lqNHVoQQ?oc=5",
+   "cat": "ETF flows",
+   "source": "TOKENPOST",
+   "when": "2026-12-31T05:11Z"
+  },
+  {
+   "title": "Gold Rate Today (December 31, 2026): Gold Prices Jump Over 1%; Check 24K, 22K And 18K Rates In Delhi, Mumbai, - Times Now",
+   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQTDVKeFZtbWIxaE1EVHBfMzl3SUJZTVN1aWFFU21qaUVKQjBQeW5IMml0QUVpdm55WnlkTUhCSWdtZkdnVFRRZVNGREd1eEQxTjg3WjRmNzhieXF5Y0gySDkxQmlzendlRGd6TkJ2REE1LUdQTjRYUUx5R3ZzSkFVVHl5b3BCN2czN29wemxqbWtubHp6UHpyc0hwYm9XOXk3T3RrQmNkUEVmNkY2M3JxSDFJc253cnhVcHpfOW16V2VESGRKcThjaHlKYS1DSk5DWk00LW01MmMxVlR4SkpYVzF4bmlYS1g1a1pCdnFxdWVNUnNsR1FSZGkwSUxfdEJLVnpTSTRpRGFUa0k1R3pSSm5FZUhVX3lTT2N5N0FhWFR6bEFTVFNWb3hxRzlYb1VpcUNreFdXTTdPd9IBvwJBVV95cUxNTFVkb21NakZ1Y1JYZ2hCb0VobFVrRTRVOWZBWGUyOHpqczhIdnZFaTNLV3RGSFZyRFNjcFlKb2FKZy1lV3YwZ2JJZVBqbjQzVldoUjNCOS0xd0lNVHBnM3MtV2wyV2x6S2ktWllFelZtRWpjY0llREhDNG94NTQtUlROMU83NklpSk5jS0ZFd0FHWmt6Nm5ZSC1uRGc5aWRZeWM3bGNHUDRGMnFmY0xuRC1MaVR1NlVyR3pLRjF3NmRDS0dmdkoxZ284N0hkOHotZHA5cHNjaElhME1UcGRTVTAycDBiWUF0aHR2aUJEMXk1ZTdtRHVrME5tQWJmZjN2WFlsTVNoVGFtdWgwYkQ3MklnVDl4aVJwM29lMkk0eTZIdVRXaEY2OU1hbzVpQ3I1WE54clgtbmpOMmFYa0V3?oc=5",
+   "cat": "Geopolitics",
+   "source": "Times Now",
+   "when": "2026-12-31T04:53Z"
+  },
+  {
+   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
+   "cat": "Fed",
+   "source": "Bloomberg.com",
+   "when": "2026-12-31T04:31Z"
+  },
+  {
+   "title": "MCX gold prices rise Rs 1,600/10g; silver soars Rs 4,500/kg in last session of 2026. What’s behind this? - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMTZwU05JaHFLZGtGM1dFX2xWSFpaSzkxV19ORWsyTXhNUk5BeG5qMDdyUExtWm82ZXhCOE9NZWVHWjBRUUVCYV9HRldsNzc1SEp6Vy1aRGVITXBtbjhqZzdPdkJHeGRpaE51WUpMWk1TWG9qMEJQaWFPS1hCVzJ1M0ZScUhSS2t4S0pHYS02cVJJSjNhT0t0dFVwRUpiWVJRUThIekJlenJ1UU9ERFg3dlhYVFZZWGRNdHZCZkMtaDlQYU0ybC1wZ1FwTExCb3dLcEo5RDBkOXR6V2ZCRTlSRDE2cy1XU05uZGFtWkozdzdDZmNNQ1dBMlBlYS1rdmtZdUtCeHdZRUHSAY4CQVVfeXFMT2tMcDBJNUVya3Ytd2VHd2tsUnRpQmUtMnVsVmZLc3YtVUtpdWJmNHlRYVI1VkpfU0kyWkxLbFE5TVBLMGxtUXZCa2FySS1ReVEwX0pqd3ZCblNuTWJpNzVPUzdBUUpqOVJoSWE1VGdIcFZLUGMzZ3Z4OUJzdkc1c1AtRkdQTkc0NUFWM2x4MWI3RE9rZE5JLXByQ2VCMjl5aU9ZMTVIdmxydlBwQVNmcnJUMnFUQ2oxMHNtTHhsYmVnMzlIczFXblhMZkNOeEJ3aFBoZ0c3SDdRdTJBTVItdnBkZVRqWE5qN0ltZTlXOGVsZGJSR0tXT0x6anI0b0I5SVVrQmNlQTlSUWJhQVRR?oc=5",
+   "cat": "Fed",
+   "source": "The Economic Times",
+   "when": "2026-12-31T04:25Z"
+  },
+  {
+   "title": "From Iran war to AI uncertainty: Five forces that shaped global markets in 2026 - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSVdhNzRCME9NaGZpZ3Nza2JvWnJodzgtSE40amlkMzRNeG03V0VRZzh2TTJKb3VzQzA1dEE1R1lMRnJwVjlweFM2VlgyM18xRzVuM18wZjZFaTRxb3VNamM2NzVGME5CbUxwd2hUblhhenNiQXM5b0ZmX0hQWThuZUJnOGdGTFFvU0FEMmVYVjNDeVEwR3UxUlJaU0ZhbEpfTEZIamJOSDNQWTNfR1ktVnU2SDJENDVJRWhDdkYwWFhYb2pvM3YzX3BUZzhTSkJ1SElTdEY0LVVlcWpNc1pLUnk4QU5LRk9JMmozUE4tRjd2QkoyV3hmeEhWSE_SAYICQVVfeXFMUGl4dlljcjR0OFZwaHBsbWowa3EtNUVBOUNYMkVTSjVJTVRiNHFhZk5JS1pZR0pFSnNNdW1KVGE3UnZBbEVjcXBxQ1YxNGk3Q3loMHJxYmN5bHZMQVBMZUEteUVsc3BsZHkwRHZXUjN1RU1kcU1VbkZsWUpGUHVVbk9EZXAyS09uWVZ3amlpc0tDbUZ1ckJFWjY2VG9kUTdDZG9ZaENCY1hXV0dmUzNzTTB2UXRUSXdXZ0xlNUExZFdXUjB2ZUp5b1FfNlA5NVpPTzBkYjloM2VUU2xUZWlZWkdfbXJzRjg2N181ckZhcU9pb2lOM3EtU0dkdzBnRmdVcDlR?oc=5",
+   "cat": "Geopolitics",
+   "source": "The Economic Times",
+   "when": "2026-12-31T04:01Z"
+  },
+  {
+   "title": "Bitcoin ETF Flows Reverse After $449M Inflows: Why BTC Still Faces $51K Resistance - MEXC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSzJ6djlqcWZ3Y0diOVR4c1pES2kyOEc1T0lnUzZpUTRzZFExMXVwMEJ5U2J3bkFFa1lmbzZsZlhpYXFLU3ZrSTExZmQ3U2k3Y0hXUG9QaVBRWmpseFBmQ29XNkRWR1ExMXJhZjA0LTg3d21sTDJ1UVN6dzRHVElrX0owSE1UQjgxc1FOM3k1RmladFFBazhIUg?oc=5",
+   "cat": "ETF flows",
+   "source": "MEXC",
+   "when": "2026-12-31T03:57Z"
+  },
+  {
+   "title": "Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "cat": "Fed",
+   "source": "Reuters",
+   "when": "2026-12-31T03:43Z"
+  },
+  {
+   "title": "Gold, silver prices on December 31: Yellow metal edges lower, silver hits ₹1.45 lakh on New Year's Eve; check latest rates here - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVWRoTS1tZDFyWDBNOFdCUldwNmpXTDlDVHdCb1BGdG5jRWZWN2ZRbmRvclRnU29iSTRuYTdZb1U4Tl9Pb2h0Xzg1eEJjNU9iX3J3RlgxQ2d3LTlKQVh3aXdJXzdSNjh0LW1ScU9naUcwZS1FRGVDSVJnQ0NsdmtpY3BRVGxJa0FqRDhUaXNMWnhMMUd1R3FFZWhjWnJUWHNCUE1zdzBKb2Vna0ZmZmd2OE5GOURHeUhabjJHd3dqQ1k4c2IxaEpicjg5RGd6QjAtbnMxeURHcUJmbGZ5SVBHaFBKQ01PVFVlRTNUQmhieXVFcUwwRUNkN3llOXlZeTVfdDg4LURFMVBheU1aalVOblNOS3RSckJFaVZDbWxR0gGjAkFVX3lxTE4tblptdk5oV1ctajlFeVJ0NWdKT3ozQnd5bkNyamwtOXpXcWx6NnJMZmtnLUpqdi16T1V1VmlaNGw1R3YtY2kzT2h1dDdhbjJtcTZQQVd6YjdWenpfQmtzLTdYSjZOaVIxeHpsa0dGU0lhT2gwU1hPSzdwWjk0NExSYVRNZUtDUjItSFIzQndMSmVLMVFWTVRBU3E5XzkySGpEYWhuSWMtVmV2WWNuSk1uWTdxZWxtZ1F5dGxRUnlMODB4RHlSUlpyV3lwNHRoaWtPeWN4a21WLWczbnFtSU1uV2JaZGVfUWIzcnFVU2NDVUdKMWdrM0V3aDNTcEtfeFl5cHc2bEp0QjlQVWJKRmU5Z2NhT3Z0R1RpdFF2b24wM3FoRQ?oc=5",
+   "cat": "Macro",
+   "source": "Business Today",
+   "when": "2026-12-31T03:35Z"
+  },
+  {
+   "title": "When safe havens sink: Lessons from gold and silver's wild year - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmJUaVpUbFIwcEUzLVA1WU1QV3Q3aEhXTEptU2JjWHVMZjQ0NnNHc3BEOFJMVzItS0pUWVhxRHZWcl9fOVNMdXNTSl9KYmlFdXlyTU5vS240MnFzaU84Z3Nxem5JZmkteG1ILU1PaEFMX05PeTI1cEVIc2MyaHdST2xWaHJ1V0N2ZU9hNUZHOVBxVnVubjFpV3VRS3Z2VFBGTW9ULTJUUkNNckpySHJpazF3VlZCT0NRMFHSAb8BQVVfeXFMT1Z4Q2Vmek90NkRCWkM0emhhdnByeTVoWUtlOHJrb2VyMjM4ekVjRC0xcGo1Nng1VC04OUt4WjIyb2R1N1FKeHFiM1JQMHR5cW5VYmxqT1hBbjBSa3REOHYwRUZpX0FjbXpKYXZLOVdvNmNzcGliTjdqNW52VUZoU2xKS1JmWmY4VkVzSVdDbXhJTEpVT2dPMHUyUDR0bDZDelJFZ01MaHpib1JCY3FFeHlkRDNJMFZHV3BPOGNtVTg?oc=5",
+   "cat": "Geopolitics",
+   "source": "Moneycontrol.com",
+   "when": "2026-12-31T03:19Z"
+  },
+  {
+   "title": "BMI Sees Gold Averaging $4,200 in 2027 as Geopolitical Risk and Rate Hikes Dominate the Outlook - NAI500",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNEpPbmdybGtpT294R3VxbjFRQVF3ZFVxVS1jZjNEQ1RMYUFKRUVKS2ItSm1xb1FLZlJycC14RlVJUEpZTjU0aGtQM2xkaUdfcnlJY2lHS29RU0JfZWdSU3o1c3dSQkhzWkpabmFPMlN4bUdtUkEwbEdtUFI1dGlrUUdHYkhJQ3haem9xSUphSjdKMTlpRno4bHVjeG1DdDUwd0N5UUtNLWM5N2lyTGlzR0Y3cFhQN2RjaFltb01qZ3RSc1lH?oc=5",
+   "cat": "Fed",
+   "source": "NAI500",
+   "when": "2026-12-31T03:00Z"
+  },
+  {
+   "title": "Fed Minutes Signal Further Rate Hikes in 2027; Hong Kong Gold Stocks Under Pressure in Early Trading, Tongguan Gold Falls More Than 3% at One Point - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZEVvSjZXeXhfYklaWWlqN0plVGtuVXRhOFI5cUxZNlNmUzl1TnBteTkwMExvSG4yWG1lVGk4ejFaOTUxUGZnOWM2QVNOM0hSdzJNTzJTeVk4aGYwNkx1WE1QRllKbDdETWZzVFczaFlkQmtQM3c?oc=5",
+   "cat": "Fed",
+   "source": "BigGo Finance",
+   "when": "2026-12-31T02:56Z"
+  },
+  {
+   "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFBxN0p1WFNybWxNSUhlYjlvTzBtRTdWNGNueTZ0ay1fc183M2EtYkRTYjUyYzBKZW1oWkNpeFdfU0V1MTR0TFlBWTZhX3BCaEdCUFhYZURVcjM1MDJsUG1WQm1HRjVLSE1LOVpTQnIzOVY0S3FCbWtuTFNNYzdHRXFKTlhqdEUtc2V1WmJ6Q3hXOFZqT3R2YUhQWGpLVjFyaHdOc3gwTTJ1NUR20gFWQVVfeXFMUFRLN0dwOUFWVEg0Ymh1Yks2RjJoSURxT2ZhNjVnS0o1WTdzUDBBRms2Qi1OXzgweFlIamEzNHlaYmcyQUE0VUtsUXZVc3RCYkIxNmZrT1E?oc=5",
+   "cat": "Fed",
+   "source": "Business Recorder",
+   "when": "2026-12-31T02:54Z"
+  },
+  {
+   "title": "Gold price falls again as the Fed signals more rate hikes - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
+   "cat": "Fed",
+   "source": "Kitco",
+   "when": "2026-12-31T02:16Z"
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:fb78cbf17094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KYjNUTFl6cTVzWVRWcGFTU2ZlalU2cnc2M1A0Qjc3TS1YVGVxQlpEZWYxQlh6angzRTZMZ2FfbWhaMDNQVWwwTnNHbm02MHlPQzJCaTJKRFA0ZGdqNDVTOHRYZ3hEcjg?oc=5",
+   "cat": "Fed",
+   "source": "TradingView",
+   "when": "2026-12-31T01:47Z"
+  },
+  {
+   "title": "The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVU5lX1JwTVNYc05zdTUyd0haWmtWZ3FaVWlOZXFfXy1VZFNpUmd4dXBERHRPWHVrZ1dSVDgxa0dndnUyLU9CZ1BwcE84UHgxNEdzMFNVa284ekJrUHFONzN0dWFJamtIcm1WTzJpbVdobHU2SHc5RDRSaXFwblNJaE9KOFVUUGx1OUtrSl95eWN3d2xER3phWlE0Yw?oc=5",
+   "cat": "Fed",
+   "source": "Moomoo",
+   "when": "2026-12-31T01:38Z"
+  },
+  {
+   "title": "Bitcoin Regains 48000 Dollars as ETF Inflows Return on December 31 - bsinews.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wVktMSWphY3NWY1dHaXpkbW5Pa3RpZ2RjVjZ6R3dFbVYxRG9rYVBCcTFzYzN0VUlxR3FSWi0xdzlKQWk1MUZsMVpqdGxsRDZoMzFGN3dvbEhGUk9HeTdqbHZfczNfX3ZQdnc?oc=5",
+   "cat": "ETF flows",
+   "source": "bsinews.id",
+   "when": "2026-12-31T01:33Z"
+  },
+  {
+   "title": "US Spot Zcash ETFs Draw $27.7 Million in Daily Net Inflows - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWSFExUTdlNFRDM2NSbjFGSE96TnJISEpEaEdwQnJaaUhzOHpKWkU1eVBBeGtsYXpTelRKQ0NjZkh2RmwyallyQi1sY3l3R0o0enJkRGctTGVNUQ?oc=5",
+   "cat": "ETF flows",
+   "source": "TOKENPOST",
+   "when": "2026-12-31T01:21Z"
+  },
+  {
+   "title": "Fed Minutes Signal Strong Rate Hikes as Gold Falls for Fourth Day to Test $3,500 Level - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFVldm9zeDhEOERpVGl1R05Ddi1NMWVrenhQck9ESVM5TjFnNWlPQ2tzcHFRUHRsMEF3c204UEtLdUxOXzY1czZqbUpHMUxPNFZtbDIwa1p4U1dyQzFha0EtbFFReEZkTG1VUmxtWVRyamFkQ1k4YnA3cE1uaEo2ZGk5Q2RwRTlXSWE4cmV5dTF3eVBJcGZsNjNhWWJRZFNBOGExamNYWQ?oc=5",
+   "cat": "Fed",
+   "source": "TradingKey",
+   "when": "2026-12-31T01:11Z"
+  },
+  {
+   "title": "Gold Falls To More Than One-Month Low Below $3,550 On Hawkish Fed Minutes - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fNFl5NkI0VlFwMGVLZmttNllKYVRpdkRhSi1DT1FXZzBiYWZTeE9oUlEzYThJTFBQMFRF?oc=5",
+   "cat": "Fed",
+   "source": "Howl.Link",
+   "when": "2026-12-31T00:50Z"
+  },
+  {
    "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
    "cat": "Fed",
    "source": "FXEmpire",
-   "when": "2026-12-30T23:19Z"
+   "when": "2026-12-31T00:44Z"
+  },
+  {
+   "title": "Gold set for worst year since 2013 amid war, rate hikes - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU2VEZVNqU1NXTXVTcUh0bVowRlVmM0FxbTVFVDhMdmhaeVNDdDlzTGRoQjhXS25vdWh5MmtMWFVzYjl1TGl2bHhuaTQyVnJTNEtUSzZHUm5xbHpJNUhseXlQcFRNM25pQVJpd3B2OWFLdlZKN1VteFE1Uy16eGQ5b2RJeHBWVjg4MFE?oc=5",
+   "cat": "Fed",
+   "source": "Crypto Briefing",
+   "when": "2026-12-31T00:34Z"
+  },
+  {
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6659 – Reuters estimate - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWUxCQmRUTmtLdjhvak12a2gzbmdMQWY4MWc0WGh0azlBbXVSQ0tDQnJuN09uUUFDNmgwRERZM0xfckZRNEcxTGxkWUlKV1FsLUtRamRSbVU5TnExTmtLd2h3bzBQRExXcTJmZzdzdTRWMzcwRHFENy0yYk90RF9sNnY4WUVXTUZQUndDTWQyNGg2eVA4YlhwcHJDVS1BTUxNQjNLMFowYUtOWGU1c01FampDbDJxUXRZclE?oc=5",
+   "cat": "Central banks",
+   "source": "investingLive",
+   "when": "2026-12-31T00:10Z"
+  },
+  {
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+   "cat": "Fed",
+   "source": "WSJ",
+   "when": "2026-12-31T00:05Z"
+  },
+  {
+   "title": "Gold price steadies near $3,790 as traders await Fed rate decision - Industry Odisha",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVQ0SkJkN2VDMm1va0k4ZnpGUXNqU3ltRG5SRzJVenpXdlRhV1JHZzVNalZLUm9YVXJnX1dBTHBUYVZyZnIzTFZMWENIT1p3aGh4MUozeUpOcGxxVWVVTlNPVzN0MzR4ZjFrYXZxbWdYS3Raa0doQ2d0MFFUOWNmOXg5WDVpdEVMRlgtSms3eDZoNlVBU2d1c2JXUWdXR2N2VmxnUU41dGM?oc=5",
+   "cat": "Fed",
+   "source": "Industry Odisha",
+   "when": "2026-12-31T00:00Z"
+  },
+  {
+   "title": "Fed Minutes Lean Hawkish, Dollar Stays Elevated; Gold Down More Than 18%, On Pace for Worst Year Since 2013 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yYm1tMWZCcHFaS3k3c3o4V1lSZ3FHbnN0MkNIa2xpTEhEeDVwM3FOTGdqOU5IV0MyQTRQdkxfRHZBRzgzOTlxVkkyU3Q5cGVoeS1fVWRvQ0xENG5INHRZdTE3aFVMcHc0cVJWMUM0R3BydnY4VVE?oc=5",
+   "cat": "Fed",
+   "source": "BigGo Finance",
+   "when": "2026-12-30T23:25Z"
   },
   {
    "title": "Gold falls to more than one-month low below $3,550 on hawkish Fed Minutes - FXStreet",
@@ -751,11 +926,18 @@
    "when": "2026-12-30T23:15Z"
   },
   {
-   "title": "US Bonds down: 10-year Treasury note, 2-year yield fall, 30-year rises after Fed minutes - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ckJsM3FpNEhoUmp2STVsU0pvMlc1SnhQSnJKUlBlWUJaVjduVlZTaGdfQ1BYZ18zY2c?oc=5",
+   "title": "Gold lower as firm dollar limits upside - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrT01MejlNdUpfcm82cmg2MlhvUXpiT1JZcUxSRWkxbjFfQy1JZ000Ml94Uk1NT2tndHFicDdDTUtGSzF5SDY2ZVJDaFE5Q3JSQXBuM0J30gFWQVVfeXFMUGtPTUx6OU11Sl9ybzZyaDYyWG9RemJPUllxTFJFaTFuMV9DLUlnTTQyX3hSTU1Pa2d0cWJwN0NNS0ZLMXlINjZlUkNoUTlDclJBcG4zQnc?oc=5",
    "cat": "Fed",
-   "source": "The Economic Times",
-   "when": "2026-12-30T21:48Z"
+   "source": "Business Recorder",
+   "when": "2026-12-30T23:10Z"
+  },
+  {
+   "title": "Gold heads for worst year in more than a decade as rate hike fears mount - Proactive Investors Australia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGRlalhnVVFPWGQ5STBwMlBvclB5VnM3OEhrT280QkpzWkE3SGpBbkZQQmgxZk14SmNCaUxWZ0NaSjIwZjI5WlByTy0yclVZalAwNGJ1UnFnRjhpRVFvQWNfa09Nd1A4UVlrajlaZ3poSE84ZmlWQXRTSThXV3pmY2xoaDNKVklsaGJ1c3JlZEZWVWZiZktuZ3BVMEprODVYaWNucXNYSEFfQTJ0NzI5aThTUEtlUmZyNWtnOWp3?oc=5",
+   "cat": "Fed",
+   "source": "Proactive Investors Australia",
+   "when": "2026-12-30T22:11Z"
   },
   {
    "title": "Global markets fall as hawkish Fed minutes raise rate-hike concerns - Crypto Briefing",
@@ -763,274 +945,92 @@
    "cat": "Fed",
    "source": "Crypto Briefing",
    "when": "2026-12-30T21:43Z"
-  },
-  {
-   "title": "The world’s central banks are buying Gold. Shouldn’t americans? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTFHRmkzZUhPZmw3YTMwY3Y0MFE1dl9seDFKZ1hOZ0JuVE94WGoyVG5maE52ck9hNzM5VEFyaXZZdDBPam9fbkMwNkExQUpHWUZxSDM0MGhWdEdHQzdaQlk3UUVOdXQ4T0Zhd1VPbzR5UWtQUDF1dXU5OS1sQzg5Q2E5cGx5eFpvTEpJUENCX191Y1pJUU9HUVZSTUFLd3NHRDh4OU5QamZlUQ?oc=5",
-   "cat": "Central banks",
-   "source": "FXStreet",
-   "when": "2026-12-30T21:40Z"
-  },
-  {
-   "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWTltUW9hc3I5WXNXT3M2SEdVRlhOSmJWR2pWd2hJNkJoc3VkWTluU2JWcEs5Y1hYOF94VXBaUHFwb2tpSUl4T2Qxb1ZEZHg2QklRbi1hTnpnTXN6ZHB0bWxmLXJIRTE4XzJ3WnR3WnN0NzFiYWd3NE40RHE5RkN4ZUtLZlkzcDdBaGlvcUZxdTlfbmFKZDZkTXY3TTRRaUlTUzQweDV2MFh5VHdUakhLNkZmOTk5ak1aV2h6eTNTLUZ1bU56YzlvOUp0UDJuV3lBN21fWlFJZFY1QjZ6RkRDdk9ZNnhpMzJhbXBveHFhTGZkZUl0Yy1hVUQ5eThZRjNfM3hpVmMyMEdlWU91U3llRGpiZktFdGPSAZwCQVVfeXFMTlhyRXFLUk80UXhCUkwzUklPdk5DbEF3QkZQenB3aWI2akdhLXlZXzFDZTB0cnlOLXNWN1BEVHl4Sm5XZzI3UWVNa1cxSFpTSHd0SDl6NWZkVHVzX2ZLbGlPV3NrdmdSSlJuS2xENlJvZE95RkpDck8wRXJwSWZTTmIyV3ZITUZ4anFkcEZETVJwbWZLZEh3RUN0MUlndnhkWVQtVUp5cHcwbWZrZFE1LTI3bnBHWUUtRWRoeU8wa1hnSk9TYjlVbktFeWFMLTZUQ0VpdFFMcGJJRnpFR2dpZWNham1xelNLcXR3VlJWbVdSQ2l1NDJCWlRrdjQ2bUQzSHY1WEVGLWRGRzlsUXUwclYxUjJSYjhnZU5NWDk?oc=5",
-   "cat": "Fed",
-   "source": "The Economic Times",
-   "when": "2026-12-30T20:58Z"
-  },
-  {
-   "title": "Fed Minutes Reveal a Bigger-Hike Risk for Gold and Silver - GoldSilver",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHlFVV83ZVB4bWJLMmROQUwyazVXYXJlNEVmNG9TNTllUm5TVjZ3cm5kTTl6d0hfX29CR3VJZXJIaXNxYW8wcGlKUFhVN29VMG5aN2o4QkVTcU9YVXh3UEFrQ2hZN0dvN2Y1RTRmU09NTlo2czNPUmd6TnNZNnZ2SFREdlhYdFBHakhWUktEaTZwZFU?oc=5",
-   "cat": "Fed",
-   "source": "GoldSilver",
-   "when": "2026-12-30T20:56Z"
-  },
-  {
-   "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-30T20:28Z"
-  },
-  {
-   "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5",
-   "cat": "Fed",
-   "source": "Seeking Alpha",
-   "when": "2026-12-30T20:19Z"
-  },
-  {
-   "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5",
-   "cat": "Fed",
-   "source": "Fortune",
-   "when": "2026-12-30T20:15Z"
-  },
-  {
-   "title": "Gold Slips As Rate Hike Expectations Grow - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PX0hSRTBaQ2VxMFlJbkk4MkZBeEZ5MkZKRzl1ZVk2NmNRRmhGd3ZBbGRKSnRLbkZVOFh2dlhHZFRUblRxUTR6dWcyaUlxQWpCYzA2Z1Y4UHlOZnhub1hCemFMRWdiNHF6ZnExWDg1NnNkbk5kdUhVNUtR?oc=5",
-   "cat": "Fed",
-   "source": "Finimize",
-   "when": "2026-12-30T20:07Z"
-  },
-  {
-   "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "cat": "Fed",
-   "source": "Reuters",
-   "when": "2026-12-30T20:03Z"
-  },
-  {
-   "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHNWSjVKOFRmVDB4UWdicTZwUmI0TFVxUXJTeFhncWpUbjFpZkliSXFNd0dwRmdMY1d3b0FnUVJWSVpsR3dWTl9rQ1ZmMVE3cWdHS2x0VnlyU08zbzV6a1dTVVVRa3oxZndPR2NkN09VaGE0TUEweDVuVTg0NE9SNWprdE5sMk5oSkwwVDlaWDVKMnUzcHlhdGZRMWlMbngwRWdxLTlna0dlaEpGWEZuRlluY9IBuAFBVV95cUxQcVRaazVVVXg0Rkt2Z0tkMWJvR0J1aTUySHprR01ibHVQWkdLc21pcUdIWkN3bnFadjZQenlMcTM4Ny1KaWJ6ajdyTFRYeUFIVGpxM195VDhkbkdaSHc5MTNpZ1Vwb0lXVXFlZGF0S3V0UVJhdXZHa3FmTzdYdm0wbV90XzZQWlRlV1k4a2xTV21YNHF4RU9mVHAyTVp1ajdZSnBBRXRISmw3TmVFd09pYlhrNUF4a2t5?oc=5",
-   "cat": "Fed",
-   "source": "Livemint",
-   "when": "2026-12-30T19:58Z"
-  },
-  {
-   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "cat": "Fed",
-   "source": "Bloomberg",
-   "when": "2026-12-30T19:50Z"
-  },
-  {
-   "title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027 - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV01GdVlWdzlmZmUxMTN6OWoxX2g0dzI5VnRCRTVTRXJVeHRDTGxpdnNnT1JjejZvWTRYaE9OUmxvbE5XejVtcTZQbUxlSnU0eUpOUk9uQXNpallnWDkwVHoyTUNDUjNHRFRMSl9OdzZUZExDRzdZM0RSR1F3VmhOODhGLURGaFhfcFBLLUdueldvRUh0TFRtZjg3aE9HSHRKajNLd1JkUFR4bXVPWDVtN0QtcGZXaGgy?oc=5",
-   "cat": "Fed",
-   "source": "Invezz",
-   "when": "2026-12-30T19:35Z"
-  },
-  {
-   "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JBUm9GVzlvWjI2TDBaYjhZWWNEdEEtalBKUmJIY0dUeWpHQlpKOVBMd0FzcEQ5U0tCd0FkdGpFVE90Qjl4aEFUcXluYlE0Qkw2akpyVDlDNlZzSE5SSFdpS29OcUh6UDd1cmpMQ0RkVFIyTWxOTDRPXzNsMXMtMWZtYkVIVWxtRll6QWQxNHZ5X2NVVXhoclpocFdvOGV2R2pn?oc=5",
-   "cat": "Fed",
-   "source": "Yahoo Finance",
-   "when": "2026-12-30T19:19Z"
-  },
-  {
-   "title": "Fed Officials See More Rate Hikes As Inflation Progress Stalls - Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
-   "cat": "Fed",
-   "source": "Forbes Middle East",
-   "when": "2026-12-30T19:04Z"
-  },
-  {
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "cat": "Fed",
-   "source": "Federal Reserve",
-   "when": "2026-12-30T19:00Z"
-  },
-  {
-   "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "Reuters",
-   "when": "2026-12-30T18:55Z"
-  },
-  {
-   "title": "Gold Stages Modest Recovery After Hitting One-Month Low as Dollar Strength and Fed Rate Outlook Weigh on Bullion - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNclJnZlFwV3gyWWg1WTlyVTd1WldIOXZLNDV5ZERGS1FWbzl0MU9mTFJMYTFJVXNpQTBadzRnLWw4ZnRSVFdhalRGa0JDS1dlZERsaE12RnU2Z01maXhDUFI0QXZwUm5lWUhRVXdMOEplSkdqSDVYNVRRUElCUVo2aTlCcGhWSnFzWVRiVks3SWtQd084UVBYdWRIMGdibHh6S05QR1hOd2xxbjd4ckNJUS1WNnE5QmJkdDUydllBTVlLazVBQnBwWkhhdFBrbVcyal93?oc=5",
-   "cat": "Fed",
-   "source": "Tekedia",
-   "when": "2026-12-30T18:27Z"
-  },
-  {
-   "title": "Gainesville Coins Weighs Physical Gold Against ETFs as Investors Reassess Holdings - TMCnet",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbFVrdmpmbXE5OUdsLWg4cEpJVEVPRGxab2J1eUdOVy0zUnRSV29TUXNrem5BWGtwRFN2cEktWGI3T3hTd2VMc0RtMTZlRl81VUlOSmw2Z0VvRkFybXQ2X3A4QzBQMWRhSVhHRkpFNEx1ZDZTSG13cVZZSG9TbnVUV000MmdrbHlfd2YtbkFEdmFkOG8zcC1xaWZrSE5CRWpOa2Z3ZTllRWRwOWE3RFdfdjZsd0xHS1NVbTc4SGYzaw?oc=5",
-   "cat": "ETF flows",
-   "source": "TMCnet",
-   "when": "2026-12-30T18:22Z"
-  },
-  {
-   "title": "Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOLTNRTWl5dTM0aGU4TmRwNVdXeGZ1MmRWMVdEbHFPNHE1NzQ0NnFXb01DSXEtdVF4NnhHTHkzOFAteFlmTFJuaXFYankwSnFnM1J2NGNYcEZhN3RKMmo3Z21oUnhheHJZcmNabzBTYkhzbHlpMnRVLWlKTU1uTlVGQjA1RnpIamtrWFVOOTJSOUhZMkFINDlVWkI3VHpmUWNEZjhfWklpUDdRZUtHMzNVbGExNnh1NVdsdU9MTmkzS2lvWVlTR0o5TkR2eTFCTmtvRmh3M2dPdG5WN3A2VHgtSXJVQ0ZHeDhOWk50aFVKNDhkb3VHcmVBUlRLSVRMNlJaZlBnRE9aNXJRSUdwZ0N5UUhxUlJ6c19aSXZ6TEJQUnJPRmJoTk9TM1RmVC00TVNHOGgzQ3p0VdIBvAJBVV95cUxNUmREbGZwY2RaaDc2VzE4LWFYYV9VWHZWb190TTY3MDdhS0l6LWZEM2pSQkhnX2lSazR4eTcxZnowd0EtZ01qXzJEcmNhWEp5TDhrNXFtYUV5b09xcGdJd0o3UmEtUEZJMmRBRTJNOUloRWR1aTJsYUFDNEdQckl2aUpJNkNpdzZib184Q3lzMHcyM3JROUNvM3B3S2VjZkNuMkpTYnl0MFZ0UXNRX0pFNGo1N1RLYjUtVGdHTkFQLVgxdkZ0eE5ocmxvVXd5czduM21zWjczcG1HQkNQang0WXBXRjhvTXQ0SFhzajQzTnNlSnBMc20tWVVOeUhtSTBoLVZab0pGM3dLdzNENjVQdnIxNFdGUS1YU0dKbm9WQm5CRTNRcHFOUmREVXBQUTcyU2ZMbFVnd3gyZzht?oc=5",
-   "cat": "Fed",
-   "source": "The Economic Times",
-   "when": "2026-12-30T18:01Z"
-  },
-  {
-   "title": "Gold price falls Rs 1,900 to one-month low in Delhi; silver loses Rs 3,000 on firm dollar, US rate hike... - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQWt0UHoyakdwR3AzSmg2NHR4YjdOY1pKUDhQalpFaHhlaWtjUjdIdXU3eEF3MWNkSDN5dXdoMnJmTjlOQUNTM1NwTFc4RzEzMWdaTEdwekN3MnlWMlJXM1NsY1JxM3k4dG94bC1uR0M4NEYwczJZbWUtejlaaUoyS3dWaThuRzJoZW85T2JqU09tTGtTeWM1a3VPcWNzZmFJMzV2aW1jS0tQb3ZXVWJtQzBwV0owdWFuY0NqdG1RZmtuSU82ZnRMT0xQdGwyMDlKdnRKMGpkdmRIS3JvOUVNb2JMNm1iNFdVd0c2YVk1bGhEMjhYaFVERnVDOFJiWno2RkpLazF3ektlZmNJOWYtTl9HSnJTZ9IBlgJBVV95cUxNQWt0UHoyakdwR3AzSmg2NHR4YjdOY1pKUDhQalpFaHhlaWtjUjdIdXU3eEF3MWNkSDN5dXdoMnJmTjlOQUNTM1NwTFc4RzEzMWdaTEdwekN3MnlWMlJXM1NsY1JxM3k4dG94bC1uR0M4NEYwczJZbWUtejlaaUoyS3dWaThuRzJoZW85T2JqU09tTGtTeWM1a3VPcWNzZmFJMzV2aW1jS0tQb3ZXVWJtQzBwV0owdWFuY0NqdG1RZmtuSU82ZnRMT0xQdGwyMDlKdnRKMGpkdmRIS3JvOUVNb2JMNm1iNFdVd0c2YVk1bGhEMjhYaFVERnVDOFJiWno2RkpLazF3ektlZmNJOWYtTl9HSnJTZw?oc=5",
-   "cat": "Fed",
-   "source": "Moneycontrol.com",
-   "when": "2026-12-30T17:17Z"
-  },
-  {
-   "title": "Gold edges lower with strong US dollar and rate hike expectations in focus - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQy1KRVpjZW1iMWh2VWJaVTVraGdxMWQ3ZkxKTlJRQm1Iel9KZFhhRWt4Y1hnMTJLbmJaREppbkdFM1NNaDNEelN2VXZMcllsdkRkc21FTzRkTURnM1k5SFBndllvNzQzR0dUTUFkLUE2YlJjZUNfWnppMGpQSFJoWUpJLWhySWQz?oc=5",
-   "cat": "Fed",
-   "source": "Traders Union",
-   "when": "2026-12-30T17:12Z"
-  },
-  {
-   "title": "Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation’s Morrison - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQem5nYm9Oa0hjbWI1UmRzbktGZlBJUGdfenMtUEdFbXN2TUVtcGFLeXBlRjdPX1NlVEVKN0hXVXg1MDctR2hOeTM5elMteGZPYzBuTUZKSjIxNDdJbTRpN2xwUjk1bmtUNmpkNFZ4X3NYOFdrWU5EZW1yOWxiczVrYVZRQkIxbDV0T05pczNBZjlQVFZrSGR6Mjd5SGJwZkNUdEctZzZaX096RDFnN2dhUlIyaE5ES2M?oc=5",
-   "cat": "Fed",
-   "source": "Kitco",
-   "when": "2026-12-30T16:49Z"
-  },
-  {
-   "title": "Gold edges up from one-month low as traders await Fed minutes - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wQ3VkcEZzaGxJSzZ1ejFPWGRQVzRBdFQ5OEhJSTRaNjlNMC1ENmxYM1ZrVHlrVW52cEZTTUhOaTBidUtUN0txeGxBa2tEUEZveU9DN3F3bTJFYWpBQXZQVTJDRTZvZUZYTjlMOGxaUEs2NDF0MVE?oc=5",
-   "cat": "Fed",
-   "source": "BigGo Finance",
-   "when": "2026-12-30T16:35Z"
-  },
-  {
-   "title": "Fed Hikes Could Backfire in 2027: 5 ETFs to Watch as Dollar Rally Faces a Test - SPDR Gold Shares (ARCA:G - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSm1jRUhjTHoxVVE5VU85QTRDcUt1cDhZbjdTdW1sQWs5U2J1ZDFRTXZONGVxbm1qdk1DN0VsM0NDc2loNC12OHk3cUc1RHkzOVR6WkFKR19MejJDaE5mc0t1ZTlGN3ZVbFp0THBRV0VUa2xXQUlneGZ3M3NOMElFTHZRanl0c21sREk2cnVBT3JXLW5EOGJld3NtOXZrNlZSLWd6RjNrOHJSSjRia3UyM1I0U3NKXzQwZkNfa2o3Q1Q2TFhhcXA4R19LMGFheUkzX0NUSm9mOS1fS0E?oc=5",
-   "cat": "Fed",
-   "source": "Benzinga",
-   "when": "2026-12-30T16:20Z"
-  },
-  {
-   "title": "Gold slips to fresh monthly low ahead of Fed meeting minutes - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3V3MUFxOEVtYkh4VW5JVnRoWE1nbmhGMDQ3c1BBdllYV2hIUDBlSmt3Sk83SC1vaGIxRi11bXN4ek5Jd240ZEh3dWRRd0RTSzM0RHlBX1hTYkRhTmo3LVVHWTU5anR3UWNtTkI2bjBER2hTZUpqLUtFcm9ONnpzaFA3M01jLWdlc3VzSU11dUNfTDZVN25Hb0l0RjlOZmJYYW9jMHFjVQ?oc=5",
-   "cat": "Fed",
-   "source": "FXStreet",
-   "when": "2026-12-30T16:11Z"
-  },
-  {
-   "title": "Gold price nears one-month low as dollar firms ahead of Fed minutes - Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDZocEFUNTdrSU42NW42cEdsYzFwYkhTMDVudWlpZ3FBUmtpM1hhQk1uNkdnbnNGZEtMc1NtZVJXanJlTkkza2JNa3JIYTBOeXM3WThzX08za3c5YzZ3Tk5yUXZLSEM0T1RHOWg3M3RkQjRoSkI0U21UQVJTNFVUTW1lMi1nNjRLSE50VlJUdjdXQWdDSkJrejdSVQ?oc=5",
-   "cat": "Fed",
-   "source": "Mining.com",
-   "when": "2026-12-30T15:59Z"
-  },
-  {
-   "title": "Markets in 2026: Bombs, bonds and bots - BNN Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTdVQ1c4blJ5MU9sZ2dzUnRVdXFvS2p1QUVoakhmTEhVU3lpdUxNRk1qeEJpVXEwSWU5VlJzSmh1NkRLV0d2X0hpYWYzeUNucmF3WHViTUNGbThyN0w5TVhRTTlrRGIxc0I1RkdreXhHdDJjd2hMZjRhSWRIMzhCZGdMbENsWEJMbUVIMlloTQ?oc=5",
-   "cat": "Geopolitics",
-   "source": "BNN Bloomberg",
-   "when": "2026-12-30T15:59Z"
   }
  ],
  "trump": [
   {
-   "title": "Israel on high alert as Trump huddles with aides on whether to renew Iran strikes - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Qdzk5VDVfWF9ST1ZuTUdvTzR5R2txc0RhLURlQ2dJblNrS0VJbHZtTTE4SXpjRkVnVFBtbHlfNFktSVhUdm1CZmhoVzRLbHk5RnZZanNGMGJnSnVOT0xGd1M2Rm9NM0HSAWxBVV95cUxNeDRadVFQd21KdjdySXo1VUxNaFUwRVpHbXZpanJaZkRTWkpSSFdfMTBhU3BScmFOTkk4a1UxZG9hM0NhUGVVUHFub1R1RHdxWmJIS0FuYWpwaUdsb0pyX014U09LdUlNNGZyeEk?oc=5",
-   "cat": "Dollar and gold",
-   "source": "The Times of Israel",
-   "when": "2026-12-30T23:27Z"
+   "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law - www.thenationalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUNkcHZfWS1ZcXF4Z0lTTldhUnVlRHNLb18wdnE1TjdneTlxTzdrYUhWSEhXV0dxTHZsVThUdEs2NmV4aHUtMklvN0F6N3JoVUIxazA5QlVUM3diOUFDSHhtSGZxNFZtVy15LTdvdE5ocm5TSlFtMGp4NUU5OWRsdnFzZmN3NFhUbTl4WVNGR2JlNGNMOGJpdFJqbS01UmRpaS1iMXpldGpqdUVVaVE4VU9rN2hGRFZ4YTN5bmZZNG01MkEzaWs5NmM1QU9SaHpvTHc?oc=5",
+   "cat": "Tariffs and trade",
+   "source": "www.thenationalnews.com",
+   "when": "2026-12-31T06:08Z"
   },
   {
-   "title": "House Democrat Says Private Briefings Undercut Trump’s Suggestion That Iran Armed Cuba: ‘He Makes Stuff Up’ - Mediaite",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeU5mSUJ5OTRWX3hZd01zdEtNZ2RLWURqZG92TFpJQVdDeEZ3MmlhYjdqaTNKemNEVmktd2ZDRUpHV1oxekNVdnJERnI1azBTajhTZU9RejBEb0ZMRUR4Um9pS2YtczZPUUctNlkxT0p1X1Z1N0cwSV82RWhoUnV5UWlPTE1OY2NScHJ4Vm5lbmFkaHR4eGJDV1JzT0ZQc3NuT2trWXRfREx6NWtrUkVUMVpRSC1pejBEZEdxS0lIelNlTnJ5eGlOcEVYS0lVR0VlTUJaeg?oc=5",
-   "cat": "Dollar and gold",
-   "source": "Mediaite",
-   "when": "2026-12-30T23:25Z"
+   "title": "Trump’s surprise copper tariffs send mining stocks soaring - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVBMT3d6WVNQMG9vR3puVFBfNmFWN295aEtpTlJLdG1SdkVGUXdQN09NRzlSRGVEcEVReFdURXl1ekdvSzJhWjdnc2dNa01RekxkdFpPYUppR1BUd0MyekxDVmFJRTB6ZFhvRF9mbkw4STVhcXVDTDc1TTFsc1c1amZJdWNiTDZKVTROemJDc2x4TkJOSUk1eFk3U2M?oc=5",
+   "cat": "Tariffs and trade",
+   "source": "Invezz",
+   "when": "2026-12-31T06:04Z"
   },
   {
-   "title": "IRGC-linked Tasnim shares AI-generated video of Donald Trump assassination - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZWwyLTBTeWM0azhSUjhiZ3QxQlhYajVIZDk4RnZFQ1ZVVW5vVDhORFdXSGU5WTlpemI2aC1aNGZ2UU12NDJxQ09fdTB6cm9OUFVSR0lIYk9uaDRoVFlQX1M1UFgta2F4V0E?oc=5",
+   "title": "Trump aides meet on Iran next steps, possibly Cuba: Sources - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2N1RkxUM3JtOHB0bDJvRkp1MkhvbkppSTdSTHpaYS14a3hydjV5Q0dXRnNlZWJ3MEN3NkY4b0N4UU1sRnhPTkVldVNMNGZCRkhWaUZtR0V5MWdYR1lETjRJbDVvdGlGc0JhZTZyQ3VjSGZqU3VTMldjRF9PbXEwelozc09ydks5cUotS2V6TU1sZFI1YWJwZDQ0SktkNHBM?oc=5",
    "cat": "Dollar and gold",
-   "source": "The Jerusalem Post",
-   "when": "2026-12-30T23:14Z"
+   "source": "The Business Standard",
+   "when": "2026-12-31T06:03Z"
   },
   {
-   "title": "IRGC maintains limited presence in Cuba, role in drone program unclear – CNN - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yREE2aDhudTluZFh5TGhvZnNqdWVpVU9CckZFeXBlV3ZyZ3kwb1REUXVzVVh3YlNIbEF2YUU4dVN2b0lza2hOUmNsaGRwQkp6dnc?oc=5",
-   "cat": "Dollar and gold",
-   "source": "Iran International",
-   "when": "2026-12-30T22:52Z"
-  },
-  {
-   "title": "Joe Kent Says Israel Talked Trump Into Killing Iran's Leader to Trap America in War - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WNVBPMm9TTGVfbE9wMVJ1d0pISGlLRlZQNFlsdzZmZjJmMkRMdkotY0RtMzAyUDhuWFM0?oc=5",
-   "cat": "Dollar and gold",
-   "source": "Howl.Link",
-   "when": "2026-12-30T22:51Z"
-  },
-  {
-   "title": "Trump Summons Top Military and Intelligence Officials Over Potential Iran Strikes: Report - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzT3AwbGpRdnJEYVNuOVFubVBweUdnV3dpc0RiRmNGYmw3UVA3cTdWYTFMQU52aDVybUQ1SV95cm1BQ0hoWWN4eWpkZmJPSExjSkdLelBFdEFSRE9kUXBRQzlGVmFmSTN3VGF2WlNWd3lSaHZxcEhsOG42bW9JQQ?oc=5",
-   "cat": "Dollar and gold",
-   "source": "International Business Times",
-   "when": "2026-12-30T22:36Z"
-  },
-  {
-   "title": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeG5XX3o0dXNpcnl1OHk5Y2FKd0RoaXRrLWVic3dsTzhkOFpfeXdoZjV3ZUJyN2JKVkFDV01uZUEyQ1JRaTk0T0Y3ejBVeUxmZm5tN1ZLbGEzX2F6ZEdpbi0tM0NVS2hHRWhlcVVPeDgwUlN3SW9DWU9PY2FXcHF4aktXZm5rRl9COWxaVGdSYWZxRDVXWlVoSWxFaG5TcjVnODFWLThjeXd3YldxX1NtOHhNNU9lZnFTNWlOUUhOLWVDQTYwc1JRZy1jclgwb1RMeFN3bm5B?oc=5",
-   "cat": "Dollar and gold",
-   "source": "NewsBreak: Local News & Alerts",
-   "when": "2026-12-30T22:34Z"
-  },
-  {
-   "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-   "cat": "Dollar and gold",
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "cat": "Tariffs and trade",
    "source": "Reuters",
-   "when": "2026-12-30T22:23Z"
+   "when": "2026-12-31T06:00Z"
   },
   {
-   "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVU2MWZXcHpRTHBteElFUG1HcFZBcEx6b0RfSmxTSWVHakxmWnRuay1mUUduSVFUTDQzVmxVMzlXTVk0OFYtbHV6OGc2b2F1QmJrMnBDYzAzVEowY3dXTjJ5UzFiSWRVSUFqNE9mUnQ5eFJyU2tDSlpadjV4ZFJPell6RE5BckR4OTlsSDFoN2RCRjR2M1pGbVhWOGpFeHF0U0NNTUw2YnhqNGxBQk1V?oc=5",
-   "cat": "Dollar and gold",
-   "source": "The Straits Times",
-   "when": "2026-12-30T22:21Z"
+   "title": "Trump signs a ban on Chinese cars that also reaches the software inside them - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODRkMEVrUkdMSTA3VlVnRk5QUWZWaHVVcmI4azU2SUNJdkhmN3Z6ZzFGNS1xZFYwcjNXV3JlMDdqWEJqSWVMeTVQN09wRVBFWk1BbmtFYmFLM1FHaHF4dW1GN0pkaFV3SHJTeks5YzJfZTRVcWxBcmZYSFZmVGZuVUM4QmgwaEpMNmtPNnR1cFFyQjlaZVB1Y3AxeWNzMzBkREFOTmRWZw?oc=5",
+   "cat": "Tariffs and trade",
+   "source": "Startup Fortune",
+   "when": "2026-12-31T05:58Z"
   },
   {
-   "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Internazionale",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenlZLUZackhqSW85WE01ZWdBbXYtaDdTWmxPa0JZR3NEVE5FRHhRZVdRZFg3akNQN0xtU3ktY0pObXJKX2dfY2hsbjJqWkF6OEtDMnZyS1BNQTVMZ1BoVThoVXl6TFJjd19RN0dTaDJMdnh6RFhFbmViYUdkMUtqZnc0RFBpTUpURnJMOTlKcWFha0tfU2RKU2t3QkM2Q2tVRGVKOVdvbWpvY3FraHZpN1FjcUpFRk16R3h1bWpuRkt0VnM?oc=5",
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "cat": "Dollar and gold",
-   "source": "Internazionale",
-   "when": "2026-12-30T22:17Z"
+   "source": "Bloomberg.com",
+   "when": "2026-12-31T05:57Z"
   },
   {
-   "title": "Trump holds cabinet-level meeting to weigh restarting Iran strikes - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcExzeXhDNHd6aWVUZk9wZVNHYS15YzhBb09ObmhQdkpja19NWmw3cEllNnZ3ZWJjR0szNWl0R21MUHN1ZFRjLXdBcnY0YlRLQUxCMDVJU2hpSWhGbzlseW5mbHhwVUY5emRxTTVwNW9uNVk4ZnRYeU5RVnB3ZkNSU0Vfb0d5QUhMcFhmR2g2T0w2QzFRRG9xMQ?oc=5",
-   "cat": "Dollar and gold",
-   "source": "Yahoo",
-   "when": "2026-12-30T22:09Z"
+   "title": "Copper jumps after Trump imposes new tariff - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdEo1MXdzVUtzOUVOVUFmeEN6ZlZSbllHT3RxOHFKcUlaTDJtenIyTWV4UklwUzRyaUlwTExaMHNXd3h6QXd4R19rVDZJRXdYX3FOZ1hrOWNIRFdneXpjZDdKU0VDampiSWNIU3NXNUQ?oc=5",
+   "cat": "Tariffs and trade",
+   "source": "Financial Times",
+   "when": "2026-12-31T05:48Z"
   },
   {
-   "title": "Iranian state media carry video threatening assassination of Trump - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHdYYXpqNC05RTBMMURiVktlbTk2TzRMdlhPMTZ1TGxfQmU4TnNXdWt1Z2RiVDhDeVNCV1hadllsNURmYVdoODZjQldTekJxajlYdzI4SjktNWNCOG50VXRna2ZlS0hvbVdVbFRFRGxlMUU3NHlIVkpMb0JFNWtQa1VVTm1DTnlZUElGX3NWM0Etb1NMNEVUX2JrVWpoU0tlZl9XdWk4X19UWm05WHQ5WGtB?oc=5",
+   "title": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FnSV9XVXljUURKN1ZpSlRzZjNRNXVEcHFYaGx3WFlpenBMZUczbzdtRlNMV1BfdXJRN1l0U0JUVzloaEs0VEtMOVhHVXZQVUthUXNPUmRqVjZncVFIUlVDWWxvaTEtajJWN2JfVzJkNEhnQWk2NzBNS3lGSUZaaWhvUGw5U3FKa2wyT2RZSE5waDEtVlpGTmN2VG1NcTRhbFY1b01TS1U3NmNERjBzamtZOA?oc=5",
+   "cat": "Tariffs and trade",
+   "source": "Bloomberg.com",
+   "when": "2026-12-31T05:44Z"
+  },
+  {
+   "title": "Trump Iran strikes: Pickaxe Mountain among targets after Cuba attack - Israel Hayom",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFJwaVdVQTlsX09ZcFlGcl9tcTdmbXJqRDRpYU85STRHb01yY2hsSWljZFBJSnMya0dvWkRteXZscVRCNzNoOUZyMllrSkd6d192Uk51NHRtOEdpejFnVGNfQkxjQmd4eHF2WDVlYmJUTDUxd0xqS0JVUV9jX2Q5VUJyb05CVzJFTWc?oc=5",
    "cat": "Dollar and gold",
-   "source": "The Times of Israel",
-   "when": "2026-12-30T21:52Z"
+   "source": "Israel Hayom",
+   "when": "2026-12-31T05:42Z"
+  },
+  {
+   "title": "Trump is seriously considering resuming large-scale strikes on Iran; Israel has raised its alert level – NYT - Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2ZFSWk1V2lMb2lKTTBJSzFUX2V0aWFVX1paUmZEY1ZMamxLMmtuREtDUE5BTV9YTnVudmFfa3dYbElRZXdzUUpFbGRocXlqVEdtZF81VnAyaGgzYUtpcFAxRTUyUzFUM2l5aTQwUndIX3lwSW04NEcyYThTX3JURUJJSW01SUNOZXlDNEhuWml5MXFwR2ZaWnUzbjBCcXdQd0t5cnBIZ3l6MUhuRWNpS0tURVgyVUdWbEhkZ2xEMFRIN0Q0YXdz0gHGAUFVX3lxTFBpbEFJVWZJSlhNZTVKOFlxQ2d0bXRua0FHQXF3TlU2MktGdjAxVlFjd2ROWUpWenNHdndGeUpOMmFsUFZicWlkMXB1TTVQd1dtbTltZU83TUh5bkY2OWlzai1xU1pMa0Z1bEJxSGhicXp1NVh3TTBTSFNKTE5UNHNjRHFQeWZSNDJ1Nm1qbUQxNTRpYW9DVkdJZ0htOTdjaE5hVlAxRlQwazd2VGlNLWNoUG9XaU41QjVWaHlsNV9PVXBwaUlEdw?oc=5",
+   "cat": "Dollar and gold",
+   "source": "Українські Національні Новини (УНН)",
+   "when": "2026-12-31T05:41Z"
+  },
+  {
+   "title": "Chinese tariff relief continues for Canada - RTHK",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlRrNjl5ZmFiZTNGTEphUks2SFU0LXRGZGwwdFlGMnRKY25zdEtjYUppUG9hcmF1Rms2QlhybERoQktkZEFEYU03Q3U4VEtuT1phZ183Y0ZnNXI1SnpFdkZpZnh5MnBTWFFnWGRqSHVNTjRra0hnQ1pna25ienFpb3dCdVVxSmx5OGJ2NnFwY2dpLUJTRmp6aXJPS1VmQzVjYmpj?oc=5",
+   "cat": "Tariffs and trade",
+   "source": "RTHK",
+   "when": "2026-12-31T05:18Z"
+  },
+  {
+   "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats - Energy Connects",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWdTajhOamVBUU1WcGp5U3ZmbUJ6ZTJmUUV0akJTTW45OHFBZ3E5dWdZX3RibW9EV05BNVRteUV6a25Vem1BTkNWYWRBNVJ2SGpkcVhSNlZWdFBZcVR0QTlDdWtpd0JlVTZmb3FHLUVSWng3NWxnLVhUcDhvaS0wVzFwY2tPOGJEQzc2NUN6WXFXN3IxWTYwdkJiaG1QUW5ackJvM0hZNWlvUUg4andaWi0wYVRrTVBu?oc=5",
+   "cat": "Dollar and gold",
+   "source": "Energy Connects",
+   "when": "2026-12-31T05:14Z"
   }
  ],
  "cot": {
@@ -1136,7 +1136,7 @@
    3594.3,
    3542.26,
    3525.61,
-   3526.56
+   3567.91
   ],
   "real_yield": [
    2.88,
